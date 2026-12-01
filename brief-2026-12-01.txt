@@ -1,0 +1,46 @@
+TerritoryIQ Morning Brief — Tuesday, December 1
+
+WHAT CHANGED
+The prior revision was a mid-write snapshot 25 seconds earlier, so this compares
+to yesterday. CCM5604 was rebuilt around Canada's Q3 GDP beat: BoC Dec 9 hike odds
+~77% to ~85%, loonie 70.20 to ~70.00 US cents, VIX 23.81 to ~21.7-22.0. Each
+mandate gained one new lead signal; competitor entries unchanged.
+
+TODAY'S SIGNAL ANGLES
+
+[CCM5604 - LIVE] GDP beat: BoC hike ~85% priced; yen nears 160
+  — GDP +2.2% / BoC ~85% / USD/JPY ~159.8
+  Angle: +2.2% vs ~1.5% expected. Two banks hiking Dec 9, yen at the intervention
+  line — Janis moves duration and currency; a GIC locked at ~4.50-4.55% cannot.
+  Best for GIC-renewal calls this week.
+
+[ELITE - LIVE] Month-end: November down, December starts with a GDP beat
+  — S&P -3.1% Nov / BoC ~85%
+  Angle: November statements land showing a down month. Use it to open the
+  rebalancing and year-end tax review before Dec 31. Best for concentrated-tech
+  and all-cash clients.
+
+[CCM8752 - LIVE] VIX back near 22 as November ends
+  — VIX ~21.7-22.0 vs 35.89 Nov 20
+  Angle: Vol halved in two weeks but hedging demand persists — add a
+  market-neutral/macro sleeve while it isn't a panic purchase. Daily liquidity
+  versus gated private credit.
+
+[CCM9973 - LIVE] Rotation inside AI: Alphabet, memory and Anthropic lead
+  — GOOGL $295.16 / NVDA $152.55 / ANT $106.45
+  Angle: Alphabet +7.35%, Micron ~+6.8%, ANT +16% while Nvidia closed November
+  -25%. Proof the AI stack isn't one stock. Best for clients holding one chip name.
+
+[CCM8752 - LIVE] Thin holiday tape; private-credit Q4 tenders loom
+  — TSX 34,426.88 / BCRED Q3 fill ~49.9%
+  Angle: Half of BCRED's Q3 redemption requests went unmet. Your cleanest
+  liquidity contrast — for advisors with semi-liquid credit on the book.
+
+WORTH KNOWING
+- Manulife Strategic Income: Series F MER 0.90% vs CCM5604's 0.84%; $5.58B
+  Series F AUM vs our ~$1.1B. Daniel Janis III, who built their flagship, now
+  sub-advises CCM5604 — the evergreen answer to a Manulife objection.
+- Best 5-yr GIC ceiling 4.55% (WealthONE, Nov 26) is carried forward; no fresher
+  dated quote found today.
+- Event week: Huang's public Senate Banking hearing Thu Dec 3; US and Canada
+  November jobs Fri Dec 4.
