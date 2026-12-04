@@ -1,0 +1,26 @@
+TerritoryIQ Morning Brief — Friday, December 4
+
+WHAT CHANGED
+Each mandate rolled in one new signal. Jobless claims hit 181K — lowest since 1969 — pushing CME odds of a 25bp Fed hike Dec 9 to 91.2%; the loonie slipped to ~70.10 US cents from 70.25 and the Dow's 7-session streak ended at 51,156.87. New: a cybersecurity rotation (Palo Alto ~+15.6%, CrowdStrike ~+13.9%). The 4.55% GIC ceiling and fund stats are unchanged.
+
+TODAY'S SIGNAL ANGLES
+
+[CCM5604 · LIVE] Claims at a 57-year low: Fed hike locked, loonie gives back — 10-yr ~5.07% vs best 5-yr GIC 4.55%
+Angle: Two central banks priced to hike the same day (Fed ~91%, BoC ~90%), and a 5.7% portfolio YTM at 3.9-yr duration. Lead with this on every GIC-renewal call before Dec 9.
+
+[CCM8752 · LIVE] Overnight scare, calm close: VIX 18.46 with realized vol ~31 — VIX 18.46 / MOVE 91.72
+Angle: Implied vol ~13 pts below realized — cheap hedges, real swings. Daily liquidity, while private credit publishes Q4 fill rates.
+
+[CCM9973 · LIVE] Huang survives the Senate: Nvidia -0.8%, security software jumps — NVDA $150.57 / S&P 7,405.98
+Angle: Binary event passed, but the probe calendar runs to Dec 14/17. Leadership moved to security software in one session — own the apps layer, not just the chip on trial.
+
+[ELITE · LIVE] Jobs Friday, rate Wednesday: the pre-decision balance check — S&P 7,405.98 / TSX 35,471.63
+Angle: Two hikes priced, leadership flipping daily. Kills the "what do I move before Wednesday" question — book the year-end review.
+
+[CCM9973 · LIVE] Rotation inside AI: Alphabet, memory and Anthropic lead — GOOGL $295.16 / NVDA $152.55 / ANT $106.45
+Angle: Proof the AI stack isn't one stock. For concentrated-tech clients who own "innovation" through two chip names.
+
+WORTH KNOWING
+- GIC ceiling: no fresher quote today — WealthONE 4.55% (WOWA, Dec 2) carried; Oaken and Saven 4.50%.
+- Private credit: no Q4 tender results yet. BCRED filled only ~49.9% of Q3 requests against a 5% cap — your cleanest liquidity contrast.
+- Manulife Strategic Income: Series F MER 0.90%, $5.58B vs our 0.84%, ~$1.1B — and Daniel Janis III, who built their flagship, now sub-advises CCM5604.
