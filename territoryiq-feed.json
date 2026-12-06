@@ -1,9 +1,21 @@
 {
-  "updated": "2026-12-05-1008",
+  "updated": "2026-12-06-1008",
   "CCM9973": {
-    "asof": "Dec 5, 2026 (Sat, ~1010 UTC): web search found Fri Dec 4 closes (AP: S&P 7,297.07 -1.5%, Nasdaq 24,186.78 -2.4%, Dow 50,760.79 -0.8%), NVDA $138.81 (-7.81%) on its late 10-Q / material-weakness notice, SOX -6.40%, AMD -8.0%, AVGO -7.8%. Fund page/AUM/MER/holdings carried forward (iaclarington.com and most fetch hosts blocked).",
-    "oneliner": "Nvidia's governance story just reached its financial statements: a late 10-Q and disclosed material weaknesses in internal controls (no restatement, filing promised by Dec 9) cost it ~8% in a day and dragged the chip index -6.4%, on top of an OpenAI revenue-miss report. A diversified 5-layer innovation mandate owns the AI build-out without betting on one CEO, one filing or one model lab.",
+    "asof": "Dec 6, 2026 (Sun, ~1008 UTC): weekend - no US session. Web search confirmed Broadcom Q4 FY26 results Wed Dec 9 after close (Broadcom IR) and Nvidia's promised 10-Q filing by Dec 9, the same day as the Fed. No new Nvidia filing or statement found. Fund page/AUM/MER/holdings carried forward (iaclarington.com and most fetch hosts blocked).",
+    "oneliner": "Wednesday Dec 9 is the AI layer's stress test: Nvidia's delayed 10-Q (after Friday's -7.8% on disclosed control weaknesses), Broadcom's Q4 print after the close and a Fed hike all land the same day. A diversified 5-layer innovation mandate owns the AI build-out without betting on one CEO, one filing or one earnings call.",
     "stats": [
+      {
+        "k": "AI week ahead (Dec 7-11/26)",
+        "v": "Wed Dec 9: Nvidia's delayed 10-Q due (company said it intends to file by Dec 9), Fed decision 2pm ET, Broadcom Q4 FY26 results after the close (call 5pm ET, per Broadcom IR); Thu Dec 10: US CPI 8:30am ET (single source); Micron Dec 17 (search summaries)"
+      },
+      {
+        "k": "Broadcom into the print (Dec 6 check)",
+        "v": "Guided ~$21.7B AI chip revenue for the quarter (Motley Fool preview Dec 2, via search); stock fell >12% on Nov 20 on an unconfirmed report Google cut 2027 shipments of one Broadcom-designed AI chip line; -7.8% Fri Dec 4 with the chip sell-off"
+      },
+      {
+        "k": "Nvidia (weekend Dec 5-6/26)",
+        "v": "No new filing, statement or rating action found; last close $138.81 (Fri Dec 4, -7.81%) carried from Friday"
+      },
       {
         "k": "Indices (Fri Dec 4/26)",
         "v": "AP closes: S&P 500 7,297.07 (-108.91, -1.5%), Nasdaq 24,186.78 (-586.24, -2.4%), Dow 50,760.79 (-396.08, -0.8%), Russell 2000 2,772.90 (-0.2%); AI sell-off wiped out the week's gains (S&P roughly flat on the week, +6.6% YTD); more S&P stocks rose than fell (AP via WTOP/Yahoo/Seattle Times via search)"
@@ -341,6 +353,13 @@
     ],
     "signals": [
       {
+        "name": "Wednesday stacks Nvidia's 10-Q, Broadcom and the Fed",
+        "reading": "Weekend: no new Nvidia statement; the delayed 10-Q is promised by Wed Dec 9, the same day as the Fed (2pm ET) and Broadcom's Q4 results after the close (AI chip revenue guided ~$21.7B)",
+        "level": "NVDA $138.81 (Fri) / AVGO Q4 Dec 9 AMC",
+        "angle": "Event concentration is the pitch: three binary catalysts for the chip layer in one afternoon. Advisors who want AI exposure without picking which of those goes right should own the whole stack - energy, chips, infra, models, apps - and stage entries rather than trade the date.",
+        "tag": "LIVE"
+      },
+      {
         "name": "Nvidia's late 10-Q: governance hits the financial statements",
         "reading": "Fri: NVDA -7.81% to $138.81 after a late-filing notice disclosing material weaknesses in internal controls (no restatement; filing promised by Dec 9); SOX -6.4%, AMD -8%, AVGO -7.8%; an OpenAI revenue-miss report added pressure; Nasdaq -2.4%",
         "level": "NVDA $138.81 / Nasdaq 24,186.78 / SOX -6.40%",
@@ -430,13 +449,6 @@
         "level": "NVDA ~-23% week / $125.53 Fri",
         "angle": "Circular AI financing (vendor-funded customers) is now a regulatory question, not just a bear thesis. Pitch the 5-layer approach: the fund owns energy, infra and apps exposure that gets paid regardless of which chip vendor books the revenue. Expect Monday-open volatility; a measured add-on-weakness conversation, not a call on NVDA.",
         "tag": "LIVE"
-      },
-      {
-        "name": "Anthropic gives back its pop, tests the $83 IPO price",
-        "reading": "ANT closed $88.91 (-8.5%) on day two; intraday low $83.05",
-        "level": "$88.91 / low $83.05",
-        "angle": "Clients who chased the open (~$111.50) are down ~20%. Owning the models layer through a diversified fund avoids the day-one allocation trap.",
-        "tag": "LIVE"
       }
     ],
     "competitors": [
@@ -450,9 +462,25 @@
     ]
   },
   "CCM5604": {
-    "asof": "Dec 5, 2026 (Sat, ~1010 UTC): web search found US Nov payrolls -6K (vs ~90K est., -78K revisions, unemployment 4.0%), 10-yr ~5.01-5.02% (-~6bp, CNBC), Fed Dec 9 25bp ~94% (CME), Canada Nov jobs +~24K (unemployment 6.4%), USD/CAD ~1.4205, BoC hike ~91-95% priced, USD/JPY ~160.5. No fresher GIC quote (4.50-4.55% carried). Fund stats carried forward.",
-    "oneliner": "US payrolls fell 6K while Canada added ~24K: the Fed (still ~94% priced) and the BoC (~91-95%) both look set to hike Dec 9, the US 10-yr dipped back toward 5.0%, the loonie hit a three-week high and the yen sits at the 160 intervention line - divergent rates and currencies are the setup a go-anywhere, currency-aware income fund is built for, with yields well above the best 5-yr GIC (4.50-4.55%).",
+    "asof": "Dec 6, 2026 (Sun, ~1008 UTC): weekend - no market prints. Web search confirmed BoC decision Wed Dec 9 9:45am ET (BoC notice), Desjardins (Dec 4) and TD Securities (Dec 3) previews calling a 25bp hike to 2.75% then a hold, BoJ at 1.25% with a Dec 17-18 hike to 1.50% widely expected (BabyPips Dec 4). No fresher dated 5-yr GIC quote. Fund data carried forward.",
+    "oneliner": "Decision week: the Fed (Dec 9, 2pm ET, hike still priced despite payrolls -6K) and the BoC (Dec 9, 9:45am ET, Desjardins and TD both call a final 25bp hike to 2.75%) move the same day, with US CPI Thursday and the BoJ (1.25% to 1.50% expected) on Dec 17-18 - a global-rates divergence trade, not a one-country bond bet.",
     "stats": [
+      {
+        "k": "BoC Dec 9 previews (Dec 3-4/26)",
+        "v": "Decision Wed Dec 9 9:45am ET, press conference 10:30am ET (Bank of Canada notice); Desjardins (Dec 4) expects a 25bp hike to 2.75%, likely followed by a hold; TD Securities (Dec 3) calls it the final hike, to 2.75% (seen as neutral) (via search)"
+      },
+      {
+        "k": "Fed Dec 9 (weekend read)",
+        "v": "Decision 2pm ET; futures still price a 25bp hike after November payrolls -6K; one source says money markets discount almost three hikes by mid-2027; US CPI Thu Dec 10 8:30am ET (single sources via search)"
+      },
+      {
+        "k": "BoJ / USD/JPY (Dec 4 read)",
+        "v": "BoJ policy rate 1.25%, widely expected to rise to 1.50% at Dec 17-18; USD/JPY near 160 after a joint Japan-US warning (BabyPips Dec 4 headline via search)"
+      },
+      {
+        "k": "Best 5-yr GIC (Dec 6 check)",
+        "v": "No fresher dated quote found; WealthONE 4.55% (WOWA Dec 2) carried as the ceiling, Oaken 4.50% registered top on Ratehub"
+      },
       {
         "k": "US November jobs (Fri Dec 4/26)",
         "v": "Payrolls -6K vs ~85-90K expected; Sep-Oct revised down a combined 78K; unemployment 4.0% (from 4.1%) (24/7 Wall St./Schwab/FXStreet via search)"
@@ -768,7 +796,7 @@
         "lat": 56,
         "lon": -106,
         "weight": null,
-        "cb": "BoC 2.50%; Dec 9 25bp hike to 2.75% ~91-95% priced after November jobs +~24K (unemployment 6.4%) and Q3 GDP +2.2%; Gov. Macklem steps down Jun 2, 2027",
+        "cb": "BoC 2.50%; Dec 9 (9:45am ET) 25bp hike to 2.75% expected by Desjardins (Dec 4) and TD (Dec 3), both seeing a pause after; market ~91-95% priced after November jobs +~24K",
         "fx": "Loonie +0.4% to ~1.4205 per USD Fri Dec 4, a three-week high on hike bets; off its 1.43575 low of Nov 19",
         "note": "Hike delivered on narrow, energy-led inflation (CPI ~3%, seen ~3.5% by year-end) with core near 2% - dissenting economists argued for a hold; Canada 2-yr yield rose from 3.18% (Oct 9) to 3.37% (Oct 26)"
       },
@@ -804,7 +832,7 @@
         "lat": 36.2,
         "lon": 138.25,
         "weight": null,
-        "cb": "BoJ hiked 25bp to 1.25% on Sep 18/26, a 31-year high, on a 7-2 split vote; board member Kazuyuki Masu said the BoJ will continue raising rates as underlying inflation nears 2%",
+        "cb": "BoJ 1.25% (hiked Sep 18/26, 7-2 vote); Dec 17-18 hike to 1.50% widely expected (BabyPips Dec 4); Japan and US issued a joint warning as USD/JPY neared 160",
         "fx": "USD/JPY ~160.5-160.6 Fri Dec 4 (eased after US payrolls), holding just above the 160 intervention line; 161.48 high Wed Dec 2; BoJ Dec 17-18 hike still live",
         "note": "Still the most decisive G10 policy story this month — a hike that reads as dovish because of the vote count, not the rate itself"
       },
@@ -818,8 +846,15 @@
         "note": "Headline inflation ticked up to 3.42% (early Sept) on non-core pressures vs. core 3.79% — sticky core inflation remains the explicit reason cited for the hold"
       }
     ],
-    "basket": "Early-Dec divergence: Fed 3.75-4.00% with a Dec 9 hike >94% priced despite payrolls -6K; BoC 2.50% with Dec 9 hike ~91-95% priced after jobs +24K; BoJ Dec 17-18 hike live with USD/JPY ~160.5; BoK 3.25% after its Nov 26 hike; US 10-yr ~5.02%; loonie ~1.4205 (Dec 4 reads).",
+    "basket": "Decision week: Fed 3.75-4.00% and BoC 2.50% both expected to hike Dec 9 (BoC seen pausing after at 2.75%); BoJ 1.25% to 1.50% expected Dec 17-18 with USD/JPY near 160; BoK 3.25% after its Nov 26 hike; US 10-yr ~5.02%; loonie ~1.4205 (Dec 4 reads).",
     "signals": [
+      {
+        "name": "Twin hikes Wednesday: BoC's 'last one' vs a Fed still hiking",
+        "reading": "BoC Dec 9 9:45am ET: Desjardins and TD both expect 25bp to 2.75% then a pause; Fed 2pm ET hike still priced despite payrolls -6K; BoJ 1.25% to 1.50% expected Dec 17-18; USD/JPY near 160",
+        "level": "BoC 2.50% to 2.75% exp. / BoJ 1.25% to 1.50% exp. / GIC 4.55%",
+        "angle": "If the BoC signals it is done while the Fed and BoJ keep going, rate and FX paths diverge - exactly what a go-anywhere global income fund is built to trade. A GIC locks one country's rate for five years; this fund can move between curves.",
+        "tag": "LIVE"
+      },
       {
         "name": "US payrolls -6K, Canada +24K: both central banks still set to hike Dec 9",
         "reading": "US Nov payrolls -6K (vs ~90K) with -78K revisions, but unemployment 4.0%; 10-yr eased to ~5.02%; Fed 25bp still >94% priced. Canada +~24K, unemployment 6.4%; BoC hike ~91-95%; loonie three-week high ~1.4205; USD/JPY ~160.5",
@@ -910,13 +945,6 @@
         "level": "Fed hike ~90-95% priced / 10-yr ~4.97% (Fri)",
         "angle": "With the hike priced and Friday's bond rally showing duration still cushions equity drawdowns, the call is: lock a ~5%+ portfolio yield with 3.9-yr duration now rather than wait for a GIC ceiling of 4.50%. Flag that a hot PCE could re-steepen yields short-term.",
         "tag": "LIVE"
-      },
-      {
-        "name": "Soft Canadian retail flash; loonie's 3rd weekly loss",
-        "reading": "Sept retail +0.8% (mostly price), Oct flash -1.5%; Canadian yields fell; USD/CAD ~1.4325",
-        "level": "Oct flash -1.5% / USD/CAD ~1.43",
-        "angle": "Canada's growth is softening while the Fed still leans hawkish - the policy gap and currency are return drivers a CAD-only income ladder can't capture.",
-        "tag": "LIVE"
       }
     ],
     "competitors": [
@@ -930,9 +958,17 @@
     ]
   },
   "CCM8752": {
-    "asof": "Dec 5, 2026 (Sat, ~1010 UTC): web search found VIX back above 20 Fri Dec 4 (21.83, +18.3% per BigGo; another source 19.99 - unconfirmed vs Cboe), SOX -6.4% vs Russell 2000 -0.2%, and BCRED's Q4 tender: ~9% of shares requested vs a 5% cap. Fund stats and sleeve weights carried forward (page fetches blocked).",
-    "oneliner": "VIX jumped back above 20 as chips fell 6.4% and small caps barely moved - dispersion is back - while Blackstone's BCRED, the first big Q4 private-credit tender, drew requests for ~9% of shares against a 5% cap. Daily-liquid, multi-strategy alternatives give dispersion and liquidity without the gate.",
+    "asof": "Dec 6, 2026 (Sun, ~1008 UTC): weekend - no VIX print (last ~21.83 Fri per BigGo, unconfirmed vs Cboe). Web search found 139 December repurchase offers on SEC file as of Dec 3 (78 BDC/tender TO-I, 61 interval-fund notices; secondary aggregator): HPS Corporate Lending deadline Dec 9, Apollo Debt Solutions Dec 14. Fund data carried forward.",
+    "oneliner": "Private-credit exits peak this month: 139 December repurchase offers are on file at the SEC, with HPS's deadline Dec 9 and Apollo's Dec 14, after Blackstone's BCRED drew ~9% requests against a 5% cap - while a VIX back above 20 heads into a Fed/Nvidia/Broadcom Wednesday. Daily liquidity and uncorrelated sleeves are the pitch.",
     "stats": [
+      {
+        "k": "December tender calendar (as of Dec 3/26)",
+        "v": "139 repurchase offers on SEC file with December deadlines: 78 Schedule TO-I tender offers, 61 Form N-23C3A interval-fund notices; HPS Corporate Lending Fund ~24.1M shares (deadline Dec 9), Apollo Debt Solutions ~28.4M (Dec 14), BCRED ~87.5M (closed Dec 1) (CrowdfundedWealth aggregator via search - verify on EDGAR)"
+      },
+      {
+        "k": "Event-vol calendar (Dec 9-10/26)",
+        "v": "Wed Dec 9: Fed 2pm ET, BoC 9:45am ET, Nvidia's delayed 10-Q, Broadcom Q4 after close, HPS tender deadline; Thu Dec 10: US CPI. VIX last ~21.83 Fri (BigGo; unconfirmed vs Cboe)"
+      },
       {
         "k": "VIX (Fri Dec 4/26)",
         "v": "~21.83 (+18.26% from 18.46) per BigGo; another report 19.99 (+8.29%) - sources differ, Cboe close not confirmed; back above 20 for the first time since Nov 30 on the Nvidia/AI sell-off"
@@ -1184,6 +1220,13 @@
     ],
     "signals": [
       {
+        "name": "139 December tenders on file; event-heavy Wednesday",
+        "reading": "As of Dec 3, 139 December repurchase offers on SEC file (78 tender offers, 61 interval funds); HPS deadline Dec 9, Apollo Dec 14; VIX ~21.8 Fri into a Fed/BoC/Nvidia/Broadcom Wednesday",
+        "level": "139 offers / BCRED 9% asked vs 5% paid / VIX ~21.8",
+        "angle": "Q4 is when private-credit investors find out what 'quarterly liquidity, 5% cap' means. CCM8752 gives alternative return streams with daily fund-level liquidity - lead with that before clients hit a December proration letter.",
+        "tag": "LIVE"
+      },
+      {
         "name": "VIX back above 20; BCRED Q4: ~9% asked, 5% paid",
         "reading": "Fri: VIX ~21.8 (+18%, one source 19.99) as SOX -6.4% while Russell 2000 -0.2%; 10-yr fell ~6bp - bonds cushioned. BCRED Q4 requests ~9% of shares vs 5% cap, fourth straight capped quarter context; Apollo/Ares/Blue Owl tenders expire this month",
         "level": "VIX ~21.8 / BCRED 9% requested vs 5% paid",
@@ -1273,20 +1316,21 @@
         "level": "VIX 35.89 (Fri) / no new gates found",
         "angle": "Use the Fed's own framing: in private credit, liquidity is a choice between being gated and being diluted by fire sales. A daily-liquid alternative pool with market-neutral and long/short sleeves offers diversification without that trade-off.",
         "tag": "LIVE"
-      },
-      {
-        "name": "VIX 35.89, touched ~40: highest since April 2025",
-        "reading": "S&P -3.70% to 6,910.39 (correction), Nasdaq -5.28%, NVDA -14%; VIX +26.2%; 10-yr fell to ~4.97%",
-        "level": "VIX 35.89 vs 28.44 Nov 19",
-        "angle": "Full stress regime. Show advisors how market-neutral, long/short and macro sleeves are designed to behave when equity beta breaks - and that the pool stays daily-liquid while private-credit BDCs gate.",
-        "tag": "LIVE"
       }
     ]
   },
   "ELITE": {
-    "asof": "Dec 5, 2026 (Sat, ~1010 UTC): web search found no new iA Clarington release (latest still the Nov 26 ITIN year-end notice and Nov 23 Active ETF November distributions, payable Dec 9), no Elite allocation change or PIMCO/Loomis Sayles/iAGAM news; Friday's closes, payrolls, yields, VIX and Dec 9 rate odds refreshed; other stats carried forward.",
-    "oneliner": "No Elite Pools change, but a textbook rebalancing week: the S&P rallied to 7,406 then gave it all back Friday (7,297) as Nvidia fell 8% on a late filing, while bonds rallied on a -6K US payrolls print and both the Fed and BoC stay priced to hike Dec 9 - the case for a rebalanced, multi-manager portfolio that doesn't depend on guessing which asset leads next.",
+    "asof": "Dec 6, 2026 (Sun, ~1008 UTC): web search found no new iA Clarington release (latest still the Nov 26 ITIN year-end notice - payable Mon Dec 7 - and Nov 23 Active ETF November distributions, payable Dec 9), no Elite allocation change and no PIMCO/Loomis Sayles/iAGAM sub-advisor news. Market levels carried from Fri Dec 4.",
+    "oneliner": "No Elite Pools change; the week ahead is the story: Fed and BoC both decide Wed Dec 9 (BoC seen making its last hike), Nvidia's delayed 10-Q and Broadcom's results land the same day, and CPI follows Thursday - a concentrated event week that favours a rebalanced, multi-manager core over timing calls.",
     "stats": [
+      {
+        "k": "Week ahead (Dec 7-11/26)",
+        "v": "Mon Dec 7: ITIN year-end distribution payable; Wed Dec 9: BoC 9:45am ET (Desjardins/TD expect 25bp to 2.75% then hold), Fed 2pm ET (hike priced), Nvidia 10-Q due, Broadcom Q4 after close, November Active ETF distributions payable; Thu Dec 10: US CPI"
+      },
+      {
+        "k": "iA Clarington releases (Dec 6 check)",
+        "v": "No new release found since the Nov 26 ITIN year-end notice; no Elite allocation change or PIMCO/Loomis Sayles/iAGAM sub-advisor news; December Active ETF estimated distributions typically ~Dec 19 based on prior years"
+      },
       {
         "k": "Markets wrap (week to Fri Dec 4/26)",
         "v": "S&P 500 7,297.07 (-1.5% Fri, ~flat on the week, +6.6% YTD), Nasdaq 24,186.78 (-2.4% Fri), Dow 50,760.79; TSX 35,458.83 (-0.04% Fri, +1.78% week); US 10-yr ~5.02% (-~6bp); VIX ~21.8 (single source); NVDA -7.8% on a late 10-Q (AP/CNBC/TMX via search)"
@@ -1410,6 +1454,13 @@
     ],
     "signals": [
       {
+        "name": "One Wednesday, five catalysts: the case for a managed core",
+        "reading": "Dec 9: BoC and Fed decisions, Nvidia's delayed 10-Q, Broadcom Q4, Active ETF payouts; CPI Dec 10. No Elite Pools change; S&P 7,297.07 / TSX 35,458.83 (Fri)",
+        "level": "Fed + BoC Dec 9 / CPI Dec 10",
+        "angle": "Clients asking 'should I wait until after Wednesday?' are trying to time five events at once. Elite Pools let professional allocators rebalance through it - the advisor's job is to keep the client invested and on plan.",
+        "tag": "LIVE"
+      },
+      {
         "name": "Week round-trip: equities give back the rally, bonds cushion",
         "reading": "S&P from 7,405.98 Thu to 7,297.07 Fri (-1.5%) on Nvidia's late filing and an OpenAI report; 10-yr -6bp to ~5.02% after payrolls -6K; TSX flat, +1.78% for the week; Fed and BoC both still priced to hike Dec 9; no Elite change",
         "level": "S&P 7,297.07 / 10-yr ~5.02% / TSX 35,458.83",
@@ -1498,13 +1549,6 @@
         "reading": "Weekend: SEC probe of Nvidia's revenue reporting and AI financing deals reported; Fed hike ~90-95% priced; PCE Wed, markets shut Thu; no new Elite announcement",
         "level": "S&P 6,910.39 (Fri) / Fed hike ~90%",
         "angle": "Call advisors before Monday's open: clients seeing the AI headlines want reassurance that someone is rebalancing for them. Elite's multi-manager mix (PIMCO, Loomis, iAGAM) is the 'stay invested, stay balanced' answer.",
-        "tag": "LIVE"
-      },
-      {
-        "name": "S&P in correction, bonds rally: the balanced-portfolio proof point",
-        "reading": "Fri: S&P -3.70% to 6,910.39, Nasdaq -5.28%, VIX 35.89, while the 10-yr fell to ~4.97%; no new Elite announcement",
-        "level": "S&P 6,910.39 / VIX 35.89",
-        "angle": "Stocks down, bonds up - the pools' PIMCO/Loomis fixed-income sleeves did their job. Call concentrated-tech and all-cash clients now; Elite's rebalancing buys equities on weakness without the client having to act. November Active ETF distribution notice likely this week.",
         "tag": "LIVE"
       }
     ],
