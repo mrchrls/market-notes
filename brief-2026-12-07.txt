@@ -1,0 +1,45 @@
+TerritoryIQ Morning Brief - Monday, December 7
+(feed stamp 2026-12-07-1008)
+
+WHAT CHANGED
+All four mandates added one fresh Dec 7 signal plus new Monday stats versus
+yesterday's feed (2026-12-06-1008). Two material adds: Kyodo reports the BoJ told
+the government it will raise its rate to 1.5% from 1.25% at Dec 17-18, and
+Broadcom's pre-print sentiment is now 38.1% bearish vs 2.2% before the prior
+print. Competitor entries (Fidelity, Manulife) are unchanged.
+
+TODAY'S SIGNAL ANGLES
+
+[CCM5604 - LIVE] Japan joins the hiking club: BoJ signals 1.5% for Dec 17-18
+  - BoJ 1.25% -> 1.50% / USD/JPY ~160.8 / USD/CAD ~1.424
+  Angle: Three central banks hiking on different clocks (Fed ~97% priced Wed, BoC
+  poll 2.75%, BoJ Dec 17-18) versus a GIC that locks one rate in one currency -
+  top 5-yr still 4.50%, 4.55% as the ceiling. Best for GIC-renewal calls booked
+  before Wednesday.
+
+[CCM9973 - LIVE] Asia fades the chip bounce; Broadcom sentiment turns bearish
+  into Wednesday - Kospi 5,223.94 / AVGO Q4 Dec 9 AMC / NVDA $138.81 (Fri)
+  Angle: Consensus ~$34.9B / $3.81 with whisper $3.89 and 38% bearish is a low bar
+  if AI revenue lands near $21.7B. Use Wednesday's stack to sell five-layer
+  diversification rather than a chip bet.
+
+[CCM8752 - LIVE] Quiet Monday before a loaded Wednesday; private-credit tender
+  results still pending - VIX ~21.8 (Fri) / BCRED ~9% asked vs 5% cap
+  Angle: The HPS tender deadline lands Dec 9 alongside the Fed, BoC, Nvidia's 10-Q
+  and Broadcom. Daily liquidity versus rationed exits - for any client holding a
+  non-traded BDC.
+
+[ELITE - LIVE] Event week opens soft; no Elite changes
+  - Kospi 5,223.94 / USD/JPY ~160.8 / Fed ~97%
+  Angle: Four central banks and two AI catalysts inside ten days. Answer "should I
+  wait until after Wednesday?" with a professionally rebalanced core - this is the
+  year-end review call.
+
+WORTH KNOWING
+- ITIN's year-end distribution (0.00097/share) is payable today and November
+  Active ETF distributions pay Dec 9; a near-zero year-end payout is a
+  tax-efficiency talking point for non-registered accounts.
+- Manulife Strategic Income Series F AUM is now pinned at $5.58B versus CCM5604's
+  ~$1.1B, MER 0.90% vs our 0.84% - and Daniel Janis III, who built Manulife's
+  flagship, now sub-advises CCM5604.
+- No fresher dated GIC quote was found today; 4.50% / 4.55% carried forward.
