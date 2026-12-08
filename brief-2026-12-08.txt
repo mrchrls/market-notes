@@ -1,0 +1,40 @@
+TerritoryIQ Morning Brief — Tuesday, December 8
+
+WHAT CHANGED
+Each mandate gained one signal and dropped one. Nvidia closed Monday at $130.87 (-5.72%)
+on the material-weakness disclosure, then Korea bounced Tuesday (Kospi +2.00% to 5,328.41);
+BoC pricing firmed to ~80-90%, with all 14 economists in one survey calling 2.75%.
+
+TODAY'S SIGNAL ANGLES
+
+[CCM5604 · LIVE] BoC "slam dunk" Wednesday - but is it the last hike?
+— BoC 2.50% -> 2.75% exp. / US 10-yr ~5.00% / GIC 4.50-4.55%
+Angle: Economists say done at 2.75%; swaps price ~3.25% by late 2027. A GIC buyer bets one
+outcome for five years — we can extend duration on a pause or stay short. Best for
+GIC-renewal calls, booked before Wednesday 9:45am ET.
+
+[CCM8752 · LIVE] VIX ~24 into the Wednesday cluster; private-credit gates still rationing
+— VIX ~23.9 / BCRED 9% asked vs 5% paid
+Angle: Rising vol plus rationed exits, one slide. Daily fund liquidity, no proration letter.
+For clients sitting in non-traded BDCs.
+
+[CCM9973 · LIVE] Nvidia -5.7% Monday, Korea buys the dip Tuesday
+— NVDA $130.87 / Kospi 5,328.41 / AVGO + NVDA 10-Q Wed
+Angle: The US sold the governance story, Korea bought the memory buyback. Five layers means
+clients needn't pick which reaction is right before Wednesday's filing and Broadcom print.
+
+[ELITE · LIVE] Two down days before decision day; no Elite changes
+— S&P 7,222.54 / TSX 35,307.81 / BoC+Fed Dec 9
+Angle: Clients who drifted heavy into AI winners are feeling it. Rebalancing plus the
+PIMCO/Loomis core is the "don't time Wednesday" answer. Pair with year-end tax reviews.
+
+[CCM5604 · LIVE] Japan joins the hiking club: BoJ signals 1.5% for Dec 17-18
+— BoJ 1.25% -> 1.50% / USD/JPY ~160.8 / USD/CAD ~1.424
+Angle: Three central banks hiking on different clocks — the dispersion a go-anywhere income
+mandate trades, versus one rate in one currency locked for five years.
+
+WORTH KNOWING
+• Manulife Strategic Income Series F MER 0.90% vs our 0.84% — and Daniel S. Janis III, who
+  built Manulife's flagship, now sub-advises CCM5604. Their F AUM $5.58B vs ~$1.1B.
+• GIC ceiling unchanged: Oaken 4.50% registered, WealthONE 4.55%. Ratehub flags a Dec/Jan
+  BoC hike could push GIC rates higher — call renewals this week.
