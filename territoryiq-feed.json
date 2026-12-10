@@ -1,9 +1,29 @@
 {
-  "updated": "2026-12-09-1008",
+  "updated": "2026-12-10-1007",
   "CCM9973": {
-    "asof": "Dec 9, 2026 (Wed, ~10:00 UTC): web search confirmed Tue Dec 8 closes (S&P 7,257.08 +0.48%, Nasdaq ~24,026 +~0.8%, Dow 50,738.80; NVDA $129.86 -0.77%, 5th straight loss per most sources) and Wed Asia (Kospi 5,260.88 -1.27%, SK hynix -3.2%, Samsung -2.5%; Nikkei ~-1.1%). Nvidia 10-Q not yet confirmed filed; Broadcom reports after Wed close. Fund page/AUM/MER/holdings carried forward (iaclarington.com and fetch hosts blocked).",
-    "oneliner": "Decision day for the AI layer: Nvidia's 10-Q is due today after a five-session slide, Broadcom reports tonight with options pricing a ~10% move on a $21.7B AI-chip quarter, and the Fed hikes this afternoon - while software, not chips, led Tuesday's bounce. A diversified 5-layer innovation mandate owns the AI build-out without betting on one filing or one earnings call.",
+    "asof": "Dec 10, 2026 (Thu, ~10:00 UTC): web search confirmed Wed Dec 9 closes (S&P 7,258.07 +0.01%, Nasdaq 24,063.38 +0.16%, Dow 50,735.17; NVDA $132.82 +2.28%; MU +11.1% to $739.08; SOX +3.29%), Nvidia's 10-Q filed Wed evening, Broadcom Q4 FY26 beat (AI semis $22.3B, Q1 guide $38.7B / AI $26.0B, ~+4% AH) and Thu Asia (Kospi +1.71% to 5,351.09). Fund page/AUM/MER/holdings carried forward (iaclarington.com and fetch hosts blocked).",
+    "oneliner": "Decision day passed without a break: Nvidia filed its delayed 10-Q with under an hour to spare (stock +2.3%), Broadcom beat and guided AI-chip revenue to $26B next quarter (FY27 AI target raised to ~$125B), and Micron jumped 11% as its $35B buyback opened - chips, memory and custom silicon all leading again. A diversified 5-layer innovation mandate owns that demand without betting on one company's governance.",
     "stats": [
+      {
+        "k": "Indices (Wed Dec 9/26)",
+        "v": "S&P 500 7,258.07 (+0.01%), Nasdaq 24,063.38 (+0.16%), Dow 50,735.17 (-3.63 pts); S&P and Nasdaq were ~-1.4%/-1.5% at the post-Fed lows and the Dow ~-600 pts before a late recovery; Philadelphia Semiconductor Index +3.29%; Microsoft ~-4% (one source: cybersecurity concerns and an EU cloud ruling) (Yahoo/AP table, KuCoin/TechFlow flash via search)"
+      },
+      {
+        "k": "Nvidia (Wed Dec 9/26)",
+        "v": "Closed $132.82 (+$2.96, +2.28%), snapping a 5-day losing streak; delayed Q3 FY27 10-Q filed Wed evening less than 50 minutes before the deadline (first delayed quarterly report since 2006); filing reportedly discloses three US agency investigations, possible export-control fines, securities lawsuits and the material weakness; after-hours swung $125.87 to $136.00 (HeyGoTrade/Yahoo Finance via search; 10-Q text not read directly)"
+      },
+      {
+        "k": "Broadcom Q4 FY26 (reported Wed Dec 9 AMC)",
+        "v": "Revenue $35.44B (+97% y/y) vs ~$34.88B est.; adj. EPS $3.91 vs $3.81; AI semiconductor revenue $22.3B (+245% y/y) vs $21.7B guide; Q1 FY27 guide revenue ~$38.7B (vs ~$37.2B est.) and AI semis $26.0B; FY27 AI outlook raised to ~$125B (from ~$115B, per GuruFocus call highlights); $20B buyback through 2027; gross margin 73% guided to ~71% on memory content; shares ~+4% after hours (CNBC/Benzinga/Broadcom 8-K via search)"
+      },
+      {
+        "k": "Memory (Wed Dec 9/26)",
+        "v": "Micron +11.11% to $739.08 as the CHIPS Act two-year repurchase restriction expired and its ~$35B buyback authorization became usable (Investing.com/Motley Fool/KuCoin via search); Micron reports FQ1 Dec 17"
+      },
+      {
+        "k": "Asia chips (Thu Dec 10/26)",
+        "v": "Kospi +1.71% to 5,351.09 (topped 5,400 intraday); Samsung +2.47% to 186,900 won, SK hynix +3.17% to 1,268,000 won; foreigners still net sold ~457-459B won (5th straight session) while institutions bought (Seoul Economic Daily/Korea Times/Business Recorder)"
+      },
       {
         "k": "Indices (Tue Dec 8/26)",
         "v": "S&P 500 7,257.08 (+0.48%, ~+6% YTD), Nasdaq ~24,026.1 (+~0.8%), Dow 50,738.80 (+318.19, +0.6%), Russell 2000 2,716.49 (-0.3%); software/cybersecurity led (Microsoft ~+4%), chips lagged; NYSE decliners outnumbered advancers 1.25:1 (Greenwich Time/AP, Swingfolio, CEO Economy via search)"
@@ -357,7 +377,7 @@
           "AVGO",
           "TSM"
         ],
-        "choke": "Governance has reached the accounts: Nvidia filed a late-10-Q notice Dec 4 disclosing material weaknesses in internal controls tied to the Huang/Megaspeed probe (no restatement; filing promised by Dec 9); NVDA -7.81% to $138.81, SOX -6.40%, AMD -8.0%, AVGO -7.8%. Demand signals (record Q3, $130B Q4 guide) are unchanged; Micron reports Dec 17.",
+        "choke": "Governance overhang eases but doesn't end: Nvidia filed its delayed 10-Q Dec 9 (disclosing three US agency investigations, possible export fines, lawsuits and a material weakness; NVDA +2.28% to $132.82), while Broadcom's AI semis hit $22.3B (+245%) with a $26.0B next-quarter guide and Micron +11.1% on its $35B buyback - demand is broadening to custom silicon and memory. Governance has reached the accounts: Nvidia filed a late-10-Q notice Dec 4 disclosing material weaknesses in internal controls tied to the Huang/Megaspeed probe (no restatement; filing promised by Dec 9); NVDA -7.81% to $138.81, SOX -6.40%, AMD -8.0%, AVGO -7.8%. Demand signals (record Q3, $130B Q4 guide) are unchanged; Micron reports Dec 17.",
         "note": "NVDA, AVGO and TSM remain top holdings (unweighted); chipmakers led Oct 27-28 gains. Alphabet's higher 2027 capex signal is a read-through positive for accelerator and memory demand (Korea memory names flagged in coverage) | Nov 11/26: SOX ~+5.7% on CoreWeave, but NVDA -8.6% after hours on CEO-removal report - layer is now carrying single-name governance risk. | Nov 12/26: Huang resigned as Nvidia CEO (Kress interim); NVDA -4.34% to $166.19 after a >13% early drop - the market treated it as company-specific (S&P -0.35%), but key-person risk in the layer's largest name is now real; Nov 17 earnings is the next test. | Nov 13/26: NVDA ~-2% to ~$162.85 (-12.75% week), HSBC to Hold; AMD -8.75% - selling spread across the GPU complex, not just NVDA. | Nov 16/26: SOX -5.3%, NVDA $156.14 (lowest since Jul 2025) as a new US remote-access licence rule hit offshore AI data centres serving China-linked users - policy risk joins key-person risk in this layer; NVDA reports tonight. | Nov 18/26: NVDA gave back a ~4% pre-market post-beat gain to close ~-2% to -3% (~$151-152) as Moody's moved its outlook to stable on governance; the market is discounting leadership/China, not demand. | Nov 20/26: NVDA -14.01% to $125.53 (SEC accounting-probe report), AMD -13.25%, MU -13.89%; chips' worst week since 2001 - demand data unchanged, the discount is now governance plus de-risking. | Nov 24/26: NVDA -5.9% to $155.38, chip index -7.9% the day after the +31% rally - the layer is trading on headlines; Dell's +103% revenue (after close) says end-demand is intact. | Dec 4/26: late 10-Q + material-weakness disclosure; NVDA $138.81 (-7.81%); SOX -6.40% - the layer is trading on one name's controls, not on demand."
       },
       {
@@ -400,6 +420,13 @@
       }
     ],
     "signals": [
+      {
+        "name": "Decision day clears: Nvidia files, Broadcom beats, Micron +11%",
+        "reading": "Wed: NVDA +2.28% to $132.82 then filed its delayed 10-Q after the bell; SOX +3.29% with Micron +11.1% on its $35B buyback window; Broadcom beat after the close (AI semis $22.3B, +245%) and guided AI to $26.0B for Q1, shares ~+4% AH. Thu: Kospi +1.71%, SK hynix +3.2%",
+        "level": "NVDA $132.82 / AVGO AI $22.3B -> $26.0B guide / MU $739.08",
+        "angle": "The two binary events advisors were worried about both landed without a break - and the demand signal (custom silicon, memory) came through stronger. Use it to move clients from 'wait for clarity' to a staged entry: the mandate spreads exposure across chips, memory, infra and apps rather than riding one company's governance story.",
+        "tag": "LIVE"
+      },
       {
         "name": "Software leads, chips lag; Asia sells memory into decision day",
         "reading": "Tue: S&P +0.48% to 7,257.08, Nasdaq +~0.8% led by software (MSFT ~+4%) while NVDA slipped 0.77% to $129.86 (5th straight loss). Wed: Kospi -1.27%, SK hynix -3.2%, Samsung -2.5% as foreigners sold ~921B won; Broadcom tonight (options ~10% move), NVDA 10-Q due today",
@@ -497,13 +524,6 @@
         "level": "NVDA $155.38 / ANT $81.90",
         "angle": "Rotation, not collapse: money left chips for healthcare and the Dow the same day Dell posted +103% revenue. A 5-layer mandate captures demand across infra and apps without riding one name's 30% swings.",
         "tag": "LIVE"
-      },
-      {
-        "name": "Huang reinstated: Nvidia +31%, Nasdaq best day since Apr 2025",
-        "reading": "Board brings back Huang 11 days after his exit; Nasdaq +6.51%, S&P +4.73%; Nasdaq 100 still ~15% off its high; SEC probe unresolved; futures eased overnight",
-        "level": "NVDA ~$165.05 (+31.48%) / Nasdaq 24,089.56",
-        "angle": "A -23% week followed by a +31% day in one stock is the case for not owning AI through one name: a 5-layer mandate (energy, chips, infra, models, apps) captures the build-out without the CEO-headline whiplash",
-        "tag": "LIVE"
       }
     ],
     "competitors": [
@@ -517,9 +537,33 @@
     ]
   },
   "CCM5604": {
-    "asof": "Dec 9, 2026 (Wed, ~10:00 UTC, before the 9:45am ET BoC and 2pm ET Fed decisions): web search confirmed RBNZ hike to 3.00% (RBNZ release), BoC swaps ~91% for 2.75%, Fed 25bp ~94% (Saxo), US 10-yr ~5.02-5.03% Tue, TSX 35,425.11, loonie ~1.4250, USD/JPY ~160.5-161.3, Brent ~$90-91. 5-yr GIC: no fresher dated quote (Ratehub Nov: Oaken 4.50% registered). Fund data carried forward.",
-    "oneliner": "Decision day: New Zealand already hiked overnight (OCR 3.00%, more signalled), the BoC (swaps ~91% for 2.75%) and the Fed (~94% for 25bp) follow today, US CPI lands Thursday and the BoJ is flagged for Dec 17-18 with the yen past 160 - a global-rates divergence trade, not a one-country bond bet.",
+    "asof": "Dec 10, 2026 (Thu, ~10:00 UTC): web search confirmed BoC hike to 2.75% (Bank of Canada / BNN Bloomberg / CBC), Fed hike to 4.00-4.25% 12-0 with 2027 median dot 4.6% (federalreserve.gov / CNBC), US 10-yr ~4.96% (-5.5bp, BabyPips/Reuters), USD/JPY ~161.1, USD/CAD ~1.4268 post-BoC (intraday). 5-yr GIC: no fresher dated quote (Ratehub Nov: Oaken 4.50%). Fund data carried forward.",
+    "oneliner": "Twin hikes delivered: the BoC took its rate to 2.75% and dropped its tightening bias (neutral-range midpoint, pause signalled) while the Fed hiked to 4.00-4.25% and pencilled in two more for 2027 - and the US 10-yr still fell to ~4.96%. Policy paths are now diverging country by country, the setup a global total-return income mandate is built for.",
     "stats": [
+      {
+        "k": "BoC (Wed Dec 9/26)",
+        "v": "Overnight rate +25bp to 2.75% (Bank Rate 3.00%, deposit rate 2.70%) - second straight hike, to the midpoint of the neutral range; council debated a hold but reached 'clear consensus' to hike; October's language on possibly needing further hikes was dropped, read as a pause signal; October CPI 3.1% (Bank of Canada / BNN Bloomberg / CBC / BabyPips via search)"
+      },
+      {
+        "k": "Fed (Wed Dec 9/26)",
+        "v": "+25bp to 4.00-4.25%, 12-0 (all 18 participants agreed per CNBC); IORB 4.15% effective Dec 10; median dot for end-2027 4.6%, implying ~two more hikes; Warsh: inflation 'has been elevated', committee 'will deliver price stability' - press-conference tone read as less hawkish than the dots (federalreserve.gov statement / CNBC / Reuters via search)"
+      },
+      {
+        "k": "US rates / FX (Wed Dec 9/26)",
+        "v": "10-yr closed ~4.96% (-5.5bp; some sources 4.97%), 2-yr ~4.80%; 2s/10s 13bp, flattest since Dec 2024; DXY ~104.6 (-0.1% after +0.5% intraday); USD/JPY ~161.1, yen briefly weakest since July (Reuters via Investing.com / BabyPips / ATFX)"
+      },
+      {
+        "k": "USD/CAD / TSX (Wed Dec 9/26)",
+        "v": "Loonie -0.1% to ~1.4268 per USD right after the BoC (Reuters, intraday - not a confirmed close); TSX ~35,683 (+0.73%) per Trading Economics (single source)"
+      },
+      {
+        "k": "Calendar (Dec 10-18/26)",
+        "v": "US November CPI Thu Dec 10 8:30am ET (preview: headline ~3.7% y/y, core ~2.9%); BoJ Dec 17-18 (hike to 1.50% expected); Banxico and other year-end decisions pending"
+      },
+      {
+        "k": "Best 5-yr GIC (Dec 10 check)",
+        "v": "No fresher dated quote; Oaken 4.50% (registered) top per Ratehub (Nov 2026); WealthONE 4.55% (WOWA Dec 2) still the ceiling - the BoC hike may lift GIC offers in coming days"
+      },
       {
         "k": "RBNZ (Wed Dec 9/26)",
         "v": "OCR +25bp to 3.00% from 2.75% by consensus; third hike since the Middle East energy shock; inflation 3.7% (Sep qtr) seen peaking ~4.3% in the Dec qtr; 'further increases likely'; projected peak ~3.50% per one source (RBNZ release/EBC/FinScans via search)"
@@ -866,7 +910,7 @@
       },
       {
         "k": "Bank of Canada",
-        "v": "Overnight rate 2.50% (hiked 25bp Oct 28/26; Bank Rate 2.75% per Canada.ca); next decision Dec 9/26; weak jobs data has cut Dec hike odds to ~30-35%"
+        "v": "Overnight rate 2.75% (hiked 25bp Dec 9/26, second straight; Bank Rate 3.00%); bias to hike dropped - pause signalled; next decision late Jan 2027"
       },
       {
         "k": "Best 5-yr GIC (Canada)",
@@ -902,7 +946,7 @@
       },
       {
         "k": "Fed funds rate (current)",
-        "v": "3.75%-4.00% - held Oct 28/26, 10-2 vote with two dissents in favour of a hike; chair is now Kevin Warsh (per search summary); December hike odds ~85% (Yahoo via search summary)"
+        "v": "4.00%-4.25% - hiked 25bp Dec 9/26, 12-0 (second hike of 2026 under Chair Kevin Warsh); median 2027 dot 4.6% (~two more hikes)"
       }
     ],
     "countries": [
@@ -911,8 +955,8 @@
         "lat": 56,
         "lon": -106,
         "weight": null,
-        "cb": "BoC 2.50%; Dec 9 (9:45am ET) 25bp hike to 2.75% ~91% priced in overnight swaps (Dec 8); most economists see a pause after, swaps still price more in 2027",
-        "fx": "Loonie ~flat near C$1.4250 per USD Tue Dec 8 (near-close); TSX 35,425.11 (+0.36%)",
+        "cb": "BoC 2.75% after a 25bp hike Dec 9/26 (second straight; neutral-range midpoint); October's tightening bias dropped - pause signalled for early 2027",
+        "fx": "Loonie ~1.4268 per USD (-0.1%) right after the decision (intraday); TSX ~35,683 (+0.73%, single source)",
         "note": "Hike delivered on narrow, energy-led inflation (CPI ~3%, seen ~3.5% by year-end) with core near 2% - dissenting economists argued for a hold; Canada 2-yr yield rose from 3.18% (Oct 9) to 3.37% (Oct 26)"
       },
       {
@@ -920,9 +964,9 @@
         "lat": 39.8,
         "lon": -98.6,
         "weight": null,
-        "cb": "Fed 3.75%-4.00%; Dec 9 (2pm ET) 25bp hike ~94% / 50bp ~6% (Saxo, Dec 9); US CPI Thu Dec 10",
-        "fx": "10-yr ~5.02-5.03% Tue Dec 8 (CNBC 5.026%, +2bp)",
-        "note": "Hawkish hold: the market now prices December, not October, as the live meeting"
+        "cb": "Fed 4.00%-4.25% after a 25bp hike Dec 9/26 (12-0); median 2027 dot 4.6% (~two more hikes); US CPI Thu Dec 10",
+        "fx": "10-yr ~4.96% (-5.5bp) Wed Dec 9; 2s/10s 13bp, flattest since Dec 2024; DXY ~104.6",
+        "note": "Hiking cycle continues into 2027 per the dots, but long yields fell on the day - curve flattening"
       },
       {
         "name": "Australia",
@@ -940,7 +984,7 @@
         "weight": null,
         "cb": "Bank of Korea hiked 25bp to 3.25% on Nov 26/26 (5-2 vote); 2027 GDP forecast 4.1%; median view 3.50% in six months [LIVE]",
         "fx": "USD/KRW 1,356.18 (Sep 25/26, best-confirmed print) — carried forward, no fresher update found today",
-        "note": "Direct read-through from the chip/AI supercycle in CCM9973 - the BoK has named that channel as an inflation risk | Mon Nov 23/26: Kospi -5.8% to 4,586.80 (Samsung -5.5%, SK Hynix -4.9%; AP), -17.4% since Nov 1 (Investing.com); KRW not verified | Thu Nov 26/26: BoK hiked to 3.25% (5-2), raised 2027 GDP forecast to 4.1% | Wed Dec 9/26: Kospi -1.27% to 5,260.88, foreigners net sold ~921B won (4th straight session)"
+        "note": "Direct read-through from the chip/AI supercycle in CCM9973 - the BoK has named that channel as an inflation risk | Mon Nov 23/26: Kospi -5.8% to 4,586.80 (Samsung -5.5%, SK Hynix -4.9%; AP), -17.4% since Nov 1 (Investing.com); KRW not verified | Thu Nov 26/26: BoK hiked to 3.25% (5-2), raised 2027 GDP forecast to 4.1% | Wed Dec 9/26: Kospi -1.27% to 5,260.88, foreigners net sold ~921B won (4th straight session) | Thu Dec 10/26: Kospi +1.71% to 5,351.09 post-Fed; foreigners net sold ~457B won (5th straight session)"
       },
       {
         "name": "Japan",
@@ -948,7 +992,7 @@
         "lon": 138.25,
         "weight": null,
         "cb": "BoJ 1.25% (hiked Sep 18/26, 7-2 vote); Dec 17-18 hike to 1.50% widely expected (BabyPips Dec 4); Japan and US issued a joint warning as USD/JPY neared 160",
-        "fx": "USD/JPY ~160.5-161.3 Wed Dec 9 (161.30 print after Ueda flagged a 25bp hike; Kihara: 'high sense of urgency' on FX) - above the 160 line",
+        "fx": "USD/JPY ~161.1 Wed Dec 9 after the Fed, yen briefly weakest since July (ATFX/Reuters) - above the 160 intervention line",
         "note": "Still the most decisive G10 policy story this month — a hike that reads as dovish because of the vote count, not the rate itself"
       },
       {
@@ -961,8 +1005,15 @@
         "note": "Headline inflation ticked up to 3.42% (early Sept) on non-core pressures vs. core 3.79% — sticky core inflation remains the explicit reason cited for the hold"
       }
     ],
-    "basket": "Decision day Dec 9: RBNZ already hiked to 3.00% overnight; BoC 2.50% (~91% priced for 2.75%) and Fed 3.75-4.00% (~94% for 25bp) decide today; BoJ 1.25% to 1.50% expected Dec 17-18 with USD/JPY ~161; BoK 3.25%; US 10-yr ~5.02%; loonie ~1.4250 (Dec 8-9 reads).",
+    "basket": "After Dec 9: BoC 2.75% (pause signalled), Fed 4.00-4.25% (two more 2027 hikes in the dots), RBNZ 3.00%, BoK 3.25%; BoJ 1.25% to 1.50% expected Dec 17-18 with USD/JPY ~161; US 10-yr ~4.96%; loonie ~1.427 (Dec 9 reads).",
     "signals": [
+      {
+        "name": "Both hike; only one says it's done",
+        "reading": "BoC +25bp to 2.75% and dropped its hiking bias (pause signalled); Fed +25bp to 4.00-4.25% with two more hikes pencilled in for 2027. Yet the US 10-yr fell ~5.5bp to ~4.96% and the curve flattened to 13bp - bonds are pricing a late-cycle peak. USD/JPY ~161 ahead of the BoJ",
+        "level": "BoC 2.75% / Fed 4.00-4.25% / 10-yr ~4.96% / GIC ~4.50%",
+        "angle": "With the BoC likely on hold and the Fed still hiking, the Canada-US gap keeps moving - a GIC locks one country's rate for five years; an actively managed global bond fund can follow the divergence (and the yen, peso, won) as it happens. Long-end yields falling after a hike is the classic moment to extend duration.",
+        "tag": "LIVE"
+      },
       {
         "name": "New Zealand hikes overnight; BoC and Fed next",
         "reading": "RBNZ +25bp to 3.00% and signals more; BoC ~91% priced for 2.75% (9:45am ET), Fed ~94% for 25bp (2pm ET); US 10-yr ~5.02%; USD/JPY ~161 with Tokyo warning; loonie ~1.4250; CPI Thursday",
@@ -1060,13 +1111,6 @@
         "level": "DXY ~103.8 / USD/JPY 159.19 / 10-yr ~4.90%",
         "angle": "Three central banks, three different paths this week (Fed hike priced, BoC hawkish talk, BoK likely hike). Divergence is the raw material for an active global bond and currency manager, not a GIC.",
         "tag": "LIVE"
-      },
-      {
-        "name": "Equities +4.7% in a day: the 'income anchor' moment",
-        "reading": "Monday's rebound reversed half of last week's drop; yields' Monday move not confirmed; PCE/GDP Wed is the last big print before a ~90% priced Dec 9 Fed hike; BoK Thu",
-        "level": "S&P 7,237.17 / 10-yr ~4.97% (Fri)",
-        "angle": "Clients chasing the rebound or bailing after the drop both need an anchor: a global income fund with active duration and FX, yielding above a 4.50% GIC, is the steady leg through two-way volatility",
-        "tag": "LIVE"
       }
     ],
     "competitors": [
@@ -1080,9 +1124,21 @@
     ]
   },
   "CCM8752": {
-    "asof": "Dec 9, 2026 (Wed, ~10:00 UTC): web search confirmed VIX ~21.8 Tue close (-~6% from 23.26; Saxo intraday 21.84 with VIX1D +14% to 20.45), Nasdaq/Russell dispersion, BCRED 5% cap (~9% asked) and Cliffwater 4th straight capped quarter (~15% asked). No new Q4 tender results from Apollo/Ares/BlackRock/Blue Owl/HPS. Fund data carried forward.",
-    "oneliner": "Private-credit exits stay rationed - Blackstone's BCRED capped at 5% for a third quarter (~9% asked) and Cliffwater's flagship for a fourth (~15% asked), with Apollo, Ares, BlackRock and Blue Owl tenders expiring through December - while traders pay up for one-day protection into the Fed. Daily liquidity and uncorrelated sleeves are the pitch.",
+    "asof": "Dec 10, 2026 (Thu, ~10:00 UTC): web search confirmed VIX 20.73 Wed close (-5.04%), intraday post-Fed drawdown (S&P ~-1.4%, Dow ~-600 pts) fully reversed, SOX +3.29% vs Microsoft ~-4%; private credit: HLEND tender closed Dec 9 (results not yet reported), Oaktree Dec 11, Apollo ADS Dec 14, Ares Dec 18. Fund data carried forward.",
+    "oneliner": "The Fed hike produced a 1.4% intraday air-pocket that closed flat and the VIX eased to ~20.7 - but under the surface chips rallied 3% while Microsoft fell ~4%, and private-credit exits stay rationed (5% caps, Q4 tenders closing through December). Daily liquidity and uncorrelated, dispersion-harvesting sleeves are the pitch.",
     "stats": [
+      {
+        "k": "VIX (Wed Dec 9/26)",
+        "v": "Closed 20.73 (-5.04%) after the Fed hike; S&P/Nasdaq were ~-1.4%/-1.5% at the post-statement lows and the Dow ~-600 pts before closing flat (KuCoin/TechFlow flash, Yahoo via search; Cboe close not confirmed directly)"
+      },
+      {
+        "k": "Dispersion (Wed Dec 9/26)",
+        "v": "SOX +3.29% and Micron +11.1% vs Microsoft ~-4% with the S&P +0.01%; US 10-yr -5.5bp to ~4.96% - wide single-stock dispersion under a flat index, the long/short and market-neutral opportunity set"
+      },
+      {
+        "k": "Private credit (Dec 10 check)",
+        "v": "No Q4 tender results reported yet; HPS HLEND closed Dec 9, Oaktree Strategic Credit Dec 11, Apollo Debt Solutions Dec 14 (~5% of shares at Dec 31 NAV), Ares Strategic Income Dec 18, Goldman PCC Dec 22, Blue Owl later in December; Q3 reference: ADS 14.7% requested / ~34% accepted, HLEND ~11.5% / 43.7%, ASIF ~13.1% / 38.2% (Investing.com/Wells Fargo, With Intelligence, crowdfundedwealth via search)"
+      },
       {
         "k": "VIX (Tue Dec 8/26)",
         "v": "Closed ~21.83 (-1.43, -6.15% from 23.26), snapping a three-day rise; Saxo: VIX 21.84 while the one-day VIX1D rose ~14% to 20.45 as traders bought protection for the Fed (ad-hoc-news/Saxo via search; Cboe close not confirmed)"
@@ -1374,6 +1430,13 @@
     ],
     "signals": [
       {
+        "name": "Fed air-pocket closes flat; VIX 20.7; dispersion widens",
+        "reading": "Post-Fed the S&P fell ~1.4% intraday then closed +0.01%; VIX -5% to 20.73. Under the surface: SOX +3.3%, Micron +11%, Microsoft ~-4%. Private-credit Q4 tenders closing Dec 9-22 (HLEND, Oaktree, Apollo ADS, Ares) after Q3 requests of 11-15% vs 5% caps",
+        "level": "VIX 20.73 / SOX +3.29% vs MSFT ~-4% / ADS Q3 14.7% asked",
+        "angle": "A flat index hid a 15-point spread between winners and losers - market-neutral and long/short sleeves earn from that spread, not from direction. And while non-traded credit funds ration exits this month, CCM8752 holders keep daily liquidity.",
+        "tag": "LIVE"
+      },
+      {
         "name": "VIX eases to ~21.8, but one-day hedges jump; Cliffwater caps again",
         "reading": "Tue: VIX -6% to ~21.83 while VIX1D rose ~14% into the Fed; index gains masked weak breadth. Private credit: BCRED 5% cap (third quarter, ~9% asked), Cliffwater capped a fourth quarter with ~15% asking out",
         "level": "VIX ~21.8 / VIX1D 20.45 / Cliffwater ~15% asked",
@@ -1470,20 +1533,21 @@
         "level": "VIX ~26.4 / Fear & Greed 18",
         "angle": "Market-neutral and long/short sleeves earn their keep on days like this - wide gaps between winners and losers, not a single market direction.",
         "tag": "LIVE"
-      },
-      {
-        "name": "Whipsaw: S&P -3.7% Friday, +4.7% Monday; VIX ~27",
-        "reading": "Largest up day since Apr 2025 right after a correction; VIX eased to ~26.6 but remains well above ~19 mid-Nov; no new BDC gates found",
-        "level": "VIX ~26.62 vs 35.89 Fri",
-        "angle": "Advisors who sold Friday missed Monday; market-neutral and macro sleeves aim to make timing irrelevant - a low-correlation, daily-liquid core for clients who can't stomach 4% daily swings",
-        "tag": "LIVE"
       }
     ]
   },
   "ELITE": {
-    "asof": "Dec 9, 2026 (Wed, ~10:00 UTC): web search found no new iA Clarington release beyond the Nov 26 ITIN year-end notice (paid Dec 7) and Nov 23 Active ETF November distributions (payable today); no Elite allocation change and no PIMCO/Loomis Sayles/iAGAM news. Tue Dec 8 US/TSX closes and Wed Asia from search.",
-    "oneliner": "No Elite Pools change; today is the story: the BoC and Fed both decide (hikes ~91%/~94% priced) after New Zealand hiked overnight, Nvidia's 10-Q is due and Broadcom reports tonight, with CPI Thursday - a concentrated event day that favours a rebalanced, multi-manager core over timing calls.",
+    "asof": "Dec 10, 2026 (Thu, ~10:00 UTC): web search found no new iA Clarington release beyond the Nov 26 ITIN year-end notice (paid Dec 7) and Nov 23 Active ETF November distributions (paid Dec 9); no Elite allocation change and no PIMCO/Loomis Sayles/iAGAM news. Wed Dec 9 BoC/Fed decisions and US/TSX closes from search.",
+    "oneliner": "No Elite Pools change; the decision day resolved: BoC 2.75% with a pause signalled, Fed 4.00-4.25% with more 2027 hikes in the dots, stocks flat after a 1.4% intraday dip, 10-yr down to ~4.96% - a reminder that a rebalanced, multi-manager core rode out the event cluster without anyone having to time it. CPI today.",
     "stats": [
+      {
+        "k": "iA Clarington releases (Dec 10 check)",
+        "v": "No new release found since the Nov 26 ITIN year-end notice (paid Dec 7) and Nov 23 Active ETF November distributions (paid Dec 9); no Elite allocation change or PIMCO/Loomis Sayles/iAGAM sub-advisor news; December estimated-distribution notice historically ~Dec 19"
+      },
+      {
+        "k": "Markets (Wed Dec 9 / Thu Dec 10 Asia)",
+        "v": "BoC +25bp to 2.75% (pause signalled), Fed +25bp to 4.00-4.25% (12-0); S&P 7,258.07 (+0.01%), Nasdaq 24,063.38 (+0.16%), Dow 50,735.17; TSX ~35,683 (+0.73%, single source); 10-yr ~4.96%; VIX 20.73; Thu: Kospi +1.71%; US CPI 8:30am ET Thu"
+      },
       {
         "k": "iA Clarington releases (Dec 9 check)",
         "v": "No new release found since the Nov 26 ITIN year-end notice ($0.00097/unit, paid Dec 7) and Nov 23 Active ETF November distributions (payable Wed Dec 9); no Elite allocation change or PIMCO/Loomis Sayles/iAGAM sub-advisor news; December Active ETF estimate notice historically ~Dec 19"
@@ -1639,6 +1703,13 @@
     ],
     "signals": [
       {
+        "name": "Decision day absorbed: two hikes, flat stocks, lower yields",
+        "reading": "BoC to 2.75% with a pause signal, Fed to 4.00-4.25% with two more 2027 hikes in the dots; S&P dipped ~1.4% after the statement and closed flat, 10-yr fell to ~4.96%, VIX 20.73; no Elite allocation change",
+        "level": "BoC 2.75% / Fed 4.00-4.25% / S&P 7,258.07 / 10-yr ~4.96%",
+        "angle": "Five catalysts in one day and a balanced portfolio ended where it started - that is the value of a managed core. With the BoC likely pausing, year-end is a natural moment to rebalance and top up a diversified pool rather than chase GIC rates that may have peaked.",
+        "tag": "LIVE"
+      },
+      {
         "name": "Bounce before decision day; no Elite changes",
         "reading": "S&P +0.48% and TSX +0.36% Tue after two down days, led by software; chips still soft (NVDA -0.77%) and Asia sold memory Wed. RBNZ hiked overnight; BoC (2.75%) and Fed hikes expected today; no iA Clarington or sub-advisor news",
         "level": "S&P 7,257.08 / TSX 35,425.11 / BoC+Fed today",
@@ -1734,13 +1805,6 @@
         "reading": "Dow +0.85% to 50,018.70 (first close above 50,000), Nasdaq -1.48%, NVDA -5.9%, ANT below IPO; no new Elite announcement; Nov ETF distribution notice not yet found",
         "level": "Dow 50,018.70 / Nasdaq -1.48%",
         "angle": "Leadership rotated in 24 hours - diversified, rebalanced pools mean clients own both sides instead of chasing yesterday's winner.",
-        "tag": "LIVE"
-      },
-      {
-        "name": "Correction Friday, best day since 2025 Monday: the stay-invested call",
-        "reading": "S&P -3.7% Fri then +4.73% Mon (Nvidia reinstates Huang); no new Elite announcement; Nov ETF distribution notice not yet found",
-        "level": "S&P 7,237.17 / VIX ~26.6",
-        "angle": "A client who sold Friday missed Monday's +4.7%; a rebalanced multi-manager pool (PIMCO, Loomis, iAGAM) removes the timing decision - use this week as the worked example",
         "tag": "LIVE"
       }
     ],
