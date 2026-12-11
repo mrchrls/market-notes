@@ -1,0 +1,23 @@
+TerritoryIQ Morning Brief — Friday, December 11
+
+WHAT CHANGED
+Thursday's selloff is now in the feed: one new signal per mandate, built on the Dec 10 close (S&P 7,046.57 -2.9%, Dow 49,148.59 -3.13%) and Nov CPI 3.7% y/y. New since yesterday: VIX 26.23 (+26.53%), USD/CAD ~1.4395 — a CAD 20-month low — and Asia following (Kospi -5.36%). Competitors unchanged.
+
+TODAY'S SIGNAL ANGLES
+
+[CCM8752 · LIVE] VIX +27% to 26.2 as stocks, sectors and Asia fall together — VIX 26.23 / S&P 7,046.57
+Angle: All 11 GICS sectors fell more than 1.5% — the day a 60/40 learns both halves can drop together. Lead with the VIX jump, then daily liquidity vs capped private credit.
+
+[CCM5604 · LIVE] Fed keeps hiking, BoC pauses: loonie at a 20-month low — USD/CAD ~1.4395 / Jan Fed ~80% / CPI 3.7% / GIC ~4.50%
+Angle: A five-year GIC is a pure Canadian-dollar, Canadian-rate bet — the losing side of this divergence. Open with iA's own Sebastien Mc Mahon on CAD pressure. Best for GIC-renewal conversations.
+
+[CCM9973 · LIVE] Who funds the AI build? Nscale pause + hot CPI = Nasdaq -3% — NVDA $125.57 / Nasdaq 23,334.34
+Angle: The market split AI names paid in cash (Broadcom rose) from those needing borrowed money (Nebius -9.9%, CoreWeave -6.4%). A diversified mandate over a concentrated AI ETF; staged entry for long-horizon clients.
+
+[ELITE · LIVE] Worst day since Nov 20; the weak loonie cushioned Canadians — TSX 34,845.65 / USD/CAD ~1.4395 / VIX 26.23
+Angle: Foreign-currency exposure cushioned the hit when US stocks and the loonie fell together. Use the drawdown to call clients sitting in cash and GICs.
+
+WORTH KNOWING
+- Oaktree Strategic Credit's tender expires 11:59pm ET tonight; HLEND's Q3 ran ~11.5% requested, 43.7% accepted — a live proration proof point for CCM8752.
+- CCM5604 vs Manulife Strategic Income: their Series F MER 0.90% vs our 0.84% — and Daniel S. Janis III, who built Manulife's flagship, now sub-advises ours.
+- No new iA Clarington release since the Nov 26 ITIN notice ($0.00097/unit, paid Dec 7); December distribution estimate historically ~Dec 19.
