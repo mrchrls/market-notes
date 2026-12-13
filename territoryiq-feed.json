@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-12-1008",
+  "updated": "2026-12-13-1007",
   "CCM9973": {
-    "asof": "Dec 12, 2026 (Sat, ~10:00 UTC): web search confirmed Fri Dec 11 closes (AP: S&P 7,066.17 +0.3%, Nasdaq 23,587.96 +1.1%, Dow 48,993.88 -0.3%; week S&P -3.2%, Dow -3.5%), NVDA intraday 52-wk low $123.88 then ~+1.5-2% (TipRanks/CNN), neoclouds still down (CoreWeave ~-7%, Nebius ~-6.6%, IREN ~-12%). Fund page/AUM/MER/holdings carried forward (iaclarington.com and fetch hosts blocked).",
+    "asof": "Dec 13, 2026 (Sun, ~10:00 UTC): weekend - no new closes since Fri Dec 11 (S&P 7,066.17, Nasdaq 23,587.96, NVDA 52-wk low $123.88 carried). Web search confirmed the Reuters 'Wall St Week Ahead' (Dec 11): Oracle and Micron report this week, US retail sales Wed, Lutnick export-control testimony; Nscale detail (Anyscale deal dropped, Anthropic walk-away clause). Fund page/AUM/MER/holdings carried forward (iaclarington.com not reachable).",
     "oneliner": "The AI trade's question moved from 'is demand real' to 'who pays for the build': after Nscale paused its Anthropic site pending financing, Friday's bounce split the layer - chips and software recovered (Nasdaq +1.1%, NVDA off a fresh $123.88 low) while debt-funded neoclouds kept falling. A diversified 5-layer innovation mandate spreads exposure between the funded winners and the leveraged builders instead of betting on one.",
     "stats": [
+      {
+        "k": "Week ahead (Dec 14-18/26)",
+        "v": "Reuters 'Wall St Week Ahead' (Dec 11, via Business Standard): Oracle and Micron earnings are the AI tests after a bruising week (indexes resuming a two-month slide from records); also Nike, General Mills, Lennar; US retail sales Wed, then PPI, manufacturing, housing; Commerce Sec. Lutnick's export-control testimony in focus as the Nvidia fallout spreads. Prior feed dates: Oracle FQ2 Mon Dec 14, Micron FQ1 Thu Dec 17 (single sources)"
+      },
+      {
+        "k": "Nscale / Anthropic detail (Dec 9-10 reports, Dec 13 check)",
+        "v": "Nscale says full financing for the West Virginia Monarch campus is 'not yet secured', targets closing in Q1 2027; the ~$45B Anthropic deal (signed Aug 2026) lets Anthropic walk away if financing/delivery timelines are missed; Nscale also dropped its $1.65B Anyscale acquisition, slowed hiring and delayed its IPO; one report says it needs >=$30B debt+equity; Nvidia guarantee terms not finalized (TechCrunch/TNW/Sifted/ITV via search; figures vary by source)"
+      },
       {
         "k": "Indices (Fri Dec 11/26)",
         "v": "S&P 500 7,066.17 (+19.60, +0.3%), Nasdaq 23,587.96 (+253.62, +1.1%), Dow 48,993.88 (-154.71, -0.3%), Russell 2000 2,646.16 (-0.3%); week: S&P -3.2%, Dow -3.5%, Nasdaq ~-2 to -2.5% (sources differ); bounce helped by a ~6% oil drop and steadier AI data-center stocks (AP 'How major US stock indexes fared Fri 12/11/2026' via search; TipRanks/CNN via search)"
@@ -423,7 +431,7 @@
           "META",
           "GOOGL"
         ],
-        "choke": "Dec 11/26: neoclouds kept falling while chips bounced - CoreWeave ~-7%, Nebius ~-6.6%, IREN ~-12% - the market is pricing financing risk at the builder level. Prior: Dec 10/26: financing is the new chokepoint - Nscale ramped down its Monarch campus (West Virginia, Anthropic tenant, ~$45B over six years) pending Q1 2027 financing; Nebius -9.9%, CoreWeave -6.4%; with the Fed at 4.00-4.25% and more hikes pencilled in, leveraged neocloud build-outs are being repriced. Prior: Oct 28 after-hours earnings split the hyperscalers: Alphabet held 2026 capex at $195-205B and flagged a significant 2027 increase, but missed EPS ($2.67 vs $3.02) and posted -$9.07B free cash flow (shares -9% to -11% AH); Microsoft beat (Azure +48%, EPS $4.89) and said capex accelerates in 2H FY27 as delayed third-party capacity lands (shares up ~3-6% AH). Meta's 2026 capex guide $135-145B (Oct 21, single source). Goldman's 2027 top-5 hyperscaler capex forecast of $1.2T (Sep 28) carries forward. The choke point is shifting from 'will they spend' to 'can they fund it' - cash burn is now being punished",
+        "choke": "Dec 13/26 (weekend): Nscale's Anthropic contract carries a walk-away clause if financing slips (target Q1 2027) and it dropped the $1.65B Anyscale deal - Oracle's report this week is the next read on debt-funded AI builds. Prior: Dec 11/26: neoclouds kept falling while chips bounced - CoreWeave ~-7%, Nebius ~-6.6%, IREN ~-12% - the market is pricing financing risk at the builder level. Prior: Dec 10/26: financing is the new chokepoint - Nscale ramped down its Monarch campus (West Virginia, Anthropic tenant, ~$45B over six years) pending Q1 2027 financing; Nebius -9.9%, CoreWeave -6.4%; with the Fed at 4.00-4.25% and more hikes pencilled in, leveraged neocloud build-outs are being repriced. Prior: Oct 28 after-hours earnings split the hyperscalers: Alphabet held 2026 capex at $195-205B and flagged a significant 2027 increase, but missed EPS ($2.67 vs $3.02) and posted -$9.07B free cash flow (shares -9% to -11% AH); Microsoft beat (Azure +48%, EPS $4.89) and said capex accelerates in 2H FY27 as delayed third-party capacity lands (shares up ~3-6% AH). Meta's 2026 capex guide $135-145B (Oct 21, single source). Goldman's 2027 top-5 hyperscaler capex forecast of $1.2T (Sep 28) carries forward. The choke point is shifting from 'will they spend' to 'can they fund it' - cash burn is now being punished",
         "note": "AMZN, MSFT, META and GOOGL remain confirmed top holdings. Alphabet/Microsoft divergence is a clean, honest talking point: capex demand is intact, but investors now discriminate on free cash flow - supports active selection inside the theme | Nov 11/26: CoreWeave Q3 backlog ~$132.5B, FY26 capex $37-39B, ~$9B customer prepayments expected next 3 months - neocloud demand still outrunning supply. | Nov 24/26: Dell FQ3 revenue $54.9B (+103% y/y) vs ~$49.3B expected - AI server build-out still accelerating."
       },
       {
@@ -452,6 +460,13 @@
       }
     ],
     "signals": [
+      {
+        "name": "Weekend pause: Oracle and Micron are this week's AI verdict",
+        "reading": "No trading since Friday's split (chips up, neoclouds down). This week: Oracle (most debt-funded hyperscale builder) and Micron (memory/HBM) report; retail sales Wed; Lutnick testifies on export controls. Nscale's Anthropic deal can be cancelled if financing misses its Q1 2027 target",
+        "level": "S&P 7,066.17 / NVDA low $123.88 / Oracle + Micron this week",
+        "angle": "Call advisors before Monday: the AI question this week is balance sheets (Oracle, Nscale) vs. demand (Micron HBM). A 5-layer mandate owns both sides - position CCM9973/ITIN as the way to stay in the theme without having to guess which earnings print lands.",
+        "tag": "LIVE"
+      },
       {
         "name": "Chips bounce, neoclouds don't: the market sorts AI by balance sheet",
         "reading": "Fri: Nasdaq +1.1%, S&P +0.3% after Thursday's -2.9%; NVDA hit a new 52-week low ($123.88) intraday then closed up ~1.5-2%, but CoreWeave (~-7%), Nebius (~-6.6%) and IREN (~-12%) kept sliding on financing worries. Week: S&P -3.2%, Dow -3.5%, NVDA ~-8%",
@@ -576,9 +591,17 @@
     ]
   },
   "CCM5604": {
-    "asof": "Dec 12, 2026 (Sat, ~10:00 UTC): web search confirmed Fri Dec 11: oil -~6% (Brent $84.77, WTI $77.20 settles per Reuters-based wraps), US 10-yr ~4.88-4.90% (sources differ), loonie ~69.54-69.59 US cents (~1.437-1.438 USD/CAD, near the 20-month low), TSX 34,711.97 (-0.38%, week -2.11%), USD/JPY ~161.1 into BoJ Dec 17-18 (Reuters poll: all 70 economists expect 1.50%). No fresher dated 5-yr GIC quote. Fund data carried forward.",
+    "asof": "Dec 13, 2026 (Sun, ~10:00 UTC): weekend - no new market closes (Fri Dec 11 carried: Brent $84.77, US 10-yr ~4.89%, USD/CAD ~1.437, USD/JPY ~161). Web search confirmed BoJ Dec 17-18 preview (hike to 1.50% expected, highest since 1995) and a Ratehub December 2026 GIC page (Oaken 4.45% registered / Saven 4.50% 5-yr). Fund data carried forward.",
     "oneliner": "The divergence is now in the currency: the Fed is still hiking (17 of 18 officials see higher rates next year) while the BoC signalled a pause, and the loonie sits near a 20-month low (~69.5 US cents) even as oil fell 6% Friday. A Canadian GIC can't follow that gap; an actively managed global bond fund holding foreign currencies and duration can.",
     "stats": [
+      {
+        "k": "Best 5-yr GIC (Dec 13 check)",
+        "v": "Ratehub December 2026 page: Oaken Financial 4.45% (registered, 5-yr) and Saven Financial 4.50% (non-registered, non-redeemable); Ratehub notes top GIC rates now exceed 4% after the BoC's Dec 9 hike; WealthONE 4.55% (WOWA Dec 2) still the ceiling seen"
+      },
+      {
+        "k": "BoJ Dec 17-18 (Dec 13 check)",
+        "v": "25bp hike to 1.50% near-fully priced (Reuters poll: all 70 economists) - highest since 1995 and third hike of 2026; yen near 160 per USD; ~60% of poll see 1.75% by end-March, though Reuters sources say the BoJ is reluctant to move again in January; guidance matters more than the hike (InvestingLive/The Standard/Zawya via search)"
+      },
       {
         "k": "Oil / US rates (Fri Dec 11/26)",
         "v": "Brent $84.77, WTI $77.20 - both ~-6% on Middle East political news (Reuters-based wraps via search); US 10-yr ~4.88-4.90% close (sources differ), down from ~4.96% as cheaper oil eased inflation fears; Fed speakers kept hike talk alive"
@@ -1087,6 +1110,13 @@
     "basket": "After Dec 9-11: Fed 4.00-4.25% with a January hike ~80% priced after 3.7% CPI; BoC 2.75% (pause signalled); RBNZ 3.00%, BoK 3.25%; BoJ 1.25% to 1.50% expected Dec 17-18 with USD/JPY ~161; oil -6% Fri (Brent $84.77); US 10-yr ~4.89%; loonie ~69.5 US cents (near 20-month low).",
     "signals": [
       {
+        "name": "BoJ week: Japan hikes to a 30-year high while CAD sits at a 20-month low",
+        "reading": "BoJ Thu-Fri expected to lift to 1.50% (highest since 1995); market focus is Ueda's guidance with USD/JPY ~161. US retail sales Wed. Best 5-yr GIC ~4.45-4.55% after the BoC's Dec 9 hike",
+        "level": "BoJ 1.50% exp. / USD/JPY ~161 / GIC 4.45-4.55%",
+        "angle": "Three central banks, three directions in one week (Fed hiking, BoC pausing, BoJ hiking from near zero). A GIC renewal locks one of them for five years; an actively managed global total-return bond fund can trade the yen and duration around each decision.",
+        "tag": "LIVE"
+      },
+      {
         "name": "Oil -6%, yields dip, loonie stuck near 20-month low",
         "reading": "Fri: Brent -~6% to $84.77, US 10-yr down to ~4.89%, but CAD stayed ~69.5 US cents - cheaper oil removes a CAD support while the Fed keeps hiking. BoJ next Thu-Fri: all 70 Reuters-poll economists expect 1.50%; USD/JPY ~161",
         "level": "10-yr ~4.89% / USD/CAD ~1.437 / Brent $84.77 / BoJ Dec 18",
@@ -1210,9 +1240,13 @@
     ]
   },
   "CCM8752": {
-    "asof": "Dec 12, 2026 (Sat, ~10:00 UTC): web search confirmed Fri Dec 11: VIX ~23.25-23.62 (down ~10-11% from Thu's 26.23-26.28, sources differ), S&P +0.3% / Dow -0.3% with neoclouds -7% to -12% while NVDA bounced; oil -6%. Private credit: Oaktree Strategic Credit Q4 tender (up to 9.39M shares, NAV Dec 31) expired Dec 11 - results not yet filed (SEC SC TO-I). Fund data carried forward.",
+    "asof": "Dec 13, 2026 (Sun, ~10:00 UTC): weekend - no new VIX print (Fri Dec 11 ~23.3 carried). Private credit: no new Q4 tender results found (Oaktree closed Dec 11, results pending; Apollo Debt Solutions deadline Mon Dec 14); latest confirmed: Cliffwater ~5% paid vs ~15% requested, BCRED requests dipped. Fund data carried forward.",
     "oneliner": "When the S&P falls 2.9% in a day and the VIX jumps 27%, the question is what in the portfolio doesn't move with stocks - CCM8752's market-neutral, macro and alternative-bond sleeves are built for that, with daily liquidity while non-traded credit funds ration exits.",
     "stats": [
+      {
+        "k": "Private credit (Dec 13 check)",
+        "v": "No new tender results; Apollo Debt Solutions Q4 tender deadline Mon Dec 14 (SEC list carried); Cliffwater flagship ~5% bought back vs ~15% requested (Bloomberg Dec 3, corroborated); BCRED requests dipped; private-wealth credit fundraising -49% to $46.5B in 2026 through October (Robert A. Stanger via Gulf Times)"
+      },
       {
         "k": "VIX (Fri Dec 11/26)",
         "v": "~23.25 (Reuters-based wrap, ~-11%) to 23.62 at 3:59pm (~-10%) - sources differ; Thursday close 26.23-26.28; still above the ~18.5-21 range of early December (search summaries; Cboe close not confirmed directly)"
@@ -1540,6 +1574,13 @@
     ],
     "signals": [
       {
+        "name": "Event-heavy week with VIX already ~23",
+        "reading": "Oracle and Micron earnings, US retail sales, BoJ hike and Lutnick testimony all land this week with VIX still elevated (~23.3 Fri). Apollo's Q4 private-credit tender closes Mon",
+        "level": "VIX ~23.3 / Apollo ADS deadline Dec 14",
+        "angle": "Earnings-driven dispersion inside AI is what market-neutral and long/short sleeves harvest; contrast daily-liquid CCM8752 with private-credit funds paying ~5% of requests this quarter.",
+        "tag": "LIVE"
+      },
+      {
         "name": "VIX eases to ~23 but stays elevated; neoclouds -7% to -12%",
         "reading": "Fri: VIX fell ~10% from 26.2 to ~23.3-23.6, S&P +0.3%, but the AI complex split - NVDA bounced off a new 52-week low while CoreWeave, Nebius and IREN kept falling on financing concerns. Week: S&P -3.2%, Dow -3.5%. Oaktree's Q4 tender closed Dec 11; results pending, Apollo ADS next (Dec 14)",
         "level": "VIX ~23.3 / S&P 7,066.17 / NVDA vs CRWV ~9-pt spread",
@@ -1654,9 +1695,13 @@
     ]
   },
   "ELITE": {
-    "asof": "Dec 12, 2026 (Sat, ~10:00 UTC): web search found no new iA Clarington release beyond the Nov 26 ITIN year-end notice (paid Dec 7) and Nov 23 Active ETF distributions (paid Dec 9); no Elite allocation change and no PIMCO/Loomis Sayles/iAGAM news. Fri Dec 11 closes from search: S&P 7,066.17, Dow 48,993.88, TSX 34,711.97, VIX ~23.3, 10-yr ~4.89%, oil -6%.",
+    "asof": "Dec 13, 2026 (Sun, ~10:00 UTC): web search found no new iA Clarington release (latest still Nov 26 ITIN year-end notice and Nov 23 Active ETF distributions); no Elite allocation change, no PIMCO/Loomis Sayles/iAGAM news. Weekend - market data carried from Fri Dec 11.",
     "oneliner": "No Elite Pools change; a -3% week for the S&P and -2.1% for the TSX ended with bonds doing their job - the US 10-yr fell to ~4.89% as oil dropped 6% Friday - a reminder that a rebalanced, multi-manager core with a fixed-income anchor absorbs a week like this without anyone having to time it.",
     "stats": [
+      {
+        "k": "iA Clarington releases (Dec 13 check)",
+        "v": "No new release found; firm AUM 'over $26 billion as of Oct 31, 2026' per its Nov releases; December estimated-distribution notice historically ~Dec 19; week ahead: Oracle/Micron earnings, BoJ Dec 17-18, US retail sales Wed"
+      },
       {
         "k": "iA Clarington releases (Dec 12 check)",
         "v": "No new release found since the Nov 26 ITIN year-end notice ($0.00097/unit, paid Dec 7) and Nov 23 Active ETF November distributions (paid Dec 9); no Elite allocation change or PIMCO/Loomis Sayles/iAGAM sub-advisor news; December estimated-distribution notice historically ~Dec 19"
