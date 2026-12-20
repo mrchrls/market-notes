@@ -1,9 +1,13 @@
 {
-  "updated": "2026-12-19-1008",
+  "updated": "2026-12-20-1007",
   "CCM9973": {
-    "asof": "Dec 19, 2026 (Sat, ~10:10 UTC): web search confirmed Friday's closes (S&P 7,301.33 +1.46%, Dow 49,574.63 +1.23%, Nasdaq 24,888.18 +1.92%; third straight gain), Micron -6.2% on export-control/China guidance caveats with SOX +0.1%, Nvidia closed higher (level unconfirmed) (Reuters/Baystreet via search). Fund page/AUM/MER/holdings carried forward (iaclarington.com not reachable).",
+    "asof": "Dec 20, 2026 (Sun, ~10:10 UTC): weekend check - no new AI/chip, Nvidia or Micron news found since Friday's close (S&P 7,301.33, Nasdaq 24,888.18; third straight gain); no new iA Clarington release. Fund page/AUM/MER/holdings carried forward (iaclarington.com not reachable from this session).",
     "oneliner": "Micron posted a record $63.6B quarter, rose 7%, then fell 6% the next day once it flagged export controls and China - while the S&P made its best three-day run since April 2025. AI demand is real; single names swing on policy and expectations. A diversified 5-layer innovation mandate keeps clients in the demand story without riding every single-name lurch.",
     "stats": [
+      {
+        "k": "Weekend check (Sun Dec 20/26)",
+        "v": "No new AI/semiconductor headline found over the weekend; last confirmed closes Fri Dec 18: S&P 7,301.33 (+1.46%), Nasdaq 24,888.18 (+1.92%), Micron -6.2%; holiday-shortened week ahead (US markets closed Dec 25) (via search)"
+      },
       {
         "k": "Indices (Fri Dec 18/26)",
         "v": "S&P 500 7,301.33 (+104.73, +1.46%), Dow 49,574.63 (+600.84, +1.23%), Nasdaq 24,888.18 (+1.92%); third straight gain, S&P +5.9% / Nasdaq +7.7% over three sessions (biggest 3-day gains since Apr 2025); all 11 S&P sectors up; record ~$8.3T options expiry (Reuters/Baystreet via search)"
@@ -553,6 +557,13 @@
     ],
     "signals": [
       {
+        "name": "Weekend pause after the 3-day AI rebound",
+        "reading": "No new AI or chip news over the weekend. Friday left the S&P at 7,301.33 and Nasdaq at 24,888.18 after a +5.9% / +7.7% three-day run, with Micron -6.2% on export-control caveats. Holiday-shortened week ahead",
+        "level": "S&P 7,301.33 / Nasdaq 24,888.18 / MU -6.2% Fri",
+        "angle": "Year-end review week: clients who sat out the December drawdown are asking whether they missed it. A diversified 5-layer AI fund lets them re-enter the theme without betting on one chip name that swings 6-12% on Washington headlines.",
+        "tag": "LIVE"
+      },
+      {
         "name": "Micron -6% on China and export-control caveats; market rallies anyway",
         "reading": "Fri: S&P +1.46% to 7,301.33, Nasdaq +1.92% to 24,888.18 - third straight gain (S&P +5.9% in three days). Micron fell 6.2% after its record quarter as guidance flagged export controls and China weakness; SOX only +0.1%, but all 11 sectors rose and Nvidia closed higher",
         "level": "S&P 7,301.33 / Nasdaq 24,888.18 / MU -6.2% / SOX +0.1%",
@@ -691,13 +702,6 @@
         "level": "SK hynix +11.44% / S&P fut 7,338",
         "angle": "Leadership is broadening from Nvidia to memory - the point of a layered AI portfolio rather than a single-stock bet; flag governance headline risk this week",
         "tag": "LIVE"
-      },
-      {
-        "name": "Memory and Anthropic lead the Black Friday rebound; Nvidia lags",
-        "reading": "Sandisk +16%, Micron +7.6%, SOX ~+4.7%, ANT +11% to $91.88 (above its $83 IPO); NVDA only +0.8% and on S&P negative watch; Nasdaq +6.7% on the week",
-        "level": "Nasdaq 24,129.50 / ANT $91.88",
-        "angle": "Last week's laggard became this week's leader inside the same theme - the case for owning all five AI layers through CCM9973/ITIN rather than chasing one name; use the rebound to restart staged DCA, not to chase",
-        "tag": "LIVE"
       }
     ],
     "competitors": [
@@ -711,9 +715,17 @@
     ]
   },
   "CCM5604": {
-    "asof": "Dec 19, 2026 (Sat, ~10:10 UTC): web search confirmed BoJ Dec 18 hike to 1.50% (7-2; Reuters/Nikkei), USD/JPY ~161.4-162, US 10-yr ~4.975% Fri close, loonie ~69.33 US cents, Fed 4.00-4.25% / BoC 2.75% unchanged; best 5-yr GIC 4.55% (WealthONE, GrowSimple Dec 13 check). Fund page/yield/duration/AUM/MER carried forward.",
+    "asof": "Dec 20, 2026 (Sun, ~10:10 UTC): weekend check - no new central-bank decisions; Fed 4.00-4.25%, BoC 2.75% (next Jan 27), BoJ 1.50% carried from Friday; best 5-yr GIC ~4.50-4.55% (Ratehub: Saven/Hubert 4.50%, Oaken 4.45% registered; WealthONE 4.55% per Dec 13 GrowSimple check). Fund page/yield/duration/AUM/MER carried forward.",
     "oneliner": "Japan just hiked to a 31-year high while the Fed is still hiking and the BoC sits at 2.75% on 2.4% inflation - and the loonie is stuck near 69 US cents. A Canadian GIC locks one rate in one currency; an actively managed global bond fund can own duration and currencies where the policy gaps are widest.",
     "stats": [
+      {
+        "k": "Best 5-yr GIC (Dec 20 check)",
+        "v": "Ratehub pages: top 5-yr ~4.50% (Saven Financial, Hubert Financial 4.50%; Oaken 4.45% registered; Achieva 4.40%) - WealthONE 4.55% (GrowSimple, Dec 13) still the high mark; pages may be cached"
+      },
+      {
+        "k": "Policy rates (Dec 20 check)",
+        "v": "No new decisions over the weekend: Fed 4.00-4.25%, BoC 2.75% (next Jan 27, 2027), BoJ 1.50% after Dec 18 hike; last confirmed US 10-yr ~4.975%, loonie ~69.33 US cents (Fri)"
+      },
       {
         "k": "BoJ (Fri Dec 18/26)",
         "v": "Hiked 25bp to 1.50% from 1.25% (31-year high), vote 7-2; statement says accommodative conditions maintained, signalling more hikes (next expected ~March); Ueda gave no timetable - yen rose ~0.4% to ~160.9 then gave it all back; USD/JPY ~161.4-162 (Reuters/Nikkei/XTB via search)"
@@ -1310,6 +1322,13 @@
     "basket": "Week of Dec 14: Fed 4.00-4.25% (hiking bias); BoC 2.75% (Jan 27 hold ~84% priced after Nov CPI 2.4%); BoJ hiked to 1.50% Dec 18 (7-2); RBNZ 3.00%, BoK 3.25%; US 10-yr ~4.975% (Fri); loonie ~69.33 US cents.",
     "signals": [
       {
+        "name": "Quiet weekend: three central banks, three directions",
+        "reading": "No new policy moves. Fed 4.00-4.25% (hiking), BoC 2.75% (pause expected Jan 27), BoJ 1.50% (just hiked). US 10-yr ~4.975%, loonie ~69.3 US cents as of Friday. Best 5-yr GIC ~4.50-4.55%",
+        "level": "Fed 4.00-4.25% / BoC 2.75% / BoJ 1.50% / GIC ~4.50-4.55%",
+        "angle": "GIC season is starting (RRSP/year-end renewals): a 4.5% GIC locks one currency and one rate for five years, while policy rates are diverging globally - the case for an actively managed global income sleeve alongside it.",
+        "tag": "LIVE"
+      },
+      {
         "name": "BoJ hikes to 1.50%, yen still weak; US 10-yr near 4.98%",
         "reading": "BoJ raised 25bp to 1.50% (31-yr high, 7-2 vote) and signalled more, but Ueda gave no timetable so the yen gave back its gain (USD/JPY ~161.4-162). Fed 4.00-4.25%, BoC 2.75% (pause expected Jan 27). US 10-yr ~4.975%; USD heading for an 8th weekly gain; loonie ~69.3 US cents. Best 5-yr GIC 4.55%",
         "level": "BoJ 1.50% / Fed 4.00-4.25% / BoC 2.75% / 10-yr ~4.98% / GIC 4.55%",
@@ -1448,13 +1467,6 @@
         "level": "BoC ~80% / BoJ ~86% / Fed 92-98%",
         "angle": "Three central banks hiking into December - a flexible, multi-currency income mandate can move duration and FX as data land, a GIC cannot",
         "tag": "LIVE"
-      },
-      {
-        "name": "BoC hike odds jump to ~77% as the loonie posts a weekly gain",
-        "reading": "USD/CAD ~1.4245 (+0.7% week for CAD); BoC Dec 9 hike ~77%; Fed hike ~99-100%; US 10-yr ~4.90%; Canada Q3 GDP Monday",
-        "level": "USD/CAD ~1.4245 / BoC ~77% / GIC 4.55%",
-        "angle": "With both central banks likely hiking Dec 9, GIC buyers are locking in at a possible rate peak with zero flexibility; CCM5604 keeps duration and currency active and yields above the 4.50-4.55% GIC ceiling - book the call before Monday's GDP print",
-        "tag": "LIVE"
       }
     ],
     "competitors": [
@@ -1468,9 +1480,17 @@
     ]
   },
   "CCM8752": {
-    "asof": "Dec 19, 2026 (Sat, ~10:10 UTC): web search confirmed Friday's S&P +1.46% (third straight gain, +5.9% in three sessions) on record ~$8.3T options expiry, Micron -6.2%; VIX reported below 20 (close unconfirmed); private credit: Cliffwater 5% of ~15% with S&P rating cut to A-. Fund page/returns/AUM/MER/sleeve weights carried forward.",
+    "asof": "Dec 20, 2026 (Sun, ~10:10 UTC): weekend check - new data point: VIX closed 23.77 on Wed Dec 16 (single web source); Friday's sub-20 reading still unconfirmed; no new private-credit gating found (Cliffwater 5% of ~15% latest). Fund page/returns/AUM/MER/sleeve weights carried forward.",
     "oneliner": "When the S&P falls 2.9% in a day and the VIX jumps 27%, the question is what in the portfolio doesn't move with stocks - CCM8752's market-neutral, macro and alternative-bond sleeves are built for that, with daily liquidity while non-traded credit funds ration exits.",
     "stats": [
+      {
+        "k": "VIX (Dec 20 check)",
+        "v": "Wed Dec 16 close 23.77 (single web source, page dated Dec 17); Dec 11 close 23.25 confirmed by two sources; Friday Dec 18 close still not confirmed (reported below 20); Cboe/FRED not reachable"
+      },
+      {
+        "k": "Private credit (Dec 20 check)",
+        "v": "No new gating news found; latest unchanged: Cliffwater ~$30B fund 5% repurchased vs ~15% requested (fourth straight capped quarter, priced Dec 1); BCRED Q4 inflows ~$650M incl. DRIP, new sales est. <$100M in December (Gleaner/Bloomberg, Dec 6)"
+      },
       {
         "k": "Dispersion (Fri Dec 18/26)",
         "v": "S&P +1.46%, all 11 sectors up, yet Micron -6.2% and SOX only +0.1% on record ~$8.3T options expiry; S&P +5.9% / Nasdaq +7.7% over three sessions after a -6% December slide (Reuters via search)"
@@ -1870,6 +1890,13 @@
     ],
     "signals": [
       {
+        "name": "VIX ~24 mid-week to reportedly <20 Friday: a regime flip in days",
+        "reading": "Newly found: VIX closed 23.77 Wed Dec 16; reports say it fell below 20 Friday after the 3-day +5.9% S&P rally (close unconfirmed). Private credit unchanged: Cliffwater paying 5% of ~15% requested; BCRED December new sales est. under $100M",
+        "level": "VIX 23.77 (Dec 16) / <20 Fri (unconfirmed) / Cliffwater 5% of ~15%",
+        "angle": "Volatility swung from stress to calm inside one week - the type of tape where market-neutral and macro sleeves add value without a call on direction, and daily liquidity contrasts with private-credit funds still rationing exits.",
+        "tag": "LIVE"
+      },
+      {
         "name": "VIX slips under 20 after a 3-day +5.9% rip: calm returns, exits still rationed",
         "reading": "Fri: S&P +1.46% to 7,301.33 on record options expiry; three-day S&P gain 5.9% after a -6% December. VIX reportedly back below 20 (close unconfirmed). Micron -6.2% while all sectors rose. Private credit: Cliffwater still paying 5% of ~15% asked, rating cut to A-",
         "level": "S&P +5.9% in 3 days / VIX <20 (unconfirmed) / Cliffwater 5% of ~15%",
@@ -2008,20 +2035,17 @@
         "level": "VIX 23.81 (Fri) / S&P fut +0.41%",
         "angle": "Volatility has eased but the event calendar is dense - a market-neutral/macro sleeve mix is the hedge for binary weeks, with daily liquidity unlike gated private credit",
         "tag": "LIVE"
-      },
-      {
-        "name": "VIX back to ~24 as the S&P posts its best week in over a year",
-        "reading": "VIX 23.81 Fri (-11%; -34% week from 35.89); S&P +5.6% week; leadership flipped from Nvidia to memory chips within days; no new private-credit gates",
-        "level": "VIX 23.81 vs 35.89 a week ago",
-        "angle": "Fear spiked and faded in five sessions - clients who sold the low missed the rebound; CCM8752's market-neutral and macro sleeves are built to harvest exactly that dispersion with daily liquidity, unlike 5%-gated private-credit BDCs",
-        "tag": "LIVE"
       }
     ]
   },
   "ELITE": {
-    "asof": "Dec 19, 2026 (Sat, ~10:10 UTC): web search found no new iA Clarington release and no PIMCO/Loomis Sayles/iAGAM sub-advisor news; confirmed Friday closes (S&P 7,301.33 +1.46%, Dow 49,574.63, Nasdaq 24,888.18, TSX 34,779.31 per Baystreet), BoJ 1.50%, US 10-yr ~4.975%. Pool allocations/roster carried forward; December distribution estimates not yet found.",
+    "asof": "Dec 20, 2026 (Sun, ~10:10 UTC): web search found no December 2026 estimated-distribution release yet (2024 and 2025 notices both came Dec 19) and no PIMCO/Loomis Sayles/iAGAM sub-advisor news; markets closed for the weekend. Pool allocations/roster carried forward.",
     "oneliner": "No Elite Pools change; the S&P went from -6% for December on Tuesday to a 5.9% three-day rebound by Friday - a reminder that a rebalanced, multi-manager core with a fixed-income anchor captures recoveries no one can time.",
     "stats": [
+      {
+        "k": "iA Clarington releases (Dec 20 check)",
+        "v": "No new release indexed; December 2026 estimated-distribution notice not found (Dec 2024 and Dec 2025 notices were both issued Dec 19, finals ~Dec 30); latest found Nov 26 (ITIN year-end $0.00097, paid Dec 7) and Nov 23 (Active ETF November distributions, paid Dec 9)"
+      },
       {
         "k": "iA Clarington releases (Dec 19 check)",
         "v": "No new release found (December 2026 estimated-distribution notice not yet indexed; historically ~Dec 19); latest Nov 26 (ITIN year-end distribution $0.00097, paid Dec 7) and Nov 23 (Active ETF November distributions, paid Dec 9); no PIMCO/Loomis Sayles/iAGAM sub-advisor news"
@@ -2253,6 +2277,13 @@
     ],
     "signals": [
       {
+        "name": "Year-end distribution notice still pending; no Elite changes",
+        "reading": "Weekend: no iA Clarington release and no PIMCO/Loomis Sayles/iAGAM news found. The December estimated-distribution notice (Dec 19 in 2024 and 2025) was not indexed at check time. Last closes: S&P 7,301.33, TSX 34,779.31",
+        "level": "S&P 7,301.33 / TSX 34,779.31 / 10-yr ~4.98%",
+        "angle": "Before year-end, confirm whether clients in non-registered pool accounts expect a reinvested year-end distribution - getting ahead of the T3/T5 question is an easy service call.",
+        "tag": "LIVE"
+      },
+      {
         "name": "Three-day +5.9% rebound erases most of December; no Elite changes",
         "reading": "Fri: S&P +1.46% to 7,301.33, TSX +249 to 34,779.31, third straight gain for both; BoJ hiked to 1.50%; US 10-yr ~4.975%. No iA Clarington or sub-advisor news; December distribution estimates expected imminently",
         "level": "S&P 7,301.33 / TSX 34,779.31 / 10-yr ~4.98% / loonie ~69.33c",
@@ -2391,15 +2422,8 @@
         "level": "S&P 7,297.49 / TSX 34,839.87",
         "angle": "Use the rebound and year-end distribution season to review drift and tax-loss positions; the Elite Pools/Unified Portfolios rebalance for the client so they don't have to time a market that flipped twice in one week",
         "tag": "LIVE"
-      },
-      {
-        "name": "November distributions confirmed; year-end season starts",
-        "reading": "Nov 23 notice: record Nov 30, pay Dec 9 (ISCB 0.03990); ITIN year-end 0.00097; no new Elite announcement; TSX at an eight-day high Thu",
-        "level": "ISCB 0.03990 / record Nov 30",
-        "angle": "Use the year-end distribution calendar as a reason to call: review Elite/Unified rebalancing and tax-loss harvesting before Dec 31 after a volatile November",
-        "tag": "LIVE"
       }
     ],
-    "compositionNote": "No Elite Pools or Unified Portfolios allocation, rebalancing or sub-advisor change was announced as of Nov 13/26; the latest iA Clarington release found is the Oct 23/26 Active ETF distributions notice (payable Nov 10). Underlying-manager roster carried forward: PIMCO Monthly Income Fund (Canada), Mackenzie Unconstrained Fixed Income, IA Clarington Strategic Corporate Bond, BMO High Yield US Corporate Bond Index ETF, IA Clarington Loomis U.S. All Cap Growth, IA Clarington QV Global Equity, BMO MSCI EAFE Index ETF, Capital Group Global Equity (Canada). Market context for the pools: the Nov 5 tech rout (Nasdaq -5.2%, VIX ~28) and the hot Oct US CPI (Dec Fed hike ~88% priced) versus a softer Canadian labour market (6.7% unemployment, BoC hike odds ~30-35%) argue for the pools' built-in diversification and rebalancing discipline. Governance items on file remain the Mc Mahon reassignment (33 funds to iAGAM's Tej Rai/Alex Bellefleur) and the QV Canadian Small Cap PM transition (Amit Shah, effective Jul 3/26). iA Clarington AUM $26B+ (Sep 30/26). Nov 12-16 updates (condensed): Nvidia CEO exit and chip sell-offs versus a still-positive S&P week illustrated multi-manager diversification. Nov 17 update: still no Elite change announced; Monday Nasdaq -2.5% / SOX -5.3% on the Nvidia leadership vacuum plus a new US AI-chip remote-access rule, while a soft 3.1% Canadian CPI cut Dec 9 BoC hike odds to ~38% (single source) and the 10-yr eased to ~5.12% - a widening Canada-US policy gap the pools' global fixed-income managers (PIMCO, Loomis) can use. Parent iA Financial Group Q3/26: AUM/AUA $375B (+30%), individual wealth net inflows ~$1.3B. Nov 18 update: still no Elite change or November distributions notice announced; Tue Nov 17 S&P 500 fell 1.03% to 7,340.53 (lowest close since July), Dow -848.75, VIX ~25.5 and software sold off (Salesforce ~-9.4%) on AI-disruption fears, while Nvidia beat after the close ($115.8B revenue, $130B Q4 guide) and USD/CAD reached ~1.43-1.435 (19-month CAD low) - an AI-winners-vs-disrupted split plus currency moves that the pools' multi-manager, multi-currency design is built to absorb. Nov 19 update: still no Elite change or November distributions notice announced; Wed Nov 18 the S&P 500 fell 0.23% to 7,323.64 (fifth straight loss, below its 200-day) while the Nasdaq rose 0.42%, Fed minutes showed almost all officials expect further hikes, USD/CAD hit ~1.434 (weakest CAD since Apr 2025), BoC Gov. Macklem announced he will step down in June 2027, and Anthropic priced a record ~$81.3B IPO at $83 - rates, currency and AI-concentration crosscurrents the pools' multi-manager, multi-currency design (PIMCO, Loomis, iAGAM) is built to absorb. Nov 20 update: still no Elite change or November distributions notice announced (the Nov 2025 notice came Nov 21, so one is likely within days); Thu Nov 19 the S&P 500 fell ~2.0% to 7,175.83 (sixth straight loss, -5.1% week-to-date), the Dow closed below 50,000 for the first time since June, VIX rose to ~28.4, Anthropic's debut closed +17% at $97.17 after opening ~$111.50, NVDA hit a 52-week low ($145.98) and USD/CAD held ~1.433 - a broad risk-off week the pools' rebalancing and multi-manager fixed income are designed to cushion. Nov 21 update: still no Elite change or November distributions notice indexed; Fri Nov 20 the S&P 500 fell 3.70% to 6,910.39 and entered a correction (with the Dow), the Nasdaq lost 5.28% and turned negative for 2026, NVDA fell 14% on a reported SEC accounting probe, VIX closed 35.89 (~40 intraday), and the US 10-yr fell back to ~4.97% - stocks down, bonds up, which is exactly the offset the pools' multi-manager fixed income (PIMCO, Loomis) and rebalancing discipline are built to deliver. Nov 23 update: still no Elite change or November distributions notice indexed; Mon Nov 23 Asia followed Friday's correction (Kospi -5.8%, Hang Seng -1.8%, Tokyo closed), with PCE Wed and Thanksgiving Thu - global, multi-manager diversification remains the core conversation. Nov 24 update: still no Elite change or November distributions notice indexed; Mon Nov 23 the S&P 500 rose 4.73% to 7,237.17 and the Nasdaq 6.51% (best day since Apr 2025) after Nvidia reinstated Jensen Huang, with VIX easing to ~26.6 - a Friday-correction / Monday-rebound pair that illustrates the cost of exiting and the value of the pools' disciplined, multi-manager rebalancing. Nov 25 update: still no Elite change or November distributions notice indexed; Tue Nov 24 the Dow closed above 50,000 for the first time while the Nasdaq fell 1.48% and NVDA 5.9% - another rotation day that favours diversified, rebalanced multi-manager portfolios. Nov 26 update: still no Elite change or November distributions notice indexed; Wed Nov 25 hot core PCE (3.3%) and a new US Section 301 tariff proposal (Canada excluded) - the Dow erased a ~1,100-pt intraday drop to close +0.33% while the 10-yr fell to ~4.86%, and the Bank of Korea hiked to 3.25% Thu - diversified, rebalanced multi-manager portfolios remain the core conversation. Nov 27 update: the November Active ETF distribution notice (Nov 23) is now confirmed - record Nov 30, payable Dec 9, ISCB (Strategic Corporate Bond, an Elite underlying) 0.03990/unit - and ITIN set a 0.00097 year-end distribution; no Elite allocation or sub-advisor change found; TSX rose 0.72% Thu to an eight-day high while US markets were closed - year-end distribution season is a natural prompt for rebalancing and tax-loss reviews. Nov 28 update: still no Elite allocation or sub-advisor change announced; the Thanksgiving week ended with the S&P 500 +5.6% (best week in over a year), VIX back to 23.81, TSX 34,839.87 and BoC Dec 9 hike odds ~77% - with the Nov 30 distribution record date and Dec 9 Fed/BoC decisions ahead, rebalancing and year-end tax reviews remain the core conversation. iA Clarington AUM >$26B (Oct 31/26). Nov 29 update: quiet weekend - no Elite allocation, sub-advisor or distribution change found; the distribution record date (Mon Nov 30), Canada Q3 GDP (Mon Nov 30) and the Dec 9 Fed/BoC decisions are this week's rebalancing-conversation hooks. Dec 1 update: no Elite allocation, sub-advisor or distribution change found; November closed with the S&P -3.1% and Nasdaq -3.8% despite a late rally, Canada Q3 GDP beat (+2.2%) and both the Fed and BoC are priced to hike Dec 9 - month-end statements are the natural prompt for rebalancing and year-end tax reviews. Dec 2 update: no Elite allocation, sub-advisor or distribution change found; stocks extended their rebound (S&P 7,404.20) while the US 10-yr jumped back above 5% and both the Fed and BoC remain priced to hike Dec 9 - drift back toward equities plus 5% yields make the rebalancing conversation timely. Dec 5 update: no Elite allocation, sub-advisor or distribution change found; the S&P round-tripped the week (7,297.07 Fri, -1.5%) as Nvidia fell 7.8% on a late 10-Q while the US 10-yr dipped to ~5.02% on a -6K payrolls print - equities and bonds diversified again, and the Dec 9 Fed/BoC decisions are this week's rebalancing hook. Dec 8 update: no Elite allocation, sub-advisor or distribution change found; S&P fell ~1% Monday (7,222.54) and TSX -0.43% as Nvidia's control-weakness disclosure hit chips and AI-power stocks, while the US 10-yr held ~5.00% - with BoC and Fed hikes expected Wed Dec 9, rebalancing away from concentrated AI drift remains the core conversation. Dec 12 update: no Elite allocation, sub-advisor or distribution change found; a -3.2% S&P / -2.1% TSX week ended with the US 10-yr down to ~4.89% as oil fell 6% Friday - the bond sleeve (PIMCO Monthly Income, Strategic Corporate Bond) offset part of the equity drawdown, and the weak loonie (~69.5 US cents) cushioned unhedged US equity sleeves. Dec 14 update: no Elite allocation, sub-advisor or distribution change found; Asia rebounded on tech Monday and Canada CPI (2.5-2.6% expected vs 3.1%) lands today - a softer print would support the Canadian bond sleeve, while the December distribution estimates (typically ~Dec 19) are the next iA Clarington data point. Dec 15 update: no Elite allocation, sub-advisor or distribution change found; S&P -1.15% and TSX -0.92% Monday while Canada's soft November CPI (2.4%, trim 1.7%) and a ~4.86% US 10-yr supported the bond sleeve - December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 16 update: no Elite allocation, sub-advisor or distribution change found; S&P -1.3% to its lowest close since April and the Dow turned negative for 2026 Tuesday while the US 10-yr held ~4.87% after a hot core PPI - December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 17 update: no Elite allocation, sub-advisor or distribution change found; S&P +1.2% and Nasdaq +1.5% Wednesday on a chip rebound while the US 10-yr rose ~6bp to ~4.90% after flat retail sales - December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 18 update: no Elite allocation, sub-advisor or distribution change found; S&P +3.19% and Nasdaq +4.14% Thursday on a chip surge (NVDA +11.75%) while bonds slipped as oil rose - the equity sleeves (Loomis U.S. All Cap Growth, Capital Group Global Equity) captured the rebound; December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 19 update: no Elite allocation, sub-advisor or distribution change found; S&P +1.46% and TSX +249 points Friday for a third straight gain (S&P +5.9% in three sessions) while the BoJ hiked to 1.50% and the US 10-yr ended ~4.975% - the December distribution estimate notice (historically ~Dec 19) had not been indexed at check time."
+    "compositionNote": "No Elite Pools or Unified Portfolios allocation, rebalancing or sub-advisor change was announced as of Nov 13/26; the latest iA Clarington release found is the Oct 23/26 Active ETF distributions notice (payable Nov 10). Underlying-manager roster carried forward: PIMCO Monthly Income Fund (Canada), Mackenzie Unconstrained Fixed Income, IA Clarington Strategic Corporate Bond, BMO High Yield US Corporate Bond Index ETF, IA Clarington Loomis U.S. All Cap Growth, IA Clarington QV Global Equity, BMO MSCI EAFE Index ETF, Capital Group Global Equity (Canada). Market context for the pools: the Nov 5 tech rout (Nasdaq -5.2%, VIX ~28) and the hot Oct US CPI (Dec Fed hike ~88% priced) versus a softer Canadian labour market (6.7% unemployment, BoC hike odds ~30-35%) argue for the pools' built-in diversification and rebalancing discipline. Governance items on file remain the Mc Mahon reassignment (33 funds to iAGAM's Tej Rai/Alex Bellefleur) and the QV Canadian Small Cap PM transition (Amit Shah, effective Jul 3/26). iA Clarington AUM $26B+ (Sep 30/26). Nov 12-16 updates (condensed): Nvidia CEO exit and chip sell-offs versus a still-positive S&P week illustrated multi-manager diversification. Nov 17 update: still no Elite change announced; Monday Nasdaq -2.5% / SOX -5.3% on the Nvidia leadership vacuum plus a new US AI-chip remote-access rule, while a soft 3.1% Canadian CPI cut Dec 9 BoC hike odds to ~38% (single source) and the 10-yr eased to ~5.12% - a widening Canada-US policy gap the pools' global fixed-income managers (PIMCO, Loomis) can use. Parent iA Financial Group Q3/26: AUM/AUA $375B (+30%), individual wealth net inflows ~$1.3B. Nov 18 update: still no Elite change or November distributions notice announced; Tue Nov 17 S&P 500 fell 1.03% to 7,340.53 (lowest close since July), Dow -848.75, VIX ~25.5 and software sold off (Salesforce ~-9.4%) on AI-disruption fears, while Nvidia beat after the close ($115.8B revenue, $130B Q4 guide) and USD/CAD reached ~1.43-1.435 (19-month CAD low) - an AI-winners-vs-disrupted split plus currency moves that the pools' multi-manager, multi-currency design is built to absorb. Nov 19 update: still no Elite change or November distributions notice announced; Wed Nov 18 the S&P 500 fell 0.23% to 7,323.64 (fifth straight loss, below its 200-day) while the Nasdaq rose 0.42%, Fed minutes showed almost all officials expect further hikes, USD/CAD hit ~1.434 (weakest CAD since Apr 2025), BoC Gov. Macklem announced he will step down in June 2027, and Anthropic priced a record ~$81.3B IPO at $83 - rates, currency and AI-concentration crosscurrents the pools' multi-manager, multi-currency design (PIMCO, Loomis, iAGAM) is built to absorb. Nov 20 update: still no Elite change or November distributions notice announced (the Nov 2025 notice came Nov 21, so one is likely within days); Thu Nov 19 the S&P 500 fell ~2.0% to 7,175.83 (sixth straight loss, -5.1% week-to-date), the Dow closed below 50,000 for the first time since June, VIX rose to ~28.4, Anthropic's debut closed +17% at $97.17 after opening ~$111.50, NVDA hit a 52-week low ($145.98) and USD/CAD held ~1.433 - a broad risk-off week the pools' rebalancing and multi-manager fixed income are designed to cushion. Nov 21 update: still no Elite change or November distributions notice indexed; Fri Nov 20 the S&P 500 fell 3.70% to 6,910.39 and entered a correction (with the Dow), the Nasdaq lost 5.28% and turned negative for 2026, NVDA fell 14% on a reported SEC accounting probe, VIX closed 35.89 (~40 intraday), and the US 10-yr fell back to ~4.97% - stocks down, bonds up, which is exactly the offset the pools' multi-manager fixed income (PIMCO, Loomis) and rebalancing discipline are built to deliver. Nov 23 update: still no Elite change or November distributions notice indexed; Mon Nov 23 Asia followed Friday's correction (Kospi -5.8%, Hang Seng -1.8%, Tokyo closed), with PCE Wed and Thanksgiving Thu - global, multi-manager diversification remains the core conversation. Nov 24 update: still no Elite change or November distributions notice indexed; Mon Nov 23 the S&P 500 rose 4.73% to 7,237.17 and the Nasdaq 6.51% (best day since Apr 2025) after Nvidia reinstated Jensen Huang, with VIX easing to ~26.6 - a Friday-correction / Monday-rebound pair that illustrates the cost of exiting and the value of the pools' disciplined, multi-manager rebalancing. Nov 25 update: still no Elite change or November distributions notice indexed; Tue Nov 24 the Dow closed above 50,000 for the first time while the Nasdaq fell 1.48% and NVDA 5.9% - another rotation day that favours diversified, rebalanced multi-manager portfolios. Nov 26 update: still no Elite change or November distributions notice indexed; Wed Nov 25 hot core PCE (3.3%) and a new US Section 301 tariff proposal (Canada excluded) - the Dow erased a ~1,100-pt intraday drop to close +0.33% while the 10-yr fell to ~4.86%, and the Bank of Korea hiked to 3.25% Thu - diversified, rebalanced multi-manager portfolios remain the core conversation. Nov 27 update: the November Active ETF distribution notice (Nov 23) is now confirmed - record Nov 30, payable Dec 9, ISCB (Strategic Corporate Bond, an Elite underlying) 0.03990/unit - and ITIN set a 0.00097 year-end distribution; no Elite allocation or sub-advisor change found; TSX rose 0.72% Thu to an eight-day high while US markets were closed - year-end distribution season is a natural prompt for rebalancing and tax-loss reviews. Nov 28 update: still no Elite allocation or sub-advisor change announced; the Thanksgiving week ended with the S&P 500 +5.6% (best week in over a year), VIX back to 23.81, TSX 34,839.87 and BoC Dec 9 hike odds ~77% - with the Nov 30 distribution record date and Dec 9 Fed/BoC decisions ahead, rebalancing and year-end tax reviews remain the core conversation. iA Clarington AUM >$26B (Oct 31/26). Nov 29 update: quiet weekend - no Elite allocation, sub-advisor or distribution change found; the distribution record date (Mon Nov 30), Canada Q3 GDP (Mon Nov 30) and the Dec 9 Fed/BoC decisions are this week's rebalancing-conversation hooks. Dec 1 update: no Elite allocation, sub-advisor or distribution change found; November closed with the S&P -3.1% and Nasdaq -3.8% despite a late rally, Canada Q3 GDP beat (+2.2%) and both the Fed and BoC are priced to hike Dec 9 - month-end statements are the natural prompt for rebalancing and year-end tax reviews. Dec 2 update: no Elite allocation, sub-advisor or distribution change found; stocks extended their rebound (S&P 7,404.20) while the US 10-yr jumped back above 5% and both the Fed and BoC remain priced to hike Dec 9 - drift back toward equities plus 5% yields make the rebalancing conversation timely. Dec 5 update: no Elite allocation, sub-advisor or distribution change found; the S&P round-tripped the week (7,297.07 Fri, -1.5%) as Nvidia fell 7.8% on a late 10-Q while the US 10-yr dipped to ~5.02% on a -6K payrolls print - equities and bonds diversified again, and the Dec 9 Fed/BoC decisions are this week's rebalancing hook. Dec 8 update: no Elite allocation, sub-advisor or distribution change found; S&P fell ~1% Monday (7,222.54) and TSX -0.43% as Nvidia's control-weakness disclosure hit chips and AI-power stocks, while the US 10-yr held ~5.00% - with BoC and Fed hikes expected Wed Dec 9, rebalancing away from concentrated AI drift remains the core conversation. Dec 12 update: no Elite allocation, sub-advisor or distribution change found; a -3.2% S&P / -2.1% TSX week ended with the US 10-yr down to ~4.89% as oil fell 6% Friday - the bond sleeve (PIMCO Monthly Income, Strategic Corporate Bond) offset part of the equity drawdown, and the weak loonie (~69.5 US cents) cushioned unhedged US equity sleeves. Dec 14 update: no Elite allocation, sub-advisor or distribution change found; Asia rebounded on tech Monday and Canada CPI (2.5-2.6% expected vs 3.1%) lands today - a softer print would support the Canadian bond sleeve, while the December distribution estimates (typically ~Dec 19) are the next iA Clarington data point. Dec 15 update: no Elite allocation, sub-advisor or distribution change found; S&P -1.15% and TSX -0.92% Monday while Canada's soft November CPI (2.4%, trim 1.7%) and a ~4.86% US 10-yr supported the bond sleeve - December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 16 update: no Elite allocation, sub-advisor or distribution change found; S&P -1.3% to its lowest close since April and the Dow turned negative for 2026 Tuesday while the US 10-yr held ~4.87% after a hot core PPI - December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 17 update: no Elite allocation, sub-advisor or distribution change found; S&P +1.2% and Nasdaq +1.5% Wednesday on a chip rebound while the US 10-yr rose ~6bp to ~4.90% after flat retail sales - December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 18 update: no Elite allocation, sub-advisor or distribution change found; S&P +3.19% and Nasdaq +4.14% Thursday on a chip surge (NVDA +11.75%) while bonds slipped as oil rose - the equity sleeves (Loomis U.S. All Cap Growth, Capital Group Global Equity) captured the rebound; December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 19 update: no Elite allocation, sub-advisor or distribution change found; S&P +1.46% and TSX +249 points Friday for a third straight gain (S&P +5.9% in three sessions) while the BoJ hiked to 1.50% and the US 10-yr ended ~4.975% - the December distribution estimate notice (historically ~Dec 19) had not been indexed at check time. Dec 20 update: weekend check - no Elite allocation, sub-advisor or distribution change found; the December 2026 estimated-distribution notice was still not indexed (prior two years: Dec 19)."
   }
 }
