@@ -1,0 +1,22 @@
+Subject: TerritoryIQ Morning Brief — Tuesday, December 22
+
+WHAT CHANGED
+The December distribution notice that was still pending yesterday has landed: iA Clarington's Dec 21 release gives real per-unit numbers for the Active ETF Series. The US 10-year also pushed back above 5% (~5.02%), and two stale policy rates were corrected — RBA 4.85% (was 4.60%), Banxico 6.25% (was 6.50%).
+
+TODAY'S SIGNAL ANGLES
+
+[ELITE · LIVE] December distribution estimates are out — GTRI 0.05824 / IGEO 1.38999 notional / IGAF 1.26550 notional
+Angle: Record Dec 30, cash payable Jan 11. Notional gains put no cash in the client's hands but may be taxable and generally raise the cost base. Call advisors holding these ETF series in non-registered accounts before Dec 30. Elite Pools are not in this notice.
+
+[CCM5604 · LIVE] US 10-yr back above 5% — ~5.02% vs best 5-yr GIC 4.55%
+Angle: The US 10-year now out-yields the best 5-year GIC, and policy paths split by country (RBA 4.85%, Banxico 6.25%, BoC 2.75%). The GIC is guaranteed and the fund is not — a complement for part of a renewal, not a replacement.
+
+[CCM8752 · LIVE] VIX at 17 while a chip-policy shock lands — VIX ~17.00 vs 26.23 on Dec 10
+Angle: Vol is cheap, headline risk is not — a good week to raise the market-neutral and macro sleeves. Be accurate on private credit: BCRED ~9% requested vs a 5% cap, Cliffwater ~15% vs 5%, but BlackRock's fund drew only ~3.89%. Not every fund is gated; this pool is daily-liquid.
+
+[CCM9973 · LIVE] Chip export curbs go to Trump — House 331-0 / S&P 7,349.16 / SK hynix -5.21%
+Angle: One theme, winners and losers in a session — Alphabet ~+2.7% while toolmakers fell, Nvidia ~-4% pre-market. The case for five layers over a chip ETF. Be candid: the mandate holds chip names and will feel the headline.
+
+WORTH KNOWING
+- Manulife Strategic Income's long-time lead PM, Daniel S. Janis III, left in 2024 to found Agile and now sub-advises CCM5604. Their Series F MER 0.90% vs our 0.84%.
+- A CCM5604 Series F profile shows 5.8% yield / 5.5-yr duration / 0.86% MER vs 5.7% / 3.9 yrs / 0.84% on file — confirm before quoting.
