@@ -1,0 +1,47 @@
+TerritoryIQ Morning Brief — Friday, December 25
+(feed stamp 2026-12-25-1008)
+
+WHAT CHANGED
+Feed moved from Dec 24 to Dec 25. The chip-bill story flipped: Trump now says
+he will sign S. 6088 ("could cause many problems, but I will sign it"), where
+yesterday he was voicing doubts. Fidelity's scale was restated to CA$34.8B with
+25.7% annualized through October 2026 (was $34.04B / 23.8%), and CCM5604's 2025
+Series F calendar return now shows 5.4%.
+
+TODAY'S SIGNAL ANGLES
+
+[CCM5604 · LIVE] US yields sit 1.3 points above Canada's going into year-end
+— 10-yr 5.03% vs 3.72% / GIC 4.55%
+Angle: For January GIC maturities — a GIC ties the client to one rate in one
+country; this fund can choose among them. Be straight: 4.55% is guaranteed, the
+5.7% portfolio yield (Aug 31) is not, and 6.4-year duration hurts if yields rise.
+
+[CCM9973 · LIVE] Chip bill: Trump says he will sign, and the market barely
+flinched — Chip index -0.90% / S&P 7,430.93 / Nvidia $141.83
+Angle: Clients will ask whether the bill breaks the AI story. Thursday was a mild
+reaction, not an all-clear — China's response is still unknown. The fund had 9.1%
+in Nvidia at Sep 30, the rest spread across software, cloud and other names.
+
+[CCM9973 · LIVE] Fee is now a selling point — Est. MER 0.64% vs Fidelity 1.10%
+Angle: 0.46 points below Fidelity Global Innovators Series F. Say "estimated" —
+the last published MER is still 1.18%. Fidelity has the scale and the longer
+record, so lead with fee and diversification.
+
+[CCM8752 · LIVE] VIX under 15: calm is when to add diversifiers
+— VIX 14.82 / Q4 requests 9-13% vs 5% caps
+Angle: Easier to add a diversifier before clients are worried. Know the holding:
+about 1.2% of the pool was in a Blue Owl credit trust at Aug 31, and that offer
+expires Dec 31.
+
+[ELITE · LIVE] Year-end review: stocks at a six-week high, no Elite changes
+— S&P 7,430.93 / TSX 35,460.25 / record date Dec 30
+Angle: Use the quiet week to book January reviews. For the Active ETF Series in
+taxable accounts, Tue Dec 29 is the last TSX session before the Dec 30 record date.
+
+WORTH KNOWING
+- Best 5-yr GIC: WealthONE 4.55% vs a big-bank average of 3.04% — the spread is
+  the conversation.
+- Private credit Q4: Apollo ~13%, HPS Corporate Lending ~9.4%, BCRED ~9%
+  requested against 5% caps — down from Q3, still gated.
+- Tokyo core CPI 3.1% vs 3.2% expected; BoJ at 1.50%, analysts expect a pause
+  Jan 21-22.
