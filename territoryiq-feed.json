@@ -1,9 +1,29 @@
 {
-  "updated": "2026-12-24-1009",
+  "updated": "2026-12-25-1008",
   "CCM9973": {
-    "asof": "Dec 24, 2026 (Thu, ~10:09 UTC): web search - Nvidia +4.36% and the chip index +1.75% Wednesday, recovering part of Tuesday's drop. Fund figures refreshed from iA Clarington documents via search snippets: size $111.0M and top weights (Sep 30/26), est. reduced MER 0.64%. iaclarington.com itself not reachable, so PDFs were not opened.",
-    "oneliner": "Chips fell 4.6% Tuesday and won back about a third of it Wednesday, on headlines rather than earnings. AI demand is real; single names swing on policy. A diversified 5-layer innovation mandate keeps clients in the demand story without riding every single-name lurch.",
+    "asof": "Dec 25, 2026 (Fri, ~10:08 UTC, markets closed for Christmas): web search - Trump says he will sign the chip export bill; the chip index fell 0.90% Thursday while Nvidia rose 0.72%. Fund size $111.0M, top-5 weights (Sep 30/26) and est. reduced MER 0.64% reconfirmed via search snippets. iaclarington.com itself not reachable, so PDFs were not opened.",
+    "oneliner": "Trump now says he will sign the chip export bill: chip stocks slipped while the S&P 500 hit a six-week high. AI demand is real; single names swing on policy. A diversified 5-layer innovation mandate keeps clients in the demand story without riding every single-name lurch.",
     "stats": [
+      {
+        "k": "Indices (Thu Dec 24/26, 1pm close)",
+        "v": "S&P 500 7,430.93 (+0.71%, highest close since Nov 13), Nasdaq 25,187.15 (+0.63%), Dow 50,539.15 (+0.86%); all 11 S&P sectors rose (closing wraps via search). US reopens Mon Dec 28, TSX Tue Dec 29"
+      },
+      {
+        "k": "Chips (Thu Dec 24/26)",
+        "v": "Philadelphia semiconductor index -0.90%; Nvidia +0.72% to $141.83 (one source $141.44), Broadcom -0.32% to $398.38, AMD -1.34% to $481.10, Micron -1.41% to $760.19, a fifth straight loss (via search)"
+      },
+      {
+        "k": "Chip export bill (Dec 24/26 status)",
+        "v": "Trump told NBC he will sign S. 6088 (\"could cause many problems, but I will sign it\"). No signature found yet; coverage says it becomes law Jan 1 even without one. China warned of countermeasures and is reported to be weighing rare earth export limits (via search)"
+      },
+      {
+        "k": "Asia (Fri Dec 25/26)",
+        "v": "Nikkei -0.61% to 60,245.04, Topix -0.37% to 3,910.96, chip names led the drop on the US bill (Xinhua via search)"
+      },
+      {
+        "k": "Data-center spending (Dec 25 check)",
+        "v": "Dell'Oro: worldwide data-center capex +95% y/y in Q3 2026, with power availability increasingly limiting growth (via search)"
+      },
       {
         "k": "Indices (Wed Dec 23/26)",
         "v": "S&P 500 7,378.44 (+0.82%), Nasdaq 25,028.96 (+1.14%), Dow 50,106.46 (+325.23, +0.65%; first close above 50,000 since Dec 9) (closing wraps via search). US and TSX close at 1pm ET today and stay shut Dec 25; TSX also closed Mon Dec 28"
@@ -570,7 +590,7 @@
       },
       {
         "k": "Top holdings (dated weights)",
-        "v": "Fund profile Sep 30/26: NVIDIA 9.1%, Microsoft 7.0%, Alphabet 5.1%. Fund Facts Jun 16/26 (holdings date not shown): NVIDIA 8.83%, Alphabet 8.01%, Amazon 5.87%, Microsoft 4.52%, Apple 4.47%, Broadcom 3.77%, Meta 3.19%, TSMC 1.97% (via search Dec 24/26)"
+        "v": "Fund profile Sep 30/26: NVIDIA 9.1%, Microsoft 7.0%, Alphabet 5.1%, Apple 5.0%, Amazon 4.9% (via search Dec 25/26). Older Fund Facts (Jun 16/26): NVIDIA 8.83%, Alphabet 8.01%, Amazon 5.87%, Microsoft 4.52%, Apple 4.47%, Broadcom 3.77%, Meta 3.19%, TSMC 1.97%"
       },
       {
         "k": "NVDA reference",
@@ -588,7 +608,7 @@
         "sub": "Grid capacity, power generation for data centers",
         "weight": null,
         "holdings": [],
-        "choke": "Dec 24/26: equipment lead times - high-capacity gas turbines now take 4+ years, while Goldman sees US data-center power capacity rising 28 GW in 2027 to ~92 GW (secondary source). Prior: Dec 23/26: grid shortfall - PJM's 2028/2029 capacity auction cleared at its price cap and still fell 6,831 MW short of the reliability requirement (via search, auction date not shown). Prior: Dec 18-20/26: power supply is being contracted directly - Texas regulators approved Amazon's 1.2 GW Comanche Peak nuclear deal (ramp from Q4 2027), and Amazon reportedly plans to back up to 960 MW of small reactors at Vistra's Beaver Valley. Prior: Texas's statewide TCEQ permit freeze (ordered Sep 21/26) now has a quantified impact per BloombergNEF: 49.8 GW of US data-center load faces delay — about 20% of the entire US development pipeline — with up to $15B in financial exposure. TCEQ must file a compliance report to the Governor's office by Oct 19/26; ERCOT's grid-interconnection audit is targeted for completion by Dec 2026. Separately, oil (not grid power) spiked today on Trump's Sep 26 rejection of Iran's Strait of Hormuz reopening proposal — Brent >$107, WTI ~$95.47 — a reminder that broader energy-price volatility is its own macro risk even where it doesn't directly touch data-center electricity",
+        "choke": "Dec 25/26: Dell'Oro says power availability is increasingly limiting data-center spending growth. Prior: Dec 24/26: equipment lead times - high-capacity gas turbines now take 4+ years, while Goldman sees US data-center power capacity rising 28 GW in 2027 to ~92 GW (secondary source). Prior: Dec 23/26: grid shortfall - PJM's 2028/2029 capacity auction cleared at its price cap and still fell 6,831 MW short of the reliability requirement (via search, auction date not shown). Prior: Dec 18-20/26: power supply is being contracted directly - Texas regulators approved Amazon's 1.2 GW Comanche Peak nuclear deal (ramp from Q4 2027), and Amazon reportedly plans to back up to 960 MW of small reactors at Vistra's Beaver Valley. Prior: Texas's statewide TCEQ permit freeze (ordered Sep 21/26) now has a quantified impact per BloombergNEF: 49.8 GW of US data-center load faces delay — about 20% of the entire US development pipeline — with up to $15B in financial exposure. TCEQ must file a compliance report to the Governor's office by Oct 19/26; ERCOT's grid-interconnection audit is targeted for completion by Dec 2026. Separately, oil (not grid power) spiked today on Trump's Sep 26 rejection of Iran's Strait of Hormuz reopening proposal — Brent >$107, WTI ~$95.47 — a reminder that broader energy-price volatility is its own macro risk even where it doesn't directly touch data-center electricity",
         "note": "No confirmed fund holding in this layer; the Texas freeze's now-quantified $15B/49.8GW scale is a sharper, more concrete talking point for objection-handling with skeptical advisors than last week's directive alone"
       },
       {
@@ -601,7 +621,7 @@
           "AVGO",
           "TSM"
         ],
-        "choke": "Dec 23-24/26: policy, with a Jan 1 deadline - Trump voiced reservations about the export bill; Nvidia +4.36% to $140.81 on an unconfirmed report of a ~$250B SpaceX order, chip index +1.75%. Prior: Dec 22-23/26: policy and governance - Nvidia -4.6% to $134.93 as S&P cut its credit rating to AA- (negative outlook) and the export bill awaits Trump's decision; TSMC -3.5% Wed. Prior: Dec 21-22/26: policy is the chokepoint - Congress sent chip export controls to Trump (House 331-0), covering chip location verification and allied equipment controls; SK hynix -5.21%, Samsung -3.61% Tue, Nvidia ~-4% pre-market. Prior: Dec 17/26: NVDA +11.75% to $137.77 as Lutnick's Senate testimony eased the Huang/Megaspeed governance overhang; Micron's record FQ1 ($63.61B revenue, $68B guide, ~87% GM) confirmed memory/HBM tightness, but the stock slipped ~5% after hours on a sub-$70B guide - the chokepoint is policy and expectations, not demand. Prior: Dec 16/26: best chip day in weeks - AMD +9.30%, MU +7.87% (reported ~$8.5B Apple memory deal), NVDA +3.41% to ~$123.28 off a $118.25 low; SOX up nearly 7% (single source). Micron's Dec 17 print is the next memory/HBM test. Prior: Dec 11/26: NVDA set a new 52-week intraday low ($123.88) then closed up ~1.5-2%; week ~-8.2% - buyers are stepping in at the November lows, but customer financing (neocloud) is still the chokepoint. Prior: Dec 10/26: NVDA -5.5% to $125.57 (near the $124.50 Nov 20 low) as its 10-Q flagged neocloud financing risk and Nscale paused a site - the chokepoint is now customer financing, not supply; Broadcom bucked the drop. Fri Asia: SK hynix >-7%, Samsung ~-5%, Taiex ~-5.3%. Prior: Governance overhang eases but doesn't end: Nvidia filed its delayed 10-Q Dec 9 (disclosing three US agency investigations, possible export fines, lawsuits and a material weakness; NVDA +2.28% to $132.82), while Broadcom's AI semis hit $22.3B (+245%) with a $26.0B next-quarter guide and Micron +11.1% on its $35B buyback - demand is broadening to custom silicon and memory. Governance has reached the accounts: Nvidia filed a late-10-Q notice Dec 4 disclosing material weaknesses in internal controls tied to the Huang/Megaspeed probe (no restatement; filing promised by Dec 9); NVDA -7.81% to $138.81, SOX -6.40%, AMD -8.0%, AVGO -7.8%. Demand signals (record Q3, $130B Q4 guide) are unchanged; Micron reports Dec 17.",
+        "choke": "Dec 24-25/26: policy, now close to settled - Trump says he will sign the export bill; chip index -0.90%, Nvidia +0.72% to $141.83, Micron a fifth straight loss. China's response (rare earths) is the next risk. Prior: Dec 23-24/26: policy, with a Jan 1 deadline - Trump voiced reservations about the export bill; Nvidia +4.36% to $140.81 on an unconfirmed report of a ~$250B SpaceX order, chip index +1.75%. Prior: Dec 22-23/26: policy and governance - Nvidia -4.6% to $134.93 as S&P cut its credit rating to AA- (negative outlook) and the export bill awaits Trump's decision; TSMC -3.5% Wed. Prior: Dec 21-22/26: policy is the chokepoint - Congress sent chip export controls to Trump (House 331-0), covering chip location verification and allied equipment controls; SK hynix -5.21%, Samsung -3.61% Tue, Nvidia ~-4% pre-market. Prior: Dec 17/26: NVDA +11.75% to $137.77 as Lutnick's Senate testimony eased the Huang/Megaspeed governance overhang; Micron's record FQ1 ($63.61B revenue, $68B guide, ~87% GM) confirmed memory/HBM tightness, but the stock slipped ~5% after hours on a sub-$70B guide - the chokepoint is policy and expectations, not demand. Prior: Dec 16/26: best chip day in weeks - AMD +9.30%, MU +7.87% (reported ~$8.5B Apple memory deal), NVDA +3.41% to ~$123.28 off a $118.25 low; SOX up nearly 7% (single source). Micron's Dec 17 print is the next memory/HBM test. Prior: Dec 11/26: NVDA set a new 52-week intraday low ($123.88) then closed up ~1.5-2%; week ~-8.2% - buyers are stepping in at the November lows, but customer financing (neocloud) is still the chokepoint. Prior: Dec 10/26: NVDA -5.5% to $125.57 (near the $124.50 Nov 20 low) as its 10-Q flagged neocloud financing risk and Nscale paused a site - the chokepoint is now customer financing, not supply; Broadcom bucked the drop. Fri Asia: SK hynix >-7%, Samsung ~-5%, Taiex ~-5.3%. Prior: Governance overhang eases but doesn't end: Nvidia filed its delayed 10-Q Dec 9 (disclosing three US agency investigations, possible export fines, lawsuits and a material weakness; NVDA +2.28% to $132.82), while Broadcom's AI semis hit $22.3B (+245%) with a $26.0B next-quarter guide and Micron +11.1% on its $35B buyback - demand is broadening to custom silicon and memory. Governance has reached the accounts: Nvidia filed a late-10-Q notice Dec 4 disclosing material weaknesses in internal controls tied to the Huang/Megaspeed probe (no restatement; filing promised by Dec 9); NVDA -7.81% to $138.81, SOX -6.40%, AMD -8.0%, AVGO -7.8%. Demand signals (record Q3, $130B Q4 guide) are unchanged; Micron reports Dec 17.",
         "note": "Weights: NVDA 9.1% (fund profile Sep 30/26); older Fund Facts (Jun 16/26) weights: AVGO 3.77%, TSM 1.97%. | NVDA, AVGO and TSM remain top holdings (unweighted); chipmakers led Oct 27-28 gains. Alphabet's higher 2027 capex signal is a read-through positive for accelerator and memory demand (Korea memory names flagged in coverage) | Nov 11/26: SOX ~+5.7% on CoreWeave, but NVDA -8.6% after hours on CEO-removal report - layer is now carrying single-name governance risk. | Nov 12/26: Huang resigned as Nvidia CEO (Kress interim); NVDA -4.34% to $166.19 after a >13% early drop - the market treated it as company-specific (S&P -0.35%), but key-person risk in the layer's largest name is now real; Nov 17 earnings is the next test. | Nov 13/26: NVDA ~-2% to ~$162.85 (-12.75% week), HSBC to Hold; AMD -8.75% - selling spread across the GPU complex, not just NVDA. | Nov 16/26: SOX -5.3%, NVDA $156.14 (lowest since Jul 2025) as a new US remote-access licence rule hit offshore AI data centres serving China-linked users - policy risk joins key-person risk in this layer; NVDA reports tonight. | Nov 18/26: NVDA gave back a ~4% pre-market post-beat gain to close ~-2% to -3% (~$151-152) as Moody's moved its outlook to stable on governance; the market is discounting leadership/China, not demand. | Nov 20/26: NVDA -14.01% to $125.53 (SEC accounting-probe report), AMD -13.25%, MU -13.89%; chips' worst week since 2001 - demand data unchanged, the discount is now governance plus de-risking. | Nov 24/26: NVDA -5.9% to $155.38, chip index -7.9% the day after the +31% rally - the layer is trading on headlines; Dell's +103% revenue (after close) says end-demand is intact. | Dec 4/26: late 10-Q + material-weakness disclosure; NVDA $138.81 (-7.81%); SOX -6.40% - the layer is trading on one name's controls, not on demand."
       },
       {
@@ -610,13 +630,13 @@
         "sub": "Cloud capex, data center buildout",
         "weight": null,
         "holdings": [
-          "AMZN",
+          "AMZN 4.9%",
           "MSFT",
           "META",
           "GOOGL"
         ],
-        "choke": "Dec 24/26: funding cost - AI-related high-yield data-center spreads reported at records (~500+ bp), with some deals carrying 10%+ coupons (secondary source). Prior: Dec 23/26: scale of spending - one forecast (Eastdil Secured Savills) puts data-center spending at $1.6T in 2027; funding it remains the constraint. Prior: Dec 13/26 (weekend): Nscale's Anthropic contract carries a walk-away clause if financing slips (target Q1 2027) and it dropped the $1.65B Anyscale deal - Oracle's report this week is the next read on debt-funded AI builds. Prior: Dec 11/26: neoclouds kept falling while chips bounced - CoreWeave ~-7%, Nebius ~-6.6%, IREN ~-12% - the market is pricing financing risk at the builder level. Prior: Dec 10/26: financing is the new chokepoint - Nscale ramped down its Monarch campus (West Virginia, Anthropic tenant, ~$45B over six years) pending Q1 2027 financing; Nebius -9.9%, CoreWeave -6.4%; with the Fed at 4.00-4.25% and more hikes pencilled in, leveraged neocloud build-outs are being repriced. Prior: Oct 28 after-hours earnings split the hyperscalers: Alphabet held 2026 capex at $195-205B and flagged a significant 2027 increase, but missed EPS ($2.67 vs $3.02) and posted -$9.07B free cash flow (shares -9% to -11% AH); Microsoft beat (Azure +48%, EPS $4.89) and said capex accelerates in 2H FY27 as delayed third-party capacity lands (shares up ~3-6% AH). Meta's 2026 capex guide $135-145B (Oct 21, single source). Goldman's 2027 top-5 hyperscaler capex forecast of $1.2T (Sep 28) carries forward. The choke point is shifting from 'will they spend' to 'can they fund it' - cash burn is now being punished",
-        "note": "Older Fund Facts (Jun 16/26) weights: AMZN 5.87%, META 3.19%. MSFT and GOOGL Sep 30/26 weights are shown under AI Models to avoid double counting. | AMZN, MSFT, META and GOOGL remain confirmed top holdings. Alphabet/Microsoft divergence is a clean, honest talking point: capex demand is intact, but investors now discriminate on free cash flow - supports active selection inside the theme | Nov 11/26: CoreWeave Q3 backlog ~$132.5B, FY26 capex $37-39B, ~$9B customer prepayments expected next 3 months - neocloud demand still outrunning supply. | Nov 24/26: Dell FQ3 revenue $54.9B (+103% y/y) vs ~$49.3B expected - AI server build-out still accelerating."
+        "choke": "Dec 25/26: Dell'Oro puts worldwide data-center capex at +95% y/y in Q3 2026; funding cost remains the constraint. Prior: Dec 24/26: funding cost - AI-related high-yield data-center spreads reported at records (~500+ bp), with some deals carrying 10%+ coupons (secondary source). Prior: Dec 23/26: scale of spending - one forecast (Eastdil Secured Savills) puts data-center spending at $1.6T in 2027; funding it remains the constraint. Prior: Dec 13/26 (weekend): Nscale's Anthropic contract carries a walk-away clause if financing slips (target Q1 2027) and it dropped the $1.65B Anyscale deal - Oracle's report this week is the next read on debt-funded AI builds. Prior: Dec 11/26: neoclouds kept falling while chips bounced - CoreWeave ~-7%, Nebius ~-6.6%, IREN ~-12% - the market is pricing financing risk at the builder level. Prior: Dec 10/26: financing is the new chokepoint - Nscale ramped down its Monarch campus (West Virginia, Anthropic tenant, ~$45B over six years) pending Q1 2027 financing; Nebius -9.9%, CoreWeave -6.4%; with the Fed at 4.00-4.25% and more hikes pencilled in, leveraged neocloud build-outs are being repriced. Prior: Oct 28 after-hours earnings split the hyperscalers: Alphabet held 2026 capex at $195-205B and flagged a significant 2027 increase, but missed EPS ($2.67 vs $3.02) and posted -$9.07B free cash flow (shares -9% to -11% AH); Microsoft beat (Azure +48%, EPS $4.89) and said capex accelerates in 2H FY27 as delayed third-party capacity lands (shares up ~3-6% AH). Meta's 2026 capex guide $135-145B (Oct 21, single source). Goldman's 2027 top-5 hyperscaler capex forecast of $1.2T (Sep 28) carries forward. The choke point is shifting from 'will they spend' to 'can they fund it' - cash burn is now being punished",
+        "note": "AMZN 4.9% is the Sep 30/26 fund profile weight. | Older Fund Facts (Jun 16/26) weights: AMZN 5.87%, META 3.19%. MSFT and GOOGL Sep 30/26 weights are shown under AI Models to avoid double counting. | AMZN, MSFT, META and GOOGL remain confirmed top holdings. Alphabet/Microsoft divergence is a clean, honest talking point: capex demand is intact, but investors now discriminate on free cash flow - supports active selection inside the theme | Nov 11/26: CoreWeave Q3 backlog ~$132.5B, FY26 capex $37-39B, ~$9B customer prepayments expected next 3 months - neocloud demand still outrunning supply. | Nov 24/26: Dell FQ3 revenue $54.9B (+103% y/y) vs ~$49.3B expected - AI server build-out still accelerating."
       },
       {
         "id": "models",
@@ -644,6 +664,13 @@
       }
     ],
     "signals": [
+      {
+        "name": "Chip bill: Trump says he will sign, and the market barely flinched",
+        "reading": "Thu: chip index -0.90%, but Nvidia +0.72% and the S&P 500 +0.71% to its highest close since Nov 13. The bill is not signed yet; China has warned of countermeasures",
+        "level": "Chip index -0.90% / S&P 7,430.93 / Nvidia $141.83",
+        "angle": "Clients will ask whether the bill breaks the AI story. Thursday was a mild reaction, not an all-clear: China's response is still unknown. The fund had 9.1% in Nvidia at Sep 30, with the rest spread across software, cloud and other innovation names.",
+        "tag": "LIVE"
+      },
       {
         "name": "Chips recover a third of the drop; CCM9973's fee is now a selling point",
         "reading": "Wed: Nvidia +4.36% to $140.81, chip index +1.75%, Nasdaq +1.14%, on a report of a ~$250B SpaceX order (unconfirmed) and Trump's doubts about the export bill (deadline Jan 1). Fund profile shows an estimated reduced MER of 0.64% for Series F and size of $111.0M at Sep 30",
@@ -783,22 +810,15 @@
         "level": "NVDA $138.81 / Nasdaq 24,186.78 / SOX -6.40%",
         "angle": "Single-name governance risk is now an accounting-controls question with a hard date (Dec 9 filing, same day as Fed/BoC). Don't sell the theme on one ticker: a 5-layer mandate spreads AI exposure across energy, infra, models and apps - and Friday's drawdown is a staged-DCA entry, not a reason to chase or flee.",
         "tag": "LIVE"
-      },
-      {
-        "name": "Huang survives the Senate: Nvidia -0.8%, security software jumps",
-        "reading": "Thu: Warren accused Huang of lying; Huang denied it and pointed to downstream diversion. NVDA recovered from -3.7% to close -0.76%; Nasdaq-100 +0.89% as cybersecurity surged on an encryption warning; Dow streak ended",
-        "level": "NVDA $150.57 / S&P 7,405.98",
-        "angle": "The binary event passed without a knockout, but the probe calendar runs to Dec 14/17. Meanwhile the leadership baton passed to security software in one session: a 5-layer mandate owns the apps layer that benefits, not just the chip that's on trial.",
-        "tag": "LIVE"
       }
     ],
     "competitors": [
       {
         "comp": "Fidelity Global Innovators Class",
-        "theirMer": "Series F: 1.10% (May 31/26), reconfirmed via search Dec 24; Currency Neutral Series F 1.14% (same date). AUM $34.04B aggregate (Aug 31/26, secondary/unverified, carried forward)",
+        "theirMer": "Series F: 1.10% (May 31/26, carried forward); Currency Neutral Series F 1.14% (May 31/26, reconfirmed via search Dec 25). Fund size CA$34.8B (Morningstar quote page via search, undated; another Morningstar page says over $50B for the whole strategy)",
         "ourMer": "0.64% Series F, estimated reduced MER (fund profile, as at Mar 31/26); last published 1.18% (Fund Facts Jun 16/26). Quote both until the Sep 30/26 MER is published",
         "win": "On the estimated reduced MER, CCM9973 (0.64%) is 0.46 points below Fidelity's Series F (1.10%) after the Mar 10/26 fee cut",
-        "vuln": "Fidelity's scale (~$34.04B, Aug 31/26, secondary) dwarfs iA Clarington's ($111.0M, Sep 30/26); Fidelity Series F annualized 23.8% since Nov 1/17 (Aug 31/26), with +58.34% (2024) and +19.71% (2025) calendar returns. CCM9973 Series F returned +38.6% in 2024 vs Fidelity's +58.34%; CCM9973's full-year 2025 return is not verified"
+        "vuln": "Fidelity's scale (CA$34.8B, Morningstar via search) dwarfs iA Clarington's ($111.0M, Sep 30/26); Fidelity Series F annualized 25.7% from inception through October 2026 (Morningstar via search), with +58.34% (2024) and +19.71% (2025) calendar returns. CCM9973 Series F returned +38.6% in 2024 vs Fidelity's +58.34%; CCM9973's full-year 2025 return is not verified"
       }
     ],
     "calYears": [
@@ -841,9 +861,33 @@
     ]
   },
   "CCM5604": {
-    "asof": "Dec 24, 2026 (Thu, ~10:09 UTC): web search - November US core PCE 3.4% (three-year high), 10-yr ~5.02%; Canada October GDP +0.2%, November flash -0.1%; USD/CAD ~1.435. Best 5-yr GIC 4.55%. Fund figures refreshed via iA Clarington page snippets: yield 5.7%, duration 6.4 yrs (Aug 31/26), MER 0.87%, NAV C$9.56.",
+    "asof": "Dec 25, 2026 (Fri, ~10:08 UTC, markets closed for Christmas): web search - US 10-yr ~5.03%, Canada 10-yr ~3.72%, USD/CAD ~1.436; Tokyo core CPI 3.1%; peso FIX 19.8510. Best 5-yr GIC 4.55%. Fund page snippets: yield 5.7%, AUM ~$1.1B (Aug 31/26); nothing newer found.",
     "oneliner": "Japan just hiked to a 31-year high while the Fed is still hiking and the BoC sits at 2.75% on 2.4% inflation - and the loonie is stuck below 70 US cents. A Canadian GIC locks one rate in one currency; an actively managed global bond fund can own duration and currencies where the policy gaps are widest.",
     "stats": [
+      {
+        "k": "Tokyo inflation (Fri Dec 25/26)",
+        "v": "Tokyo core CPI 3.1% y/y in December vs 3.2% expected; excluding fresh food and fuel 2.6% vs 2.5% in November. BoJ at 1.50%; analysts expect a pause Jan 21-22 (via search)"
+      },
+      {
+        "k": "US rates (Thu Dec 24/26)",
+        "v": "10-yr ~5.03-5.04%, 2-yr ~4.85%, 30-yr ~5.43%; January Fed hike odds ~85-86% (FedWatch via search)"
+      },
+      {
+        "k": "Loonie, bonds, TSX (Thu Dec 24/26)",
+        "v": "USD/CAD ~1.4360 in the morning, about 69.6 US cents; Canada 10-yr ~3.72% (9:09am ET); TSX 35,460.25 (+0.53%). Growth worries and a firm US dollar capped the loonie (via search)"
+      },
+      {
+        "k": "Global FX (Dec 24-25/26)",
+        "v": "USD/JPY just under 162; AUD ~65.2 US cents; peso FIX 19.8510 Dec 24 vs 19.9072 Dec 23. USD/KRW not found today (via search)"
+      },
+      {
+        "k": "Best 5-yr GIC (Dec 25 check)",
+        "v": "WealthONE 4.55%; Oaken 4.40%, Tangerine 4.20%, EQ Bank 4.15%; big-bank average 3.04% on one comparison (via search)"
+      },
+      {
+        "k": "Calendar 2025 return, Series F",
+        "v": "5.4%; since inception (Oct 2024) 2.9% as of Aug 31/26 (Series F page via search)"
+      },
       {
         "k": "US inflation and rates (Wed Dec 23/26)",
         "v": "November PCE 3.8% y/y vs 3.7% expected; core 3.4%, a three-year high. 10-yr ~5.02%, 2-yr ~4.85%, 30-yr ~5.42%; January Fed hike odds ~85% (via search)"
@@ -1496,7 +1540,7 @@
         "lon": -106,
         "weight": null,
         "cb": "BoC 2.75% after a 25bp hike Dec 9/26; Dec 23 minutes show clear consensus for that hike; Nov CPI 2.4%; next decision Jan 27",
-        "fx": "Loonie ~69.6 US cents Wed Dec 23 (USD/CAD ~1.435); Canada 10-yr ~3.72%; TSX ~35,275 (+0.92%)",
+        "fx": "Loonie ~69.6 US cents Thu Dec 24 (USD/CAD ~1.436); Canada 10-yr ~3.72%; TSX 35,460.25 (+0.53%)",
         "note": "October GDP +0.2% but the November flash is -0.1%; a stalling economy and soft CPI support Canadian duration, while the Fed-BoC gap weighs on the currency"
       },
       {
@@ -1504,8 +1548,8 @@
         "lat": 39.8,
         "lon": -98.6,
         "weight": null,
-        "cb": "Fed 4.00%-4.25% after a 25bp hike Dec 9/26 (12-0); Nov core PCE 3.4%, a three-year high; January hike odds ~85%",
-        "fx": "10-yr ~5.02% (Dec 23); S&P 7,378.44 (+0.82%) Wed",
+        "cb": "Fed 4.00%-4.25% after a 25bp hike Dec 9/26 (12-0); Nov core PCE 3.4%, a three-year high; January hike odds ~85-86%",
+        "fx": "10-yr ~5.03% (Dec 24); S&P 7,430.93 (+0.71%) Thu",
         "note": "PCE beat forecasts (3.8% vs 3.7%), keeping the hiking cycle in play; higher yields help new income but hurt existing duration"
       },
       {
@@ -1514,7 +1558,7 @@
         "lon": 134,
         "weight": null,
         "cb": "RBA held at 4.85% on Dec 8/26 (unanimous) after five 2026 hikes, the last in November (6-3); Dec 22 minutes keep both hikes and cuts in play for 2027",
-        "fx": "AUD ~65.0 US cents Dec 23-24, after a one-week high of 65.07",
+        "fx": "AUD ~65.2 US cents Dec 24, up from a 21-month low near 64.4",
         "note": "Q4 CPI on Jan 27 is the next key data point; markets price ~50bp of 2027 easing, which the minutes did little to support"
       },
       {
@@ -1523,7 +1567,7 @@
         "lon": 127.7,
         "weight": null,
         "cb": "Bank of Korea hiked 25bp to 3.25% on Nov 26/26 (5-2 vote); 2027 GDP forecast 4.1%; median view 3.50% in six months [LIVE]",
-        "fx": "USD/KRW ~1,337-1,340 Dec 23-24/26",
+        "fx": "USD/KRW ~1,337-1,340 Dec 23-24/26 (carried forward; no newer rate found)",
         "note": "Direct read-through from the chip/AI supercycle in CCM9973 - the BoK has named that channel as an inflation risk | Mon Nov 23/26: Kospi -5.8% to 4,586.80 (Samsung -5.5%, SK Hynix -4.9%; AP), -17.4% since Nov 1 (Investing.com); KRW not verified | Thu Nov 26/26: BoK hiked to 3.25% (5-2), raised 2027 GDP forecast to 4.1% | Wed Dec 9/26: Kospi -1.27% to 5,260.88, foreigners net sold ~921B won (4th straight session) | Thu Dec 10/26: Kospi +1.71% to 5,351.09 post-Fed; foreigners net sold ~457B won (5th straight session) | Fri Dec 11/26: Kospi -5.36% to 5,064.32, sell-side sidecar triggered; SK hynix >-7% | Tue Dec 22/26: Kospi -2.21% to 5,173.41, SK hynix -5.21% on the US chip export bill | Wed Dec 23/26: Kospi +0.9% to 5,218.12, SK hynix +0.3% | Thu Dec 24/26: Kospi +0.44% to 5,246.44"
       },
       {
@@ -1531,22 +1575,29 @@
         "lat": 36.2,
         "lon": 138.25,
         "weight": null,
-        "cb": "BoJ hiked 25bp to 1.50% on Dec 18/26 (31-year high, 7-2 vote); statement signals more hikes, next expected ~March; Ueda gave no timetable",
-        "fx": "USD/JPY ~161.6-162 Dec 23-24; traders watching 162 for intervention",
-        "note": "November corporate services prices +3.7% y/y, down from 4.20%, easing pressure for a quick follow-up hike"
+        "cb": "BoJ hiked 25bp to 1.50% on Dec 18/26 (31-year high, 7-2 vote); statement signals more hikes; analysts expect a pause Jan 21-22",
+        "fx": "USD/JPY just under 162 on Dec 25; traders watching 162 for intervention",
+        "note": "Tokyo core CPI 3.1% in December vs 3.2% expected; the measure excluding fresh food and fuel rose to 2.6%, so further hikes stay on the table"
       },
       {
         "name": "Mexico",
         "lat": 23.6,
         "lon": -102.5,
         "weight": null,
-        "cb": "Banxico held at 6.25% on Dec 17/26 (4-1, one vote to hike) after a 25bp cut Nov 5; sees inflation back at 3% by late 2027",
-        "fx": "Peso FIX 19.9640 per USD on Dec 22/26; 19.90 on Dec 23 (single source); 20.0927 on Dec 18",
-        "note": "November inflation 3.88% (single source); Banxico raised its near-term inflation forecasts, and a weaker peso adds pass-through risk"
+        "cb": "Banxico held at 6.25% on Dec 17/26 (4-1, one vote to hike) after a 25bp cut Nov 5; minutes due Jan 7/27",
+        "fx": "Peso FIX 19.8510 per USD on Dec 24/26; 19.9072 on Dec 23",
+        "note": "Banxico raised its inflation forecasts to 4.0% for Q4 2026 (from 3.6%) and 3.8% for Q1 2027 (from 3.4%)"
       }
     ],
-    "basket": "Week of Dec 21: Fed 4.00-4.25% (hiking bias, core PCE 3.4%); BoC 2.75% (next Jan 27); BoJ 1.50%, USD/JPY ~162; RBA 4.85%, AUD ~65.0; Banxico 6.25%, peso ~19.96 (Dec 22); RBNZ 3.00%, BoK 3.25%; US 10-yr ~5.02%, Canada 10-yr ~3.72%; loonie ~69.6 US cents.",
+    "basket": "Week of Dec 21: Fed 4.00-4.25% (hiking bias, core PCE 3.4%); BoC 2.75% (next Jan 27); BoJ 1.50%, USD/JPY ~162; RBA 4.85%, AUD ~65.2; Banxico 6.25%, peso 19.85 (Dec 24); RBNZ 3.00%, BoK 3.25%; US 10-yr ~5.03%, Canada 10-yr ~3.72%; loonie ~69.6 US cents.",
     "signals": [
+      {
+        "name": "US yields sit 1.3 points above Canada's going into year-end",
+        "reading": "US 10-yr ~5.03% vs Canada ~3.72%. Fed hike odds for January are ~85%, while Canada's November GDP flash was -0.1%. Tokyo core CPI hit 3.1%. Best 5-yr GIC 4.55%",
+        "level": "10-yr 5.03% vs 3.72% / Tokyo core 3.1% / GIC 4.55%",
+        "angle": "For clients with GICs maturing in January: a GIC ties them to one rate in one country, while this fund can choose among them. Be straight about the trade: the GIC is guaranteed; the fund's 5.7% portfolio yield (Aug 31) is not, and its 6.4-year duration hurts if yields rise.",
+        "tag": "LIVE"
+      },
       {
         "name": "US inflation reaccelerates while Canada stalls",
         "reading": "US core PCE hit 3.4%, a three-year high, and January Fed hike odds are ~85%. Canada's October GDP rose 0.2% but the November flash is -0.1%. US 10-yr ~5.02% vs Canada ~3.72%. Best 5-yr GIC 4.55%",
@@ -1686,13 +1737,6 @@
         "level": "10-yr ~5.02% / USD/CAD ~1.4205 / BoC ~91-95% / GIC 4.50-4.55%",
         "angle": "A weak US print didn't stop the hiking path - it just pulled long yields off 5.08%. Clients locking a 4.50% GIC before Dec 9 get one rate and one currency; CCM5604 can add duration if growth cracks and rotate FX (CAD, JPY near intervention) as the two banks diverge. Book reviews this week, ahead of Wednesday.",
         "tag": "LIVE"
-      },
-      {
-        "name": "Claims at a 57-year low: Fed hike locked, loonie gives back",
-        "reading": "Initial claims 181K (lowest since 1969) kept Fed 25bp at ~91% and the 10-yr ~5.06-5.09%; loonie slipped to ~70.10 US cents on USD strength; BoC ~90% priced; both jobs reports land Fri Dec 4",
-        "level": "10-yr ~5.07% vs best 5-yr GIC 4.55%",
-        "angle": "Two central banks set to hike the same day and the US dollar at a 21-month high: a flexible-duration, multi-currency income fund lets the advisor stop guessing which way Dec 9 breaks - and still out-yields the best GIC.",
-        "tag": "LIVE"
       }
     ],
     "competitors": [
@@ -1706,9 +1750,21 @@
     ]
   },
   "CCM8752": {
-    "asof": "Dec 24, 2026 (Thu, ~10:09 UTC): web search - VIX ~15.7 Wed Dec 23; Apollo Debt Solutions capped again (13.3% requested, 5% paid). First full set of current sleeve weights, plus AUM of $207.2M and returns, found on the iA Clarington Series F page (Aug 31/26, via search snippet; page itself not reachable).",
-    "oneliner": "When the S&P falls 2.9% in a day and the VIX jumps 27%, the question is what in the portfolio doesn't move with stocks - CCM8752's market-neutral, macro and alternative-bond sleeves are built for that, with daily liquidity while non-traded credit funds ration exits.",
+    "asof": "Dec 25, 2026 (Fri, ~10:08 UTC, markets closed for Christmas): web search - VIX closed at 14.82 Thursday, its lowest close since September; no new private-credit tender result dated Dec 24-25. Sleeve weights and AUM remain those of Aug 31/26; nothing newer found.",
+    "oneliner": "With the VIX under 15, protection feels unnecessary - which is when it is easiest to discuss. CCM8752's market-neutral, macro and alternative-bond sleeves aim for returns that don't depend on stocks, with daily liquidity while non-traded credit funds ration exits.",
     "stats": [
+      {
+        "k": "VIX (Thu Dec 24/26 close)",
+        "v": "14.82, down 5.48% from 15.68; lowest close since Sep 22 per TheStreet, which shows 14.83 (via search). Holiday-shortened session"
+      },
+      {
+        "k": "Private credit (Dec 25 check)",
+        "v": "No new tender result found. Q4 so far: Apollo ~13% requested, HPS Corporate Lending ~9.4%, BCRED ~9%, each against a 5% cap; requests are down from Q3 but still above the caps (via search)"
+      },
+      {
+        "k": "Blue Owl and Ares tenders",
+        "v": "No Q4 figures found; the Blue Owl Credit Income Corp. offer expires Dec 31/26 (carried forward)"
+      },
       {
         "k": "VIX (Wed Dec 23/26 close)",
         "v": "~15.7 (sources 15.68 and 15.73), down ~9.6% from ~17.35; one report calls it the lowest close since October. Cboe not reachable (via search)"
@@ -2181,10 +2237,17 @@
           "Blue Owl Credit Income Trust (private credit)"
         ],
         "tone": "crit",
-        "note": "Private-market sleeves were 3.1% of the pool at Aug 31/26 (PG Partners 1.9%, Blue Owl 1.2%). | No CCM8752-specific gating reported, but the industry backdrop deteriorated further this quarter: Blackstone's $77.2B BCRED capped for a 2nd straight quarter with a precise $4.3B (~10%) Q3 repurchase-request figure; a fresh Sep 26/26 headline flags Apollo's ADS BDC facing 'another rush for exits' (3rd straight capped quarter, 14.7% requested vs. 5% paid); Fitch's record 6.3% private-credit default rate. Worth confirming this sleeve's specific gate terms with iA Clarington before positioning it as fully liquid | Dec 4/26: BCRED's Q4 tender (first of the season) drew requests for ~9% of shares vs its 5% cap (Q3 ~10%, ~$4.3B); Apollo, Ares, BlackRock and Blue Owl tenders expire later in December. | Dec 10/26: Nscale paused its Anthropic data-center build pending financing - AI-infrastructure credit is now a live private-market risk; Q4 BDC tender results (HLEND, Oaktree, Apollo, Ares) still pending. | Dec 23/26: HLEND's Q4 tender drew ~9.4% vs its 5% cap (Q3 ~11.4%), about 53% of submitted shares accepted; pressure easing, exits still rationed. | Dec 21-24/26: Apollo Debt Solutions 13.3% requested vs its 5% cap; Oaktree 4.9% requested and paid in full."
+        "note": "Private-market sleeves were 3.1% of the pool at Aug 31/26 (PG Partners 1.9%, Blue Owl 1.2%). | No CCM8752-specific gating reported, but the industry backdrop deteriorated further this quarter: Blackstone's $77.2B BCRED capped for a 2nd straight quarter with a precise $4.3B (~10%) Q3 repurchase-request figure; a fresh Sep 26/26 headline flags Apollo's ADS BDC facing 'another rush for exits' (3rd straight capped quarter, 14.7% requested vs. 5% paid); Fitch's record 6.3% private-credit default rate. Worth confirming this sleeve's specific gate terms with iA Clarington before positioning it as fully liquid | Dec 4/26: BCRED's Q4 tender (first of the season) drew requests for ~9% of shares vs its 5% cap (Q3 ~10%, ~$4.3B); Apollo, Ares, BlackRock and Blue Owl tenders expire later in December. | Dec 10/26: Nscale paused its Anthropic data-center build pending financing - AI-infrastructure credit is now a live private-market risk; Q4 BDC tender results (HLEND, Oaktree, Apollo, Ares) still pending. | Dec 23/26: HLEND's Q4 tender drew ~9.4% vs its 5% cap (Q3 ~11.4%), about 53% of submitted shares accepted; pressure easing, exits still rationed. | Dec 21-24/26: Apollo Debt Solutions 13.3% requested vs its 5% cap; Oaktree 4.9% requested and paid in full. | Dec 25/26: no new tender results; Blue Owl and Ares Q4 figures still outstanding."
       }
     ],
     "signals": [
+      {
+        "name": "VIX under 15: calm is when to add diversifiers",
+        "reading": "VIX closed at 14.82 Thursday, the lowest since September, in a half-day session. Private-credit requests eased from Q3 but still exceed the 5% caps. Blue Owl's offer expires Dec 31",
+        "level": "VIX 14.82 / Q4 requests 9-13% vs 5% caps",
+        "angle": "Lead with timing: it is easier to add a diversifier before clients are worried. Know the holding: about 1.2% of the pool was in a Blue Owl credit trust at Aug 31, so expect the question if Blue Owl's tender result makes news in early January.",
+        "tag": "LIVE"
+      },
       {
         "name": "VIX at ~15.7, Apollo still capped, and we now have the sleeve weights",
         "reading": "VIX fell ~9.6% to ~15.7 Wednesday. Apollo's fund drew 13.3% requests and paid 5%; Oaktree paid everyone at 4.9%. Pool at Aug 31: 28.6% market neutral, 27.9% long/short income, 21.2% macro, 18.2% alternative bonds, 3.1% private markets",
@@ -2324,20 +2387,29 @@
         "level": "VIX ~21.8 / BCRED 9% requested vs 5% paid",
         "angle": "Two live proof points for the alt conversation: volatility can double off its lows in a day on one name's filing, and 'semi-liquid' private credit still returns only ~half of what investors ask for. CCM8752 offers market-neutral and long/short dispersion capture with daily fund liquidity.",
         "tag": "LIVE"
-      },
-      {
-        "name": "Overnight scare, calm close: VIX 18.46 with realized vol ~31",
-        "reading": "An encryption warning sent VIX to ~21.9 overnight before it closed 18.46; implied vol sits ~13 pts below realized; bond vol (MOVE) up 2.6%; Q4 BDC tender results still pending",
-        "level": "VIX 18.46 / MOVE 91.72",
-        "angle": "Cheap implied vol plus real realized swings is the setup where hedged, multi-strategy sleeves earn their keep - and the pool stays daily-liquid while private-credit funds publish Q4 fill rates.",
-        "tag": "LIVE"
       }
     ]
   },
   "ELITE": {
-    "asof": "Dec 24, 2026 (Thu, ~10:09 UTC): web search - no iA Clarington release found since the Dec 21 Active ETF distribution estimates (record Dec 30, payable Jan 11); no PIMCO, Loomis Sayles or iAGAM change found that is tied to the pools. Allocations and roster carried forward.",
-    "oneliner": "No Elite Pools change; stocks recovered Wednesday (S&P +0.8%, TSX +0.9%) a day after chips sold off - a reminder that a rebalanced, multi-manager core with a fixed-income anchor does not require clients to time the turn.",
+    "asof": "Dec 25, 2026 (Fri, ~10:08 UTC, markets closed for Christmas): web search - no iA Clarington release found since the Dec 21 Active ETF distribution estimates (record Dec 30, payable Jan 11); no PIMCO, Loomis Sayles or iAGAM change found that is tied to the pools. Allocations and roster carried forward.",
+    "oneliner": "No Elite Pools change; the S&P 500 closed Christmas Eve at a six-week high - a good moment to show clients that a rebalanced, multi-manager core with a fixed-income anchor does not require them to time the turn.",
     "stats": [
+      {
+        "k": "iA Clarington releases (Dec 25 check)",
+        "v": "Nothing newer than the Dec 21 Active ETF estimates; final amounts due ~Dec 30. Firm AUM over $26B at Nov 30/26 per that release (via search)"
+      },
+      {
+        "k": "Markets (Thu Dec 24/26)",
+        "v": "S&P 500 7,430.93 (+0.71%, about +8.6% for 2026), Dow 50,539.15 (+0.86%), Nasdaq 25,187.15 (+0.63%), TSX 35,460.25 (+0.53%); US 10-yr ~5.03%, Canada 10-yr ~3.72% (via search)"
+      },
+      {
+        "k": "Sub-advisors (Dec 25 check)",
+        "v": "No change found that is tied to the Elite roster. Unrelated: Tom Stolberg leaves the State Street Loomis Sayles Opportunistic Bond ETF as manager Dec 31/26 (State Street filing via search)"
+      },
+      {
+        "k": "Calendar",
+        "v": "US and Canadian markets shut Dec 25; US reopens Mon Dec 28, TSX Tue Dec 29. Active ETF record date Wed Dec 30, payable Jan 11/27 (via search)"
+      },
       {
         "k": "iA Clarington releases (Dec 24 check)",
         "v": "Nothing newer than the Dec 21 Active ETF estimates; final amounts due ~Dec 30. Firm AUM over $26B at Nov 30/26 per that release (via search)"
@@ -2621,6 +2693,13 @@
     ],
     "signals": [
       {
+        "name": "Year-end review: stocks at a six-week high, no Elite changes",
+        "reading": "S&P +0.71% and TSX +0.53% Thursday; S&P up about 8.6% for 2026. No new iA Clarington release and no Elite change. TSX reopens Tue Dec 29, the day before the Active ETF record date",
+        "level": "S&P 7,430.93 / TSX 35,460.25 / record date Dec 30",
+        "angle": "Use the quiet week to book January reviews: check whether the client's own mix has drifted from target, and show how the pool rebalances for them. For the Active ETF Series in taxable accounts, Tuesday is the last TSX session before the record date.",
+        "tag": "LIVE"
+      },
+      {
         "name": "Stocks recover, and only two TSX sessions remain before the record date",
         "reading": "S&P +0.82% and TSX +0.92% Wednesday. No new iA Clarington release and no Elite change. The TSX closes at 1pm today and reopens Tue Dec 29; the Active ETF record date is Wed Dec 30",
         "level": "S&P 7,378.44 / TSX ~35,275 / record date Dec 30",
@@ -2759,15 +2838,8 @@
         "level": "S&P 7,405.98 / TSX 35,471.63",
         "angle": "Into a week with two rate hikes priced and sector leadership flipping daily, a professionally rebalanced pool removes the 'what do I move before Wednesday' question - book the year-end review now.",
         "tag": "LIVE"
-      },
-      {
-        "name": "Rotation day: Dow up 7 straight, Nasdaq down on Nvidia",
-        "reading": "Wed: money moved from chips/mega-cap tech to health care and blue chips; 10-yr ~5.08%; VIX 18.38; Dec 9 Fed+BoC double decision next week",
-        "level": "Dow 51,257.32 / Nasdaq 24,689.01",
-        "angle": "Leadership is rotating under a flat S&P: a rebalanced multi-manager pool captures rotation without guessing it - the year-end review call.",
-        "tag": "LIVE"
       }
     ],
-    "compositionNote": "No Elite Pools or Unified Portfolios allocation, rebalancing or sub-advisor change was found as of Dec 24/26; the latest iA Clarington release found is the Dec 21/26 Active ETF estimated distributions notice (record Dec 30, payable Jan 11/27). Underlying-manager roster carried forward: PIMCO Monthly Income Fund (Canada), Mackenzie Unconstrained Fixed Income, IA Clarington Strategic Corporate Bond, BMO High Yield US Corporate Bond Index ETF, IA Clarington Loomis U.S. All Cap Growth, IA Clarington QV Global Equity, BMO MSCI EAFE Index ETF, Capital Group Global Equity (Canada). Market context for the pools: the Nov 5 tech rout (Nasdaq -5.2%, VIX ~28) and the hot Oct US CPI (Dec Fed hike ~88% priced) versus a softer Canadian labour market (6.7% unemployment, BoC hike odds ~30-35%) argue for the pools' built-in diversification and rebalancing discipline. Governance items on file remain the Mc Mahon reassignment (33 funds to iAGAM's Tej Rai/Alex Bellefleur) and the QV Canadian Small Cap PM transition (Amit Shah, effective Jul 3/26). iA Clarington AUM $26B+ (Sep 30/26). Nov 12-16 updates (condensed): Nvidia CEO exit and chip sell-offs versus a still-positive S&P week illustrated multi-manager diversification. Nov 17 update: still no Elite change announced; Monday Nasdaq -2.5% / SOX -5.3% on the Nvidia leadership vacuum plus a new US AI-chip remote-access rule, while a soft 3.1% Canadian CPI cut Dec 9 BoC hike odds to ~38% (single source) and the 10-yr eased to ~5.12% - a widening Canada-US policy gap the pools' global fixed-income managers (PIMCO, Loomis) can use. Parent iA Financial Group Q3/26: AUM/AUA $375B (+30%), individual wealth net inflows ~$1.3B. Nov 18 update: still no Elite change or November distributions notice announced; Tue Nov 17 S&P 500 fell 1.03% to 7,340.53 (lowest close since July), Dow -848.75, VIX ~25.5 and software sold off (Salesforce ~-9.4%) on AI-disruption fears, while Nvidia beat after the close ($115.8B revenue, $130B Q4 guide) and USD/CAD reached ~1.43-1.435 (19-month CAD low) - an AI-winners-vs-disrupted split plus currency moves that the pools' multi-manager, multi-currency design is built to absorb. Nov 19 update: still no Elite change or November distributions notice announced; Wed Nov 18 the S&P 500 fell 0.23% to 7,323.64 (fifth straight loss, below its 200-day) while the Nasdaq rose 0.42%, Fed minutes showed almost all officials expect further hikes, USD/CAD hit ~1.434 (weakest CAD since Apr 2025), BoC Gov. Macklem announced he will step down in June 2027, and Anthropic priced a record ~$81.3B IPO at $83 - rates, currency and AI-concentration crosscurrents the pools' multi-manager, multi-currency design (PIMCO, Loomis, iAGAM) is built to absorb. Nov 20 update: still no Elite change or November distributions notice announced (the Nov 2025 notice came Nov 21, so one is likely within days); Thu Nov 19 the S&P 500 fell ~2.0% to 7,175.83 (sixth straight loss, -5.1% week-to-date), the Dow closed below 50,000 for the first time since June, VIX rose to ~28.4, Anthropic's debut closed +17% at $97.17 after opening ~$111.50, NVDA hit a 52-week low ($145.98) and USD/CAD held ~1.433 - a broad risk-off week the pools' rebalancing and multi-manager fixed income are designed to cushion. Nov 21 update: still no Elite change or November distributions notice indexed; Fri Nov 20 the S&P 500 fell 3.70% to 6,910.39 and entered a correction (with the Dow), the Nasdaq lost 5.28% and turned negative for 2026, NVDA fell 14% on a reported SEC accounting probe, VIX closed 35.89 (~40 intraday), and the US 10-yr fell back to ~4.97% - stocks down, bonds up, which is exactly the offset the pools' multi-manager fixed income (PIMCO, Loomis) and rebalancing discipline are built to deliver. Nov 23 update: still no Elite change or November distributions notice indexed; Mon Nov 23 Asia followed Friday's correction (Kospi -5.8%, Hang Seng -1.8%, Tokyo closed), with PCE Wed and Thanksgiving Thu - global, multi-manager diversification remains the core conversation. Nov 24 update: still no Elite change or November distributions notice indexed; Mon Nov 23 the S&P 500 rose 4.73% to 7,237.17 and the Nasdaq 6.51% (best day since Apr 2025) after Nvidia reinstated Jensen Huang, with VIX easing to ~26.6 - a Friday-correction / Monday-rebound pair that illustrates the cost of exiting and the value of the pools' disciplined, multi-manager rebalancing. Nov 25 update: still no Elite change or November distributions notice indexed; Tue Nov 24 the Dow closed above 50,000 for the first time while the Nasdaq fell 1.48% and NVDA 5.9% - another rotation day that favours diversified, rebalanced multi-manager portfolios. Nov 26 update: still no Elite change or November distributions notice indexed; Wed Nov 25 hot core PCE (3.3%) and a new US Section 301 tariff proposal (Canada excluded) - the Dow erased a ~1,100-pt intraday drop to close +0.33% while the 10-yr fell to ~4.86%, and the Bank of Korea hiked to 3.25% Thu - diversified, rebalanced multi-manager portfolios remain the core conversation. Nov 27 update: the November Active ETF distribution notice (Nov 23) is now confirmed - record Nov 30, payable Dec 9, ISCB (Strategic Corporate Bond, an Elite underlying) 0.03990/unit - and ITIN set a 0.00097 year-end distribution; no Elite allocation or sub-advisor change found; TSX rose 0.72% Thu to an eight-day high while US markets were closed - year-end distribution season is a natural prompt for rebalancing and tax-loss reviews. Nov 28 update: still no Elite allocation or sub-advisor change announced; the Thanksgiving week ended with the S&P 500 +5.6% (best week in over a year), VIX back to 23.81, TSX 34,839.87 and BoC Dec 9 hike odds ~77% - with the Nov 30 distribution record date and Dec 9 Fed/BoC decisions ahead, rebalancing and year-end tax reviews remain the core conversation. iA Clarington AUM >$26B (Oct 31/26). Nov 29 update: quiet weekend - no Elite allocation, sub-advisor or distribution change found; the distribution record date (Mon Nov 30), Canada Q3 GDP (Mon Nov 30) and the Dec 9 Fed/BoC decisions are this week's rebalancing-conversation hooks. Dec 1 update: no Elite allocation, sub-advisor or distribution change found; November closed with the S&P -3.1% and Nasdaq -3.8% despite a late rally, Canada Q3 GDP beat (+2.2%) and both the Fed and BoC are priced to hike Dec 9 - month-end statements are the natural prompt for rebalancing and year-end tax reviews. Dec 2 update: no Elite allocation, sub-advisor or distribution change found; stocks extended their rebound (S&P 7,404.20) while the US 10-yr jumped back above 5% and both the Fed and BoC remain priced to hike Dec 9 - drift back toward equities plus 5% yields make the rebalancing conversation timely. Dec 5 update: no Elite allocation, sub-advisor or distribution change found; the S&P round-tripped the week (7,297.07 Fri, -1.5%) as Nvidia fell 7.8% on a late 10-Q while the US 10-yr dipped to ~5.02% on a -6K payrolls print - equities and bonds diversified again, and the Dec 9 Fed/BoC decisions are this week's rebalancing hook. Dec 8 update: no Elite allocation, sub-advisor or distribution change found; S&P fell ~1% Monday (7,222.54) and TSX -0.43% as Nvidia's control-weakness disclosure hit chips and AI-power stocks, while the US 10-yr held ~5.00% - with BoC and Fed hikes expected Wed Dec 9, rebalancing away from concentrated AI drift remains the core conversation. Dec 12 update: no Elite allocation, sub-advisor or distribution change found; a -3.2% S&P / -2.1% TSX week ended with the US 10-yr down to ~4.89% as oil fell 6% Friday - the bond sleeve (PIMCO Monthly Income, Strategic Corporate Bond) offset part of the equity drawdown, and the weak loonie (~69.5 US cents) cushioned unhedged US equity sleeves. Dec 14 update: no Elite allocation, sub-advisor or distribution change found; Asia rebounded on tech Monday and Canada CPI (2.5-2.6% expected vs 3.1%) lands today - a softer print would support the Canadian bond sleeve, while the December distribution estimates (typically ~Dec 19) are the next iA Clarington data point. Dec 15 update: no Elite allocation, sub-advisor or distribution change found; S&P -1.15% and TSX -0.92% Monday while Canada's soft November CPI (2.4%, trim 1.7%) and a ~4.86% US 10-yr supported the bond sleeve - December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 16 update: no Elite allocation, sub-advisor or distribution change found; S&P -1.3% to its lowest close since April and the Dow turned negative for 2026 Tuesday while the US 10-yr held ~4.87% after a hot core PPI - December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 17 update: no Elite allocation, sub-advisor or distribution change found; S&P +1.2% and Nasdaq +1.5% Wednesday on a chip rebound while the US 10-yr rose ~6bp to ~4.90% after flat retail sales - December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 18 update: no Elite allocation, sub-advisor or distribution change found; S&P +3.19% and Nasdaq +4.14% Thursday on a chip surge (NVDA +11.75%) while bonds slipped as oil rose - the equity sleeves (Loomis U.S. All Cap Growth, Capital Group Global Equity) captured the rebound; December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 19 update: no Elite allocation, sub-advisor or distribution change found; S&P +1.46% and TSX +249 points Friday for a third straight gain (S&P +5.9% in three sessions) while the BoJ hiked to 1.50% and the US 10-yr ended ~4.975% - the December distribution estimate notice (historically ~Dec 19) had not been indexed at check time. Dec 20 update: weekend check - no Elite allocation, sub-advisor or distribution change found; the December 2026 estimated-distribution notice was still not indexed (prior two years: Dec 19). Dec 21 update: no Elite allocation, sub-advisor or distribution change found; Christmas week opened with Asian equities higher (single-source) and the December estimated-distribution notice still not indexed. Dec 22 update: no Elite allocation or sub-advisor change found; the December estimated-distribution notice was issued Dec 21 for the Active ETF Series; S&P +0.66% and TSX +0.51% Monday with the US 10-yr ~5.02%. Dec 23 update: no Elite allocation or sub-advisor change found; no new iA Clarington release since Dec 21; S&P -0.42% and TSX flat Tuesday as chips fell, with the US 10-yr just above 5%. Dec 24 update: no Elite allocation or sub-advisor change found; no new iA Clarington release since Dec 21; S&P +0.82% and TSX +0.92% Wednesday, with the US 10-yr ~5.02% after core PCE of 3.4%."
+    "compositionNote": "No Elite Pools or Unified Portfolios allocation, rebalancing or sub-advisor change was found as of Dec 25/26; the latest iA Clarington release found is the Dec 21/26 Active ETF estimated distributions notice (record Dec 30, payable Jan 11/27). Underlying-manager roster carried forward: PIMCO Monthly Income Fund (Canada), Mackenzie Unconstrained Fixed Income, IA Clarington Strategic Corporate Bond, BMO High Yield US Corporate Bond Index ETF, IA Clarington Loomis U.S. All Cap Growth, IA Clarington QV Global Equity, BMO MSCI EAFE Index ETF, Capital Group Global Equity (Canada). Market context for the pools: the Nov 5 tech rout (Nasdaq -5.2%, VIX ~28) and the hot Oct US CPI (Dec Fed hike ~88% priced) versus a softer Canadian labour market (6.7% unemployment, BoC hike odds ~30-35%) argue for the pools' built-in diversification and rebalancing discipline. Governance items on file remain the Mc Mahon reassignment (33 funds to iAGAM's Tej Rai/Alex Bellefleur) and the QV Canadian Small Cap PM transition (Amit Shah, effective Jul 3/26). iA Clarington AUM $26B+ (Sep 30/26). Nov 12-16 updates (condensed): Nvidia CEO exit and chip sell-offs versus a still-positive S&P week illustrated multi-manager diversification. Nov 17 update: still no Elite change announced; Monday Nasdaq -2.5% / SOX -5.3% on the Nvidia leadership vacuum plus a new US AI-chip remote-access rule, while a soft 3.1% Canadian CPI cut Dec 9 BoC hike odds to ~38% (single source) and the 10-yr eased to ~5.12% - a widening Canada-US policy gap the pools' global fixed-income managers (PIMCO, Loomis) can use. Parent iA Financial Group Q3/26: AUM/AUA $375B (+30%), individual wealth net inflows ~$1.3B. Nov 18 update: still no Elite change or November distributions notice announced; Tue Nov 17 S&P 500 fell 1.03% to 7,340.53 (lowest close since July), Dow -848.75, VIX ~25.5 and software sold off (Salesforce ~-9.4%) on AI-disruption fears, while Nvidia beat after the close ($115.8B revenue, $130B Q4 guide) and USD/CAD reached ~1.43-1.435 (19-month CAD low) - an AI-winners-vs-disrupted split plus currency moves that the pools' multi-manager, multi-currency design is built to absorb. Nov 19 update: still no Elite change or November distributions notice announced; Wed Nov 18 the S&P 500 fell 0.23% to 7,323.64 (fifth straight loss, below its 200-day) while the Nasdaq rose 0.42%, Fed minutes showed almost all officials expect further hikes, USD/CAD hit ~1.434 (weakest CAD since Apr 2025), BoC Gov. Macklem announced he will step down in June 2027, and Anthropic priced a record ~$81.3B IPO at $83 - rates, currency and AI-concentration crosscurrents the pools' multi-manager, multi-currency design (PIMCO, Loomis, iAGAM) is built to absorb. Nov 20 update: still no Elite change or November distributions notice announced (the Nov 2025 notice came Nov 21, so one is likely within days); Thu Nov 19 the S&P 500 fell ~2.0% to 7,175.83 (sixth straight loss, -5.1% week-to-date), the Dow closed below 50,000 for the first time since June, VIX rose to ~28.4, Anthropic's debut closed +17% at $97.17 after opening ~$111.50, NVDA hit a 52-week low ($145.98) and USD/CAD held ~1.433 - a broad risk-off week the pools' rebalancing and multi-manager fixed income are designed to cushion. Nov 21 update: still no Elite change or November distributions notice indexed; Fri Nov 20 the S&P 500 fell 3.70% to 6,910.39 and entered a correction (with the Dow), the Nasdaq lost 5.28% and turned negative for 2026, NVDA fell 14% on a reported SEC accounting probe, VIX closed 35.89 (~40 intraday), and the US 10-yr fell back to ~4.97% - stocks down, bonds up, which is exactly the offset the pools' multi-manager fixed income (PIMCO, Loomis) and rebalancing discipline are built to deliver. Nov 23 update: still no Elite change or November distributions notice indexed; Mon Nov 23 Asia followed Friday's correction (Kospi -5.8%, Hang Seng -1.8%, Tokyo closed), with PCE Wed and Thanksgiving Thu - global, multi-manager diversification remains the core conversation. Nov 24 update: still no Elite change or November distributions notice indexed; Mon Nov 23 the S&P 500 rose 4.73% to 7,237.17 and the Nasdaq 6.51% (best day since Apr 2025) after Nvidia reinstated Jensen Huang, with VIX easing to ~26.6 - a Friday-correction / Monday-rebound pair that illustrates the cost of exiting and the value of the pools' disciplined, multi-manager rebalancing. Nov 25 update: still no Elite change or November distributions notice indexed; Tue Nov 24 the Dow closed above 50,000 for the first time while the Nasdaq fell 1.48% and NVDA 5.9% - another rotation day that favours diversified, rebalanced multi-manager portfolios. Nov 26 update: still no Elite change or November distributions notice indexed; Wed Nov 25 hot core PCE (3.3%) and a new US Section 301 tariff proposal (Canada excluded) - the Dow erased a ~1,100-pt intraday drop to close +0.33% while the 10-yr fell to ~4.86%, and the Bank of Korea hiked to 3.25% Thu - diversified, rebalanced multi-manager portfolios remain the core conversation. Nov 27 update: the November Active ETF distribution notice (Nov 23) is now confirmed - record Nov 30, payable Dec 9, ISCB (Strategic Corporate Bond, an Elite underlying) 0.03990/unit - and ITIN set a 0.00097 year-end distribution; no Elite allocation or sub-advisor change found; TSX rose 0.72% Thu to an eight-day high while US markets were closed - year-end distribution season is a natural prompt for rebalancing and tax-loss reviews. Nov 28 update: still no Elite allocation or sub-advisor change announced; the Thanksgiving week ended with the S&P 500 +5.6% (best week in over a year), VIX back to 23.81, TSX 34,839.87 and BoC Dec 9 hike odds ~77% - with the Nov 30 distribution record date and Dec 9 Fed/BoC decisions ahead, rebalancing and year-end tax reviews remain the core conversation. iA Clarington AUM >$26B (Oct 31/26). Nov 29 update: quiet weekend - no Elite allocation, sub-advisor or distribution change found; the distribution record date (Mon Nov 30), Canada Q3 GDP (Mon Nov 30) and the Dec 9 Fed/BoC decisions are this week's rebalancing-conversation hooks. Dec 1 update: no Elite allocation, sub-advisor or distribution change found; November closed with the S&P -3.1% and Nasdaq -3.8% despite a late rally, Canada Q3 GDP beat (+2.2%) and both the Fed and BoC are priced to hike Dec 9 - month-end statements are the natural prompt for rebalancing and year-end tax reviews. Dec 2 update: no Elite allocation, sub-advisor or distribution change found; stocks extended their rebound (S&P 7,404.20) while the US 10-yr jumped back above 5% and both the Fed and BoC remain priced to hike Dec 9 - drift back toward equities plus 5% yields make the rebalancing conversation timely. Dec 5 update: no Elite allocation, sub-advisor or distribution change found; the S&P round-tripped the week (7,297.07 Fri, -1.5%) as Nvidia fell 7.8% on a late 10-Q while the US 10-yr dipped to ~5.02% on a -6K payrolls print - equities and bonds diversified again, and the Dec 9 Fed/BoC decisions are this week's rebalancing hook. Dec 8 update: no Elite allocation, sub-advisor or distribution change found; S&P fell ~1% Monday (7,222.54) and TSX -0.43% as Nvidia's control-weakness disclosure hit chips and AI-power stocks, while the US 10-yr held ~5.00% - with BoC and Fed hikes expected Wed Dec 9, rebalancing away from concentrated AI drift remains the core conversation. Dec 12 update: no Elite allocation, sub-advisor or distribution change found; a -3.2% S&P / -2.1% TSX week ended with the US 10-yr down to ~4.89% as oil fell 6% Friday - the bond sleeve (PIMCO Monthly Income, Strategic Corporate Bond) offset part of the equity drawdown, and the weak loonie (~69.5 US cents) cushioned unhedged US equity sleeves. Dec 14 update: no Elite allocation, sub-advisor or distribution change found; Asia rebounded on tech Monday and Canada CPI (2.5-2.6% expected vs 3.1%) lands today - a softer print would support the Canadian bond sleeve, while the December distribution estimates (typically ~Dec 19) are the next iA Clarington data point. Dec 15 update: no Elite allocation, sub-advisor or distribution change found; S&P -1.15% and TSX -0.92% Monday while Canada's soft November CPI (2.4%, trim 1.7%) and a ~4.86% US 10-yr supported the bond sleeve - December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 16 update: no Elite allocation, sub-advisor or distribution change found; S&P -1.3% to its lowest close since April and the Dow turned negative for 2026 Tuesday while the US 10-yr held ~4.87% after a hot core PPI - December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 17 update: no Elite allocation, sub-advisor or distribution change found; S&P +1.2% and Nasdaq +1.5% Wednesday on a chip rebound while the US 10-yr rose ~6bp to ~4.90% after flat retail sales - December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 18 update: no Elite allocation, sub-advisor or distribution change found; S&P +3.19% and Nasdaq +4.14% Thursday on a chip surge (NVDA +11.75%) while bonds slipped as oil rose - the equity sleeves (Loomis U.S. All Cap Growth, Capital Group Global Equity) captured the rebound; December distribution estimates (~Dec 19) remain the next iA Clarington data point. Dec 19 update: no Elite allocation, sub-advisor or distribution change found; S&P +1.46% and TSX +249 points Friday for a third straight gain (S&P +5.9% in three sessions) while the BoJ hiked to 1.50% and the US 10-yr ended ~4.975% - the December distribution estimate notice (historically ~Dec 19) had not been indexed at check time. Dec 20 update: weekend check - no Elite allocation, sub-advisor or distribution change found; the December 2026 estimated-distribution notice was still not indexed (prior two years: Dec 19). Dec 21 update: no Elite allocation, sub-advisor or distribution change found; Christmas week opened with Asian equities higher (single-source) and the December estimated-distribution notice still not indexed. Dec 22 update: no Elite allocation or sub-advisor change found; the December estimated-distribution notice was issued Dec 21 for the Active ETF Series; S&P +0.66% and TSX +0.51% Monday with the US 10-yr ~5.02%. Dec 23 update: no Elite allocation or sub-advisor change found; no new iA Clarington release since Dec 21; S&P -0.42% and TSX flat Tuesday as chips fell, with the US 10-yr just above 5%. Dec 24 update: no Elite allocation or sub-advisor change found; no new iA Clarington release since Dec 21; S&P +0.82% and TSX +0.92% Wednesday, with the US 10-yr ~5.02% after core PCE of 3.4%. Dec 25 update: no Elite allocation or sub-advisor change found; no new iA Clarington release since Dec 21; S&P +0.71% (highest close since Nov 13) and TSX +0.53% Thursday, with the US 10-yr ~5.03%."
   }
 }
