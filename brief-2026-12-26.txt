@@ -1,0 +1,41 @@
+TerritoryIQ Morning Brief — Saturday, December 26
+
+WHAT CHANGED
+One new signal per mandate, nothing restructured. Fresh today: the US-China
+truce extension to July 10, 2027 (CCM9973), split BoC forecasts for 2027
+(CCM5604), Q3 private-credit borrower stress (CCM8752), and PIMCO's
+AI-in-credit note (ELITE). Competitor entries unchanged.
+
+TODAY'S SIGNAL ANGLES
+
+[CCM5604 · LIVE] Is the BoC done? — BoC 2.75% / Fed 4.00-4.25% / 5-yr GIC ~4.50%
+Angle: TD Securities sees no change through 2028; ING notes markets pricing two
+2027 moves. A 5-yr GIC is one fixed bet on Canadian rates; this manager can move
+country, currency and duration. Stay honest — the GIC is guaranteed, the fund is
+not, and duration was 6.4 years at Aug 31. Best for January GIC-maturity calls.
+
+[ELITE · LIVE] AI risk now sits in bonds too — AI share of US IG issuance ~23% vs ~4% (2023)
+Angle: ask how much AI exposure the client holds across stocks and corporate
+bonds combined. Opens the multi-manager look-through. Don't claim the pools are
+free of it. Best for booking January reviews.
+
+[CCM8752 · LIVE] Fewer clients leaving, more borrowers struggling — PIK switches $2.93B vs $1.34B / recoveries 51% vs 53.9%
+Angle: move the question from "can I get out?" to "are the borrowers paying in
+cash?" Disclose the ~3% in private-market funds at Aug 31. Best for advisors with
+non-traded credit books.
+
+[CCM9973 · LIVE] Truce extended, chip fight not — S&P 7,430.93 / Nasdaq ~8.7% below its Oct 6 record
+Angle: a signature could land any day, and China's reply matters more than the
+signature. Fund held Nvidia 9.1% at Sep 30. Prep clients before Monday's reopen.
+
+[CCM9973 · LIVE] The fee is now a selling point — Est. MER 0.64% vs Fidelity 1.10%
+Angle: 0.46 points below Fidelity Global Innovators Series F. Say "estimated" —
+last published is still 1.18%. Best where cost is the stated objection.
+
+WORTH KNOWING
+- 5-yr GIC check today: Saven 4.50%, Oaken 4.45% (registered). The 4.55% on file
+  was not reconfirmed — quote 4.50%.
+- vs Manulife Strategic Income: their long-time lead PM Daniel S. Janis III now
+  sub-advises CCM5604. Series F MER 0.90% theirs vs 0.87% ours.
+- US reopens Mon Dec 28, TSX Tue Dec 29 — the last session before the Active ETF
+  record date, Wed Dec 30.
