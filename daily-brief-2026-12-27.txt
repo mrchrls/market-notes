@@ -1,0 +1,23 @@
+WHAT CHANGED
+The best 5-year GIC on file slipped from 4.55% to 4.50% (Saven 4.50%, Oaken 4.45%). Three new signals: the US-China truce extension, a fresh private-credit read, and PIMCO's AI-in-credit warning.
+
+TODAY'S SIGNAL ANGLES
+
+[CCM5604 · LIVE] Is the BoC done? — BoC 2.75% / Fed 4.00-4.25% / 5-yr GIC ~4.50%
+Angle: TD Securities sees no change through 2028; ING notes markets pricing two more moves in 2027. Best for January GIC maturities — the GIC is guaranteed, the fund's 6.4-year duration (Aug 31) is not.
+
+[ELITE · LIVE] December distribution estimates — GTRI 0.05824 / IGEO 1.38999 notional / IGAF 1.26550 notional
+Angle: Record Dec 30, payable Jan 11; TSX reopens Tue Dec 29 — the call window for non-registered Active ETF Series holders. Notional gains pay no cash but may be taxable.
+
+[CCM8752 · LIVE] Fewer clients leaving, more borrowers struggling — PIK switches $2.93B vs $1.34B / recoveries 51%
+Angle: Q4 withdrawal requests fell ~10% while borrower stress rose. Move the question from "can I get out?" to "are borrowers paying in cash?" Disclose the pool's ~3% in private-market funds (Aug 31).
+
+[ELITE · LIVE] PIMCO: AI risk now sits in bonds too — AI share of US IG issuance ~23% vs ~4% (2023)
+Angle: January review opener — how much AI does the client hold across stocks and credit combined? That 23% is new issuance, not a portfolio weight.
+
+[CCM9973 · LIVE] Truce extended, chip fight not — S&P 7,430.93 / Nasdaq ~8.7% below its Oct 6 record
+Angle: Truce runs to July 10, 2027, but China has flagged rare-earth countermeasures if the chip bill is signed. Prep clients before Monday — the fund held Nvidia at 9.1% (Sep 30).
+
+WORTH KNOWING
+- CCM5604 vs Manulife Strategic Income: 0.87% vs 0.90% Series F — and Manulife's long-time lead PM, Daniel S. Janis III, now sub-advises ours.
+- The chip export bill was still unsigned at the Dec 26 check; one uncorroborated headline says otherwise, so don't lead with it.
